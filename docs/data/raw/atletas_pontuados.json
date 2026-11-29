@@ -1,10 +1,12 @@
 {
   "atletas": {
     "100898": {
-      "scout": {},
+      "scout": {
+        "DS": 1
+      },
       "apelido": "Vitinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 1.5,
       "posicao_id": 2,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -47,13 +49,14 @@
     },
     "106822": {
       "scout": {
-        "DS": 1,
+        "DS": 2,
+        "FD": 1,
         "G": 1,
         "I": 1
       },
       "apelido": "Rodrigo Nestor",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 9.4,
+      "pontuacao": 12.1,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
@@ -79,10 +82,13 @@
       "entrou_em_campo": true
     },
     "107231": {
-      "scout": {},
+      "scout": {
+        "FD": 1,
+        "FF": 1
+      },
       "apelido": "Danilo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 2,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -98,20 +104,25 @@
     },
     "109401": {
       "scout": {
+        "DS": 1,
+        "FC": 1,
         "FS": 1
       },
       "apelido": "Erick Pulga",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 1.7,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "109987": {
-      "scout": {},
+      "scout": {
+        "DS": 1,
+        "FF": 1
+      },
       "apelido": "Medina",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 2.3,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -137,30 +148,35 @@
       "entrou_em_campo": true
     },
     "111831": {
-      "scout": {},
+      "scout": {
+        "FD": 3
+      },
       "apelido": "Matheus Martins",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 3.6,
       "posicao_id": 5,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "113397": {
-      "scout": {},
+      "scout": {
+        "FC": 1
+      },
       "apelido": "Cristian Olivera",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": -0.3,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "114208": {
       "scout": {
-        "A": 1
+        "A": 1,
+        "I": 1
       },
       "apelido": "Alejo Véliz",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 4.9,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
@@ -206,11 +222,12 @@
     },
     "142890": {
       "scout": {
-        "DS": 1
+        "DS": 1,
+        "FF": 1
       },
       "apelido": "Montoro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": 2.3,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -255,18 +272,19 @@
       "scout": {},
       "apelido": "Tite",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.47,
+      "pontuacao": 1.54,
       "posicao_id": 6,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "72493": {
       "scout": {
-        "DS": 2
+        "DS": 2,
+        "FS": 1
       },
       "apelido": "Alex Telles",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 3.5,
       "posicao_id": 2,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -282,12 +300,12 @@
     },
     "84042": {
       "scout": {
-        "FC": 1,
+        "FC": 2,
         "FF": 1
       },
       "apelido": "Tiquinho Soares",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 0.2,
       "posicao_id": 5,
       "clube_id": 263,
       "entrou_em_campo": true
@@ -321,11 +339,12 @@
     },
     "91101": {
       "scout": {
+        "DE": 3,
         "SG": 1
       },
       "apelido": "Ronaldo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 8.9,
       "posicao_id": 1,
       "clube_id": 265,
       "entrou_em_campo": true
@@ -343,11 +362,12 @@
     },
     "91772": {
       "scout": {
+        "FS": 1,
         "SG": 1
       },
       "apelido": "David Duarte",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 5.5,
       "posicao_id": 3,
       "clube_id": 265,
       "entrou_em_campo": true
@@ -376,18 +396,19 @@
       },
       "apelido": "Rogério Ceni",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 4.88,
+      "pontuacao": 5.6,
       "posicao_id": 6,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "98333": {
       "scout": {
+        "DE": 1,
         "GS": 1
       },
       "apelido": "Gabriel Batista",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": -1,
+      "pontuacao": 0.3,
       "posicao_id": 1,
       "clube_id": 263,
       "entrou_em_campo": true
