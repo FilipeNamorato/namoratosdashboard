@@ -3,14 +3,14 @@
   "n_rodadas": 26,
   "n_registros": 1348,
   "coefs": {
-    "intercept": -0.5460365389524993,
-    "bayes": 0.5137548932514313,
-    "score_ratio": 1.9774479479623561,
-    "conf": 0.12005930521787368,
-    "interacao": -0.20975782256898878,
-    "forma_media_3r": 0.13015462930169602,
-    "forma_jogou_3r": 0.11602768763703214,
-    "forma_tendencia": 0.03237333729829406
+    "intercept": -0.5460365389521467,
+    "bayes": 0.5137548932513778,
+    "score_ratio": 1.977447947962176,
+    "conf": 0.1200593052177328,
+    "interacao": -0.2097578225689432,
+    "forma_media_3r": 0.13015462930169477,
+    "forma_jogou_3r": 0.11602768763703347,
+    "forma_tendencia": 0.03237333729829481
   },
   "metricas": {
     "mae_heuristica": 2.841,
@@ -23,5 +23,5 @@
     "ridge_lambda": 1.0,
     "recency_decay": 0.9
   },
-  "atualizado_em": "2026-11-29 22:45 BRT"
+  "atualizado_em": "2026-11-29 23:48 BRT"
 }
