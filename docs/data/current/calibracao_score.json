@@ -1,7 +1,7 @@
 {
   "status": "insuficiente",
-  "n_rodadas": 24,
-  "n_registros": 7543,
+  "n_rodadas": 25,
+  "n_registros": 7774,
   "pesos": {
     "defesa": {
       "oc": 0.3,
@@ -24,24 +24,24 @@
   "grupos": {
     "defesa": {
       "status": "insuficiente",
-      "n_rodadas": 24,
-      "n_registros": 2712,
-      "motivo": "modelo OOS MAE=3.170 não supera baseline=3.181 em ≥1.0% (média 3.184, heurística 3.181)",
+      "n_rodadas": 25,
+      "n_registros": 2798,
+      "motivo": "modelo OOS MAE=3.178 não supera baseline=3.186 em ≥1.0% (média 3.189, heurística 3.186)",
       "metricas": {
-        "mae_baseline_media": 3.184,
-        "mae_heuristica": 3.181,
-        "mae_modelo_cv": 3.17
+        "mae_baseline_media": 3.189,
+        "mae_heuristica": 3.186,
+        "mae_modelo_cv": 3.178
       }
     },
     "ataque": {
       "status": "insuficiente",
-      "n_rodadas": 24,
-      "n_registros": 4831,
-      "motivo": "modelo OOS MAE=3.069 não supera baseline=3.073 em ≥1.0% (média 3.080, heurística 3.073)",
+      "n_rodadas": 25,
+      "n_registros": 4976,
+      "motivo": "modelo OOS MAE=3.072 não supera baseline=3.075 em ≥1.0% (média 3.082, heurística 3.075)",
       "metricas": {
-        "mae_baseline_media": 3.08,
-        "mae_heuristica": 3.073,
-        "mae_modelo_cv": 3.069
+        "mae_baseline_media": 3.082,
+        "mae_heuristica": 3.075,
+        "mae_modelo_cv": 3.072
       }
     }
   },
@@ -51,5 +51,5 @@
     "min_rodadas": 3,
     "min_registros": 150
   },
-  "atualizado_em": "2026-11-30 07:25 BRT"
+  "atualizado_em": "2026-11-30 13:30 BRT"
 }
