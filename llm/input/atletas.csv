@@ -1,219 +1,219 @@
 ﻿nome,clube,posicao,status_label,preco,variacao,media,jogos,mandante,adversario,tendencia,prob_vitoria,min_valorizar,pb_media,resiliencia_pct,confiabilidade,media_bayesiana,residuo_z,armadilha_label,custo_beneficio,cb_rank,oportunidade_confronto,vantagem_mando,score_confronto_100,condicao_mando,pontos_esperados,caro_e_vale,recomendacao,time_momentum_of,time_momentum_def,adv_momentum_of,adv_momentum_def,sequencia_time
 Renê,VIT,Atacante,Provável,11.63,0.28,7.69,26,False,VAS,estavel,0.151,17.3,3.11,0.404,1.0,7.009,2.259,valor_oculto,0.603,24,0.95,-38.9,53.2,neutro,4.05,False,RESERVA_LUXO,1.514,1.428,1.359,0.427,-1.0
-Jajá,REM,Atacante,Provável,6.55,0.0,5.34,29,True,COR,estavel,0.186,5.3,2.41,0.451,1.0,5.223,2.024,valor_oculto,0.797,1,0.4,11.1,42.4,neutro,4.38,False,RESERVA_LUXO,1.41,1.619,1.682,0.336,-2.0
-Lucas Barbosa,RBB,Atacante,Provável,9.06,-0.87,6.16,31,True,FLU,baixa,0.569,6.2,3.87,0.628,1.0,5.881,1.673,valor_oculto,0.649,11,0.25,22.2,43.1,neutro,4.07,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Jajá,REM,Atacante,Provável,6.55,0.0,5.34,29,True,COR,estavel,0.187,5.3,2.41,0.451,1.0,5.223,2.024,valor_oculto,0.797,1,0.4,11.1,42.4,neutro,4.38,False,RESERVA_LUXO,1.41,1.619,1.682,0.336,-2.0
+Lucas Barbosa,RBB,Atacante,Provável,9.06,-0.87,6.16,31,True,FLU,baixa,0.598,6.2,3.87,0.628,1.0,5.881,1.673,valor_oculto,0.649,11,0.25,22.2,43.7,neutro,4.08,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
 Pedro,FLA,Atacante,Provável,16.48,1.46,8.17,35,True,CHA,alta,0.87,12.3,2.66,0.326,1.0,7.543,1.559,valor_oculto,0.458,103,0.85,70.3,77.5,favoravel,4.67,True,RESERVA_LUXO,1.168,1.345,1.0,0.8,14.0
 Cuello,CAM,Atacante,Provável,9.6,0.63,6.22,26,False,BAH,alta,0.269,5.2,4.3,0.691,1.0,5.885,1.443,valor_bom,0.613,21,0.525,-26.0,31.1,desfavoravel,4.54,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Kaio César,COR,Atacante,Provável,11.33,-2.33,6.86,23,False,REM,baixa,0.546,10.5,3.99,0.582,1.0,6.328,1.396,valor_bom,0.559,53,0.75,-11.1,73.2,favoravel_visitante,5.15,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Kaio César,COR,Atacante,Provável,11.33,-2.33,6.86,23,False,REM,baixa,0.544,10.5,3.99,0.582,1.0,6.328,1.396,valor_bom,0.559,53,0.75,-11.1,73.0,favoravel_visitante,5.14,False,TITULAR,1.682,0.336,1.41,1.619,5.0
 Colidio,VAS,Atacante,Provável,9.58,0.0,6.44,14,True,VIT,estavel,0.641,6.4,3.08,0.478,1.0,5.843,1.392,valor_bom,0.61,22,0.95,38.9,82.9,favoravel,4.58,False,WATCH,1.359,0.427,1.514,1.428,1.0
-Heittor,PAL,Atacante,Provável,1.15,0.0,0.53,3,True,CFC,estavel,0.316,0.5,0.53,1.0,0.375,0.777,1.33,valor_bom,0.253,141,0.8,38.9,52.3,neutro,2.0,False,WATCH,0.925,1.786,0.86,0.548,-1.0
-Vargas,CAP,Atacante,Provável,8.8,-1.35,5.92,12,True,SAO,baixa,0.644,2.0,2.0,0.338,1.0,5.471,1.206,valor_bom,0.622,16,0.5,44.4,52.8,neutro,4.85,False,WATCH,0.793,1.776,1.033,1.057,-1.0
+Heittor,PAL,Atacante,Provável,1.15,0.0,0.53,3,True,CFC,estavel,0.351,0.5,0.53,1.0,0.375,0.777,1.33,valor_bom,0.253,141,0.8,38.9,52.6,neutro,2.02,False,WATCH,0.925,1.786,0.86,0.548,-1.0
+Vargas,CAP,Atacante,Provável,8.8,-1.35,5.92,12,True,SAO,baixa,0.626,2.0,2.0,0.338,1.0,5.471,1.206,valor_bom,0.622,16,0.5,44.4,51.9,neutro,4.83,False,WATCH,0.793,1.776,1.033,1.057,-1.0
 Gabriel,SAN,Atacante,Provável,9.32,0.19,5.86,26,True,BOT,estavel,0.527,3.2,1.59,0.271,1.0,5.61,1.172,valor_bom,0.602,25,0.9,18.5,58.7,neutro,4.52,False,WATCH,0.685,0.838,0.617,1.11,1.0
-Leozinho,CAP,Atacante,Provável,5.88,-2.01,4.86,23,True,SAO,baixa,0.644,4.9,2.77,0.57,1.0,4.26,1.069,valor_bom,0.724,5,0.5,44.4,52.8,neutro,3.55,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
-Vitinho,INT,Atacante,Provável,8.62,-0.99,5.43,34,False,CRU,baixa,0.312,7.9,3.67,0.676,1.0,5.31,1.059,valor_bom,0.616,20,0.4,-40.7,34.5,desfavoravel,4.56,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+Leozinho,CAP,Atacante,Provável,5.88,-2.01,4.86,23,True,SAO,baixa,0.626,4.9,2.77,0.57,1.0,4.26,1.069,valor_bom,0.724,5,0.5,44.4,51.9,neutro,3.53,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Vitinho,INT,Atacante,Provável,8.62,-0.99,5.43,34,False,CRU,baixa,0.313,7.9,3.67,0.676,1.0,5.31,1.059,valor_bom,0.616,20,0.4,-40.7,34.8,desfavoravel,4.56,False,TITULAR,1.057,1.359,1.11,0.592,1.0
 Tarzia,VIT,Atacante,Provável,4.48,-2.23,3.78,27,False,VAS,baixa,0.151,2.2,2.52,0.667,1.0,3.495,1.001,valor_bom,0.78,2,0.95,-38.9,53.2,neutro,3.6,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Kaio Jorge,CRU,Atacante,Provável,12.05,0.0,6.61,27,True,INT,estavel,0.428,6.6,2.09,0.316,1.0,6.196,0.952,valor_bom,0.514,79,0.5,40.7,63.8,favoravel,4.0,False,WATCH,1.11,0.592,1.057,1.359,7.0
-Wallace Yan,RBB,Atacante,Provável,5.19,0.0,4.43,16,True,FLU,estavel,0.569,4.4,2.49,0.562,1.0,3.798,0.885,valor_bom,0.732,3,0.25,22.2,43.1,neutro,3.62,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
-Pavón,GRE,Atacante,Provável,6.49,-0.07,4.25,30,True,MIR,estavel,0.491,2.7,2.95,0.694,1.0,4.365,0.837,valor_bom,0.673,8,0.5,31.5,49.9,neutro,3.28,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
-Arroyo,CRU,Atacante,Provável,8.44,0.0,5.04,28,True,INT,estavel,0.428,5.0,2.83,0.562,1.0,4.986,0.682,valor_bom,0.591,30,0.5,40.7,63.8,favoravel,3.44,False,TITULAR,1.11,0.592,1.057,1.359,7.0
+Kaio Jorge,CRU,Atacante,Provável,12.05,0.0,6.61,27,True,INT,estavel,0.429,6.6,2.09,0.316,1.0,6.196,0.952,valor_bom,0.514,79,0.5,40.7,64.1,favoravel,4.0,False,WATCH,1.11,0.592,1.057,1.359,7.0
+Wallace Yan,RBB,Atacante,Provável,5.19,0.0,4.43,16,True,FLU,estavel,0.598,4.4,2.49,0.562,1.0,3.798,0.885,valor_bom,0.732,3,0.25,22.2,43.7,neutro,3.63,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Pavón,GRE,Atacante,Provável,6.49,-0.07,4.25,30,True,MIR,estavel,0.503,2.7,2.95,0.694,1.0,4.365,0.837,valor_bom,0.673,8,0.5,31.5,50.2,neutro,3.28,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Arroyo,CRU,Atacante,Provável,8.44,0.0,5.04,28,True,INT,estavel,0.429,5.0,2.83,0.562,1.0,4.986,0.682,valor_bom,0.591,30,0.5,40.7,64.1,favoravel,3.45,False,TITULAR,1.11,0.592,1.057,1.359,7.0
 Túlio Eduardo,CHA,Atacante,Provável,6.55,0.0,3.99,15,False,FLA,estavel,0.045,4.0,2.06,0.516,1.0,4.271,0.667,valor_bom,0.652,10,0.1,-70.3,29.2,desfavoravel,3.25,False,TITULAR,1.0,0.8,1.168,1.345,1.0
-Alejo Véliz,BAH,Atacante,Provável,6.97,0.31,4.25,18,True,CAM,estavel,0.492,6.2,1.92,0.452,1.0,4.418,0.633,valor_bom,0.634,15,0.15,26.0,42.6,neutro,3.76,False,WATCH,0.996,1.102,0.164,0.86,1.0
-Hulk,FLU,Atacante,Provável,11.27,0.0,6.01,28,False,RBB,estavel,0.198,6.0,2.94,0.489,1.0,5.741,0.581,valor_bom,0.509,83,0.3,-22.2,36.1,desfavoravel,3.77,False,WATCH,0.909,0.344,1.126,0.705,-1.0
-Artur,SAO,Atacante,Provável,8.99,0.0,5.17,27,False,CAP,estavel,0.133,5.2,3.43,0.663,1.0,5.085,0.569,valor_bom,0.566,46,0.525,-44.4,46.6,neutro,3.38,False,TITULAR,1.033,1.057,0.793,1.776,2.0
-Pedro Rocha,CFC,Atacante,Provável,7.23,0.09,4.38,34,False,PAL,estavel,0.429,2.5,2.35,0.537,1.0,4.46,0.549,valor_bom,0.617,19,0.05,-38.9,35.4,desfavoravel,3.08,False,TITULAR,0.86,0.548,0.925,1.786,2.0
-Fabiano,PAL,Atacante,Provável,1.0,0.0,0.0,0,True,CFC,estavel,0.316,0.0,0.0,0.0,0.0,0.0,0.547,valor_bom,0.0,174,0.8,38.9,52.3,neutro,1.52,False,WATCH,0.925,1.786,0.86,0.548,-1.0
+Alejo Véliz,BAH,Atacante,Provável,6.97,0.31,4.25,18,True,CAM,estavel,0.492,6.2,1.92,0.452,1.0,4.418,0.633,valor_bom,0.634,15,0.15,26.0,42.7,neutro,3.76,False,WATCH,0.996,1.102,0.164,0.86,1.0
+Hulk,FLU,Atacante,Provável,11.27,0.0,6.01,28,False,RBB,estavel,0.179,6.0,2.94,0.489,1.0,5.741,0.581,valor_bom,0.509,83,0.3,-22.2,36.2,desfavoravel,3.77,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Artur,SAO,Atacante,Provável,8.99,0.0,5.17,27,False,CAP,estavel,0.138,5.2,3.43,0.663,1.0,5.085,0.569,valor_bom,0.566,46,0.525,-44.4,46.2,neutro,3.38,False,TITULAR,1.033,1.057,0.793,1.776,2.0
+Pedro Rocha,CFC,Atacante,Provável,7.23,0.09,4.38,34,False,PAL,estavel,0.387,2.5,2.35,0.537,1.0,4.46,0.549,valor_bom,0.617,19,0.05,-38.9,34.8,desfavoravel,3.07,False,TITULAR,0.86,0.548,0.925,1.786,2.0
+Fabiano,PAL,Atacante,Provável,1.0,0.0,0.0,0,True,CFC,estavel,0.351,0.0,0.0,0.0,0.0,0.0,0.547,valor_bom,0.0,174,0.8,38.9,52.6,neutro,1.53,False,WATCH,0.925,1.786,0.86,0.548,-1.0
 Erick,VIT,Atacante,Provável,7.83,-0.83,4.57,31,False,VAS,baixa,0.151,0.5,2.15,0.47,1.0,4.617,0.456,neutro,0.59,32,0.95,-38.9,53.2,neutro,3.74,False,WATCH,1.514,1.428,1.359,0.427,-1.0
-Erick Pulga,BAH,Atacante,Provável,8.1,0.08,4.64,35,True,CAM,estavel,0.492,5.1,3.21,0.692,1.0,4.669,0.395,neutro,0.576,42,0.15,26.0,42.6,neutro,3.29,False,TITULAR,0.996,1.102,0.164,0.86,1.0
-Cristian Olivera,BAH,Atacante,Provável,7.36,-0.48,4.25,28,True,CAM,estavel,0.492,2.6,3.32,0.781,1.0,4.372,0.353,neutro,0.594,27,0.15,26.0,42.6,neutro,3.17,False,TITULAR,0.996,1.102,0.164,0.86,1.0
-Alesson,MIR,Atacante,Provável,8.52,-0.04,4.77,29,False,GRE,estavel,0.242,5.1,4.08,0.855,1.0,4.776,0.345,neutro,0.561,51,0.7,-31.5,43.2,neutro,3.95,False,TITULAR,0.881,0.604,1.083,0.888,1.0
-Matheus Martins,BOT,Atacante,Provável,6.9,0.38,4.0,27,False,SAN,estavel,0.236,3.3,2.63,0.657,1.0,4.182,0.336,neutro,0.606,23,0.85,-18.5,41.9,neutro,3.1,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
+Erick Pulga,BAH,Atacante,Provável,8.1,0.08,4.64,35,True,CAM,estavel,0.492,5.1,3.21,0.692,1.0,4.669,0.395,neutro,0.576,42,0.15,26.0,42.7,neutro,3.3,False,TITULAR,0.996,1.102,0.164,0.86,1.0
+Cristian Olivera,BAH,Atacante,Provável,7.36,-0.48,4.25,28,True,CAM,estavel,0.492,2.6,3.32,0.781,1.0,4.372,0.353,neutro,0.594,27,0.15,26.0,42.7,neutro,3.17,False,TITULAR,0.996,1.102,0.164,0.86,1.0
+Alesson,MIR,Atacante,Provável,8.52,-0.04,4.77,29,False,GRE,estavel,0.233,5.1,4.08,0.855,1.0,4.776,0.345,neutro,0.561,51,0.7,-31.5,43.2,neutro,3.95,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Matheus Martins,BOT,Atacante,Provável,6.9,0.38,4.0,27,False,SAN,estavel,0.236,3.3,2.63,0.657,1.0,4.182,0.336,neutro,0.606,23,0.85,-18.5,42.0,neutro,3.1,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
 Bruno Duarte,VAS,Atacante,Provável,9.12,1.42,5.08,11,True,VIT,alta,0.641,11.3,1.99,0.392,1.0,4.961,0.334,neutro,0.544,67,0.95,38.9,82.9,favoravel,4.6,False,WATCH,1.359,0.427,1.514,1.428,1.0
-Gabriel Taliari,REM,Atacante,Provável,8.26,0.0,4.56,23,True,COR,estavel,0.186,4.6,2.73,0.599,1.0,4.621,0.248,neutro,0.559,53,0.4,11.1,42.4,neutro,3.3,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
-Wesley Natã,FLU,Atacante,Provável,2.43,0.0,2.22,6,False,RBB,estavel,0.198,2.2,1.39,0.626,0.75,1.449,0.189,neutro,0.447,107,0.3,-22.2,36.1,desfavoravel,1.74,False,BANCO,0.909,0.344,1.126,0.705,-1.0
-Amuzu,GRE,Atacante,Provável,8.14,0.13,4.39,31,True,MIR,estavel,0.491,9.5,2.71,0.617,1.0,4.474,0.097,neutro,0.55,61,0.5,31.5,49.9,neutro,3.52,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
-Mendoza,CAP,Atacante,Provável,7.67,-0.54,4.15,34,True,SAO,baixa,0.644,3.0,2.36,0.569,1.0,4.273,0.048,neutro,0.557,56,0.5,44.4,52.8,neutro,3.32,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Gabriel Taliari,REM,Atacante,Provável,8.26,0.0,4.56,23,True,COR,estavel,0.187,4.6,2.73,0.599,1.0,4.621,0.248,neutro,0.559,53,0.4,11.1,42.4,neutro,3.3,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Wesley Natã,FLU,Atacante,Provável,2.43,0.0,2.22,6,False,RBB,estavel,0.179,2.2,1.39,0.626,0.75,1.449,0.189,neutro,0.447,107,0.3,-22.2,36.2,desfavoravel,1.74,False,BANCO,0.909,0.344,1.126,0.705,-1.0
+Amuzu,GRE,Atacante,Provável,8.14,0.13,4.39,31,True,MIR,estavel,0.503,9.5,2.71,0.617,1.0,4.474,0.097,neutro,0.55,61,0.5,31.5,50.2,neutro,3.52,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Mendoza,CAP,Atacante,Provável,7.67,-0.54,4.15,34,True,SAO,baixa,0.626,3.0,2.36,0.569,1.0,4.273,0.048,neutro,0.557,56,0.5,44.4,51.9,neutro,3.3,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
 Thiago Borbas,CAM,Atacante,Provável,6.07,0.0,5.08,6,False,BAH,estavel,0.269,5.1,1.58,0.311,0.75,3.626,0.042,neutro,0.448,106,0.525,-26.0,31.1,desfavoravel,2.75,False,WATCH,0.164,0.86,0.996,1.102,-1.0
-Alerrandro,INT,Atacante,Provável,7.94,0.0,4.24,28,False,CRU,estavel,0.312,4.2,1.92,0.453,1.0,4.364,0.04,neutro,0.55,61,0.4,-40.7,34.5,desfavoravel,3.27,False,WATCH,1.057,1.359,1.11,0.592,1.0
-Breno Lopes,CFC,Atacante,Provável,8.38,-0.81,4.43,31,False,PAL,baixa,0.429,2.9,1.95,0.44,1.0,4.505,0.025,neutro,0.538,69,0.05,-38.9,35.4,desfavoravel,3.32,False,WATCH,0.86,0.548,0.925,1.786,2.0
-Serna,FLU,Atacante,Provável,6.13,0.0,3.74,34,False,RBB,estavel,0.198,3.7,2.21,0.591,1.0,3.51,-0.161,neutro,0.573,43,0.3,-22.2,36.1,desfavoravel,3.43,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
+Alerrandro,INT,Atacante,Provável,7.94,0.0,4.24,28,False,CRU,estavel,0.313,4.2,1.92,0.453,1.0,4.364,0.04,neutro,0.55,61,0.4,-40.7,34.8,desfavoravel,3.28,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Breno Lopes,CFC,Atacante,Provável,8.38,-0.81,4.43,31,False,PAL,baixa,0.387,2.9,1.95,0.44,1.0,4.505,0.025,neutro,0.538,69,0.05,-38.9,34.8,desfavoravel,3.3,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Serna,FLU,Atacante,Provável,6.13,0.0,3.74,34,False,RBB,estavel,0.179,3.7,2.21,0.591,1.0,3.51,-0.161,neutro,0.573,43,0.3,-22.2,36.2,desfavoravel,3.43,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
 Everton,SAN,Atacante,Provável,6.46,-0.02,3.07,18,True,BOT,estavel,0.527,5.4,2.79,0.909,1.0,3.602,-0.233,neutro,0.558,55,0.9,18.5,58.7,neutro,3.75,False,TITULAR,0.685,0.838,0.617,1.11,1.0
-Isidro Pitta,RBB,Atacante,Provável,4.91,0.02,2.91,30,True,FLU,estavel,0.569,1.0,1.08,0.371,1.0,2.831,-0.286,neutro,0.577,41,0.25,22.2,43.1,neutro,2.59,False,WATCH,1.126,0.705,0.909,0.344,-1.0
-Zé Roberto,MIR,Atacante,Provável,3.91,0.5,1.65,4,False,GRE,estavel,0.242,3.9,0.4,0.242,0.5,2.24,-0.295,neutro,0.286,140,0.7,-31.5,43.2,neutro,2.39,False,WATCH,0.881,0.604,1.083,0.888,1.0
-Lucca,SAO,Atacante,Provável,2.37,0.0,1.03,6,False,CAP,estavel,0.133,1.0,1.03,1.0,0.75,0.939,-0.459,neutro,0.297,139,0.525,-44.4,46.6,neutro,1.85,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Ryan Francisco,SAO,Atacante,Provável,3.84,0.0,-0.15,2,False,CAP,estavel,0.133,0.0,0.0,0.0,0.25,1.998,-0.576,armadilha_leve,0.13,159,0.525,-44.4,46.6,neutro,2.52,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Tiquinho Soares,BOT,Atacante,Provável,5.47,-1.04,2.91,17,False,SAN,baixa,0.236,2.4,1.97,0.677,1.0,2.79,-0.751,armadilha_leve,0.51,82,0.85,-18.5,41.9,neutro,2.68,False,WATCH,0.617,1.11,0.685,0.838,-1.0
-Edson Carioca,MIR,Atacante,Provável,6.11,1.84,3.23,21,False,GRE,alta,0.242,11.8,2.09,0.647,1.0,3.038,-0.821,armadilha_leve,0.497,90,0.7,-31.5,43.2,neutro,2.98,False,WATCH,0.881,0.604,1.083,0.888,1.0
-Yuri Alberto,COR,Atacante,Provável,11.09,1.03,4.4,24,False,REM,alta,0.546,10.5,2.32,0.527,1.0,4.499,-1.124,armadilha_leve,0.406,118,0.75,-11.1,73.2,neutro,3.97,False,WATCH,1.682,0.336,1.41,1.619,5.0
-Belé,PAL,Atacante,Provável,2.76,0.0,0.2,1,True,CFC,estavel,0.316,0.2,0.2,1.0,0.125,0.796,-1.155,armadilha_leve,0.036,173,0.8,38.9,52.3,neutro,2.03,False,WATCH,0.925,1.786,0.86,0.548,-1.0
+Isidro Pitta,RBB,Atacante,Provável,4.91,0.02,2.91,30,True,FLU,estavel,0.598,1.0,1.08,0.371,1.0,2.831,-0.286,neutro,0.577,41,0.25,22.2,43.7,neutro,2.61,False,WATCH,1.126,0.705,0.909,0.344,-1.0
+Zé Roberto,MIR,Atacante,Provável,3.91,0.5,1.65,4,False,GRE,estavel,0.233,3.9,0.4,0.242,0.5,2.24,-0.295,neutro,0.286,140,0.7,-31.5,43.2,neutro,2.39,False,WATCH,0.881,0.604,1.083,0.888,1.0
+Lucca,SAO,Atacante,Provável,2.37,0.0,1.03,6,False,CAP,estavel,0.138,1.0,1.03,1.0,0.75,0.939,-0.459,neutro,0.297,139,0.525,-44.4,46.2,neutro,1.83,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Ryan Francisco,SAO,Atacante,Provável,3.84,0.0,-0.15,2,False,CAP,estavel,0.138,0.0,0.0,0.0,0.25,1.998,-0.576,armadilha_leve,0.13,159,0.525,-44.4,46.2,neutro,2.5,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Tiquinho Soares,BOT,Atacante,Provável,5.47,-1.04,2.91,17,False,SAN,baixa,0.236,2.4,1.97,0.677,1.0,2.79,-0.751,armadilha_leve,0.51,82,0.85,-18.5,42.0,neutro,2.68,False,WATCH,0.617,1.11,0.685,0.838,-1.0
+Edson Carioca,MIR,Atacante,Provável,6.11,1.84,3.23,21,False,GRE,alta,0.233,11.8,2.09,0.647,1.0,3.038,-0.821,armadilha_leve,0.497,90,0.7,-31.5,43.2,neutro,2.98,False,WATCH,0.881,0.604,1.083,0.888,1.0
+Yuri Alberto,COR,Atacante,Provável,11.09,1.03,4.4,24,False,REM,alta,0.544,10.5,2.32,0.527,1.0,4.499,-1.124,armadilha_leve,0.406,118,0.75,-11.1,73.0,neutro,3.97,False,WATCH,1.682,0.336,1.41,1.619,5.0
+Belé,PAL,Atacante,Provável,2.76,0.0,0.2,1,True,CFC,estavel,0.351,0.2,0.2,1.0,0.125,0.796,-1.155,armadilha_leve,0.036,173,0.8,38.9,52.6,neutro,2.04,False,WATCH,0.925,1.786,0.86,0.548,-1.0
 Marino Hinestroza,VAS,Atacante,Provável,5.5,0.0,2.5,19,True,VIT,estavel,0.641,2.5,1.66,0.664,1.0,2.51,-1.171,armadilha_leve,0.456,105,0.95,38.9,82.9,neutro,3.6,False,WATCH,1.359,0.427,1.514,1.428,1.0
 Matheus Aurélio,CHA,Goleiro,Provável,2.61,0.0,1.7,2,False,FLA,estavel,0.045,1.7,1.7,1.0,0.25,3.348,1.563,valor_oculto,0.321,32,0.025,-70.3,27.5,desfavoravel,2.35,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Weverton,GRE,Goleiro,Provável,8.03,-2.16,5.82,32,True,MIR,baixa,0.491,5.8,4.1,0.704,1.0,5.539,1.02,valor_bom,0.69,10,0.825,31.5,68.2,favoravel,4.59,True,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Weverton,GRE,Goleiro,Provável,8.03,-2.16,5.82,32,True,MIR,baixa,0.503,5.8,4.1,0.704,1.0,5.539,1.02,valor_bom,0.69,10,0.825,31.5,68.2,favoravel,4.59,True,TITULAR,1.083,0.888,0.881,0.604,-1.0
 Ronaldo,BAH,Goleiro,Provável,9.17,0.41,6.16,27,True,CAM,estavel,0.492,7.3,4.68,0.76,1.0,5.761,0.892,valor_bom,0.628,13,0.65,26.0,63.1,favoravel,4.67,True,TITULAR,0.996,1.102,0.164,0.86,1.0
-Kauan Jesus,INT,Goleiro,Provável,6.38,1.31,4.85,6,False,CRU,alta,0.312,7.6,2.35,0.485,0.75,4.601,0.717,valor_bom,0.541,22,0.125,-40.7,28.7,desfavoravel,3.93,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Kauan Jesus,INT,Goleiro,Provável,6.38,1.31,4.85,6,False,CRU,alta,0.313,7.6,2.35,0.485,0.75,4.601,0.717,valor_bom,0.541,22,0.125,-40.7,28.6,desfavoravel,3.93,False,WATCH,1.057,1.359,1.11,0.592,1.0
 Diógenes,SAN,Goleiro,Provável,5.23,0.19,4.05,11,True,BOT,estavel,0.527,3.2,2.69,0.664,1.0,3.928,0.569,valor_bom,0.751,5,0.45,18.5,56.0,neutro,4.28,False,TITULAR,0.685,0.838,0.617,1.11,1.0
 Gabriel Batista,BOT,Goleiro,Provável,5.54,-0.91,4.17,14,False,SAN,baixa,0.236,0.6,3.1,0.743,1.0,4.021,0.519,valor_bom,0.726,6,0.9,-18.5,54.3,neutro,3.31,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
-Marcelo Rangel,REM,Goleiro,Provável,5.6,0.0,3.89,33,True,COR,estavel,0.186,3.9,3.28,0.843,1.0,3.992,0.466,neutro,0.713,8,0.45,11.1,44.6,neutro,3.91,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Marcelo Rangel,REM,Goleiro,Provável,5.6,0.0,3.89,33,True,COR,estavel,0.187,3.9,3.28,0.843,1.0,3.992,0.466,neutro,0.713,8,0.45,11.1,44.6,neutro,3.91,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
 Lucas Arcanjo,VIT,Goleiro,Provável,8.28,-0.51,5.16,30,False,VAS,baixa,0.151,5.2,3.66,0.709,1.0,5.003,0.446,neutro,0.604,15,0.375,-38.9,35.9,desfavoravel,3.39,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Pedro Morisco,CFC,Goleiro,Provável,8.68,-0.55,5.36,17,False,PAL,baixa,0.429,6.3,5.07,0.946,1.0,5.058,0.379,neutro,0.583,18,0.025,-38.9,33.1,desfavoravel,3.44,False,TITULAR,0.86,0.548,0.925,1.786,2.0
-Tiago Volpi,RBB,Goleiro,Provável,9.29,-0.88,5.43,26,True,FLU,baixa,0.569,2.1,3.62,0.667,1.0,5.191,0.331,neutro,0.559,21,0.2,22.2,51.7,neutro,3.88,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
-Mycael,CAP,Goleiro,Provável,7.0,-0.73,3.82,12,True,SAO,baixa,0.644,0.9,3.4,0.89,1.0,4.058,-0.013,neutro,0.58,19,0.825,44.4,62.2,neutro,3.46,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Pedro Morisco,CFC,Goleiro,Provável,8.68,-0.55,5.36,17,False,PAL,baixa,0.387,6.3,5.07,0.946,1.0,5.058,0.379,neutro,0.583,18,0.025,-38.9,33.0,desfavoravel,3.44,False,TITULAR,0.86,0.548,0.925,1.786,2.0
+Tiago Volpi,RBB,Goleiro,Provável,9.29,-0.88,5.43,26,True,FLU,baixa,0.598,2.1,3.62,0.667,1.0,5.191,0.331,neutro,0.559,21,0.2,22.2,51.9,neutro,3.89,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Mycael,CAP,Goleiro,Provável,7.0,-0.73,3.82,12,True,SAO,baixa,0.626,0.9,3.4,0.89,1.0,4.058,-0.013,neutro,0.58,19,0.825,44.4,62.2,neutro,3.46,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
 Rossi,FLA,Goleiro,Provável,8.58,0.0,4.64,34,True,CHA,estavel,0.87,4.6,2.73,0.588,1.0,4.597,-0.019,neutro,0.536,23,0.95,70.3,76.5,neutro,4.04,False,TITULAR,1.168,1.345,1.0,0.8,14.0
-Walter,MIR,Goleiro,Provável,7.04,0.46,3.87,28,False,GRE,estavel,0.242,11.5,3.33,0.86,1.0,3.991,-0.089,neutro,0.567,20,0.375,-31.5,42.6,neutro,3.46,False,TITULAR,0.881,0.604,1.083,0.888,1.0
-Hugo Souza,COR,Goleiro,Provável,8.52,-0.87,4.49,31,False,REM,baixa,0.546,0.3,2.72,0.606,1.0,4.475,-0.115,neutro,0.525,25,0.75,-11.1,63.6,neutro,4.01,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Walter,MIR,Goleiro,Provável,7.04,0.46,3.87,28,False,GRE,estavel,0.233,11.5,3.33,0.86,1.0,3.991,-0.089,neutro,0.567,20,0.375,-31.5,42.6,neutro,3.46,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Hugo Souza,COR,Goleiro,Provável,8.52,-0.87,4.49,31,False,REM,baixa,0.544,0.3,2.72,0.606,1.0,4.475,-0.115,neutro,0.525,25,0.75,-11.1,63.6,neutro,4.01,False,TITULAR,1.682,0.336,1.41,1.619,5.0
 Everson,CAM,Goleiro,Provável,8.55,-0.18,4.31,25,False,BAH,estavel,0.269,0.6,2.91,0.675,1.0,4.335,-0.253,neutro,0.507,26,0.55,-26.0,42.1,neutro,3.25,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Rafael,SAO,Goleiro,Provável,7.6,0.0,3.59,33,False,CAP,estavel,0.133,3.6,2.38,0.663,1.0,3.751,-0.501,armadilha_leve,0.494,29,0.125,-44.4,32.1,desfavoravel,3.24,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Cássio,CRU,Goleiro,Provável,6.89,0.0,1.32,5,True,INT,estavel,0.428,1.3,1.32,1.0,0.625,3.225,-0.746,armadilha_leve,0.293,33,0.65,40.7,68.5,neutro,3.74,False,WATCH,1.11,0.592,1.057,1.359,7.0
+Rafael,SAO,Goleiro,Provável,7.6,0.0,3.59,33,False,CAP,estavel,0.138,3.6,2.38,0.663,1.0,3.751,-0.501,armadilha_leve,0.494,29,0.125,-44.4,32.3,desfavoravel,3.24,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Cássio,CRU,Goleiro,Provável,6.89,0.0,1.32,5,True,INT,estavel,0.429,1.3,1.32,1.0,0.625,3.225,-0.746,armadilha_leve,0.293,33,0.65,40.7,68.3,neutro,3.73,False,WATCH,1.11,0.592,1.057,1.359,7.0
 Léo Jardim,VAS,Goleiro,Provável,7.33,1.43,2.98,35,True,VIT,alta,0.641,12.8,2.27,0.762,1.0,3.247,-0.878,armadilha_leve,0.443,30,0.65,38.9,69.1,neutro,3.95,False,WATCH,1.359,0.427,1.514,1.428,1.0
-Vitor Eudes,FLU,Goleiro,Provável,2.0,0.0,0.0,0,False,RBB,estavel,0.198,0.0,0.0,0.0,0.0,0.0,-1.021,armadilha_leve,0.0,45,0.25,-22.2,43.5,neutro,1.17,False,WATCH,0.909,0.344,1.126,0.705,-1.0
-Pedro Lima,SAO,Lateral,Provável,11.88,0.0,8.89,9,False,CAP,estavel,0.133,8.9,6.0,0.675,1.0,7.193,1.804,valor_oculto,0.605,35,0.125,-44.4,31.3,desfavoravel,5.23,False,TITULAR,1.033,1.057,0.793,1.776,2.0
+Vitor Eudes,FLU,Goleiro,Provável,2.0,0.0,0.0,0,False,RBB,estavel,0.179,0.0,0.0,0.0,0.0,0.0,-1.021,armadilha_leve,0.0,45,0.25,-22.2,43.5,neutro,1.17,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Pedro Lima,SAO,Lateral,Provável,11.88,0.0,8.89,9,False,CAP,estavel,0.138,8.9,6.0,0.675,1.0,7.193,1.804,valor_oculto,0.605,35,0.125,-44.4,31.5,desfavoravel,5.23,False,TITULAR,1.033,1.057,0.793,1.776,2.0
 Heitor,CHA,Lateral,Provável,7.6,0.0,6.1,6,False,FLA,estavel,0.045,6.1,4.77,0.782,0.75,5.634,1.492,valor_bom,0.556,53,0.025,-70.3,26.6,desfavoravel,3.45,False,TITULAR,1.0,0.8,1.168,1.345,1.0
-Júlio Fidelis,FLU,Lateral,Provável,4.17,0.0,4.38,4,False,RBB,estavel,0.198,4.4,3.63,0.829,0.5,3.853,1.341,valor_bom,0.462,80,0.25,-22.2,42.9,neutro,4.48,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Júlio Fidelis,FLU,Lateral,Provável,4.17,0.0,4.38,4,False,RBB,estavel,0.179,4.4,3.63,0.829,0.5,3.853,1.341,valor_bom,0.462,80,0.25,-22.2,42.8,neutro,4.48,False,WATCH,0.909,0.344,1.126,0.705,-1.0
 Luciano Juba,BAH,Lateral,Provável,10.74,0.05,6.77,33,True,CAM,estavel,0.492,2.3,3.65,0.539,1.0,6.48,1.262,valor_bom,0.603,38,0.65,26.0,62.8,favoravel,4.85,True,TITULAR,0.996,1.102,0.164,0.86,1.0
-Matheus Bidu,COR,Lateral,Provável,11.96,-0.6,7.16,29,False,REM,baixa,0.546,3.1,4.92,0.687,1.0,6.754,1.196,valor_bom,0.565,50,0.75,-11.1,63.3,neutro,4.58,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Ryan Augusto,RBB,Lateral,Provável,4.43,-1.05,4.02,13,True,FLU,baixa,0.569,4.0,3.33,0.828,1.0,3.856,1.132,valor_bom,0.87,2,0.2,22.2,51.2,neutro,3.67,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Matheus Bidu,COR,Lateral,Provável,11.96,-0.6,7.16,29,False,REM,baixa,0.544,3.1,4.92,0.687,1.0,6.754,1.196,valor_bom,0.565,50,0.75,-11.1,63.3,neutro,4.58,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Ryan Augusto,RBB,Lateral,Provável,4.43,-1.05,4.02,13,True,FLU,baixa,0.598,4.0,3.33,0.828,1.0,3.856,1.132,valor_bom,0.87,2,0.2,22.2,51.4,neutro,3.67,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
 Cuiabano,VAS,Lateral,Provável,13.0,0.62,7.46,25,True,VIT,alta,0.641,9.9,5.94,0.796,1.0,6.932,1.097,valor_bom,0.533,64,0.65,38.9,68.9,favoravel,4.64,True,TITULAR,1.359,0.427,1.514,1.428,1.0
-Marlon,GRE,Lateral,Provável,9.52,-0.21,6.13,17,True,MIR,estavel,0.491,5.1,4.25,0.693,1.0,5.859,0.916,valor_bom,0.615,31,0.825,31.5,68.0,favoravel,4.53,True,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Marlon,GRE,Lateral,Provável,9.52,-0.21,6.13,17,True,MIR,estavel,0.503,5.1,4.25,0.693,1.0,5.859,0.916,valor_bom,0.615,31,0.825,31.5,68.0,favoravel,4.53,True,TITULAR,1.083,0.888,0.881,0.604,-1.0
 Mateus Silva,VIT,Lateral,Provável,7.21,-1.46,5.72,14,False,VAS,baixa,0.151,0.2,4.01,0.701,1.0,4.945,0.781,valor_bom,0.686,12,0.375,-38.9,35.1,desfavoravel,3.77,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Iago,SAO,Lateral,Provável,6.2,0.0,4.94,16,False,CAP,estavel,0.133,4.9,3.32,0.672,1.0,4.49,0.748,valor_bom,0.724,7,0.125,-44.4,31.3,desfavoravel,3.29,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Esquivel,CAP,Lateral,Provável,7.77,0.24,5.07,24,True,SAO,estavel,0.644,5.2,3.57,0.704,1.0,5.124,0.732,valor_bom,0.659,19,0.825,44.4,61.9,favoravel,4.54,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
-Matheuzinho,COR,Lateral,Provável,11.08,0.01,6.33,29,False,REM,estavel,0.546,7.5,4.67,0.738,1.0,6.104,0.64,valor_bom,0.551,58,0.75,-11.1,63.3,neutro,4.45,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Benavídez,CAP,Lateral,Provável,7.61,0.29,4.88,24,True,SAO,estavel,0.644,5.0,2.92,0.598,1.0,4.981,0.622,valor_bom,0.655,21,0.825,44.4,61.9,favoravel,4.06,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Iago,SAO,Lateral,Provável,6.2,0.0,4.94,16,False,CAP,estavel,0.138,4.9,3.32,0.672,1.0,4.49,0.748,valor_bom,0.724,7,0.125,-44.4,31.5,desfavoravel,3.29,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Esquivel,CAP,Lateral,Provável,7.77,0.24,5.07,24,True,SAO,estavel,0.626,5.2,3.57,0.704,1.0,5.124,0.732,valor_bom,0.659,19,0.825,44.4,61.9,favoravel,4.54,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Matheuzinho,COR,Lateral,Provável,11.08,0.01,6.33,29,False,REM,estavel,0.544,7.5,4.67,0.738,1.0,6.104,0.64,valor_bom,0.551,58,0.75,-11.1,63.3,neutro,4.45,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Benavídez,CAP,Lateral,Provável,7.61,0.29,4.88,24,True,SAO,estavel,0.626,5.0,2.92,0.598,1.0,4.981,0.622,valor_bom,0.655,21,0.825,44.4,61.9,favoravel,4.06,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
 Natanael,CAM,Lateral,Provável,8.38,-0.12,5.09,24,False,BAH,estavel,0.269,1.7,3.96,0.778,1.0,5.139,0.46,neutro,0.613,33,0.55,-26.0,41.4,neutro,4.54,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Varela,FLA,Lateral,Provável,7.79,0.0,4.73,27,True,CHA,estavel,0.87,4.7,2.4,0.507,1.0,4.857,0.368,neutro,0.623,28,0.95,70.3,76.5,favoravel,4.07,False,TITULAR,1.168,1.345,1.0,0.8,14.0
-Khellven,PAL,Lateral,Provável,5.82,0.0,4.16,24,True,CFC,estavel,0.316,4.2,2.41,0.579,1.0,4.017,0.357,neutro,0.69,11,0.45,38.9,50.1,neutro,3.8,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
-Juninho Capixaba,RBB,Lateral,Provável,11.63,-0.83,6.12,31,True,FLU,baixa,0.569,1.2,4.25,0.694,1.0,5.949,0.241,neutro,0.512,69,0.2,22.2,51.2,neutro,4.47,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
-Aguirre,INT,Lateral,Provável,7.94,1.93,4.55,27,False,CRU,alta,0.312,16.0,3.14,0.69,1.0,4.718,0.111,neutro,0.594,39,0.125,-40.7,27.8,desfavoravel,3.74,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+Varela,FLA,Lateral,Provável,7.79,0.0,4.73,27,True,CHA,estavel,0.87,4.7,2.4,0.507,1.0,4.857,0.368,neutro,0.623,28,0.95,70.3,76.4,favoravel,4.06,False,TITULAR,1.168,1.345,1.0,0.8,14.0
+Khellven,PAL,Lateral,Provável,5.82,0.0,4.16,24,True,CFC,estavel,0.351,4.2,2.41,0.579,1.0,4.017,0.357,neutro,0.69,11,0.45,38.9,50.2,neutro,3.8,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
+Juninho Capixaba,RBB,Lateral,Provável,11.63,-0.83,6.12,31,True,FLU,baixa,0.598,1.2,4.25,0.694,1.0,5.949,0.241,neutro,0.512,69,0.2,22.2,51.4,neutro,4.47,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Aguirre,INT,Lateral,Provável,7.94,1.93,4.55,27,False,CRU,alta,0.313,16.0,3.14,0.69,1.0,4.718,0.111,neutro,0.594,39,0.125,-40.7,27.6,desfavoravel,3.74,False,TITULAR,1.057,1.359,1.11,0.592,1.0
 Jamerson,VIT,Lateral,Provável,7.29,1.0,4.72,22,False,VAS,alta,0.151,6.5,3.9,0.826,1.0,4.419,0.042,neutro,0.606,34,0.375,-38.9,35.1,desfavoravel,3.29,False,WATCH,1.514,1.428,1.359,0.427,-1.0
-Matheus Bahia,INT,Lateral,Provável,9.41,2.3,5.11,25,False,CRU,alta,0.312,18.5,3.19,0.624,1.0,5.152,0.025,neutro,0.548,60,0.125,-40.7,27.8,desfavoravel,4.11,False,TITULAR,1.057,1.359,1.11,0.592,1.0
-Daniel Borges,MIR,Lateral,Provável,6.47,0.0,4.62,6,False,GRE,estavel,0.242,4.6,3.62,0.784,0.75,4.031,-0.02,neutro,0.467,78,0.375,-31.5,42.0,neutro,3.87,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Matheus Bahia,INT,Lateral,Provável,9.41,2.3,5.11,25,False,CRU,alta,0.313,18.5,3.19,0.624,1.0,5.152,0.025,neutro,0.548,60,0.125,-40.7,27.6,desfavoravel,4.11,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+Daniel Borges,MIR,Lateral,Provável,6.47,0.0,4.62,6,False,GRE,estavel,0.233,4.6,3.62,0.784,0.75,4.031,-0.02,neutro,0.467,78,0.375,-31.5,41.9,neutro,3.87,False,TITULAR,0.881,0.604,1.083,0.888,1.0
 Vitinho,BOT,Lateral,Provável,8.94,-0.49,4.73,31,False,SAN,estavel,0.236,3.0,3.57,0.755,1.0,4.844,-0.183,neutro,0.542,61,0.9,-18.5,53.9,neutro,3.75,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
 Renan Lodi,CAM,Lateral,Provável,9.96,0.44,5.04,28,False,BAH,estavel,0.269,5.3,3.54,0.702,1.0,5.094,-0.275,neutro,0.511,71,0.55,-26.0,41.4,neutro,3.72,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
 Bruno Tubarão,CHA,Lateral,Provável,2.75,0.0,1.46,7,False,FLA,estavel,0.045,1.5,1.46,1.0,0.875,1.537,-0.332,neutro,0.489,75,0.025,-70.3,26.6,desfavoravel,1.87,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Felipe Jonatan,CFC,Lateral,Provável,4.29,-0.83,2.1,21,False,PAL,baixa,0.429,0.2,1.53,0.729,1.0,2.511,-0.536,armadilha_leve,0.585,44,0.025,-38.9,32.3,desfavoravel,3.11,False,WATCH,0.86,0.548,0.925,1.786,2.0
-Tinga,CFC,Lateral,Provável,6.51,-0.3,3.64,24,False,PAL,estavel,0.429,7.7,2.39,0.657,1.0,3.627,-0.578,armadilha_leve,0.557,52,0.025,-38.9,32.3,desfavoravel,3.2,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Felipe Jonatan,CFC,Lateral,Provável,4.29,-0.83,2.1,21,False,PAL,baixa,0.387,0.2,1.53,0.729,1.0,2.511,-0.536,armadilha_leve,0.585,44,0.025,-38.9,32.1,desfavoravel,3.11,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Tinga,CFC,Lateral,Provável,6.51,-0.3,3.64,24,False,PAL,estavel,0.387,7.7,2.39,0.657,1.0,3.627,-0.578,armadilha_leve,0.557,52,0.025,-38.9,32.1,desfavoravel,3.2,False,WATCH,0.86,0.548,0.925,1.786,2.0
 Rodinei,SAN,Lateral,Provável,6.01,0.51,3.1,10,True,BOT,alta,0.527,4.2,2.0,0.645,1.0,3.318,-0.688,armadilha_leve,0.552,57,0.45,18.5,55.6,neutro,3.61,False,WATCH,0.685,0.838,0.617,1.11,1.0
-Guilherme Arana,FLU,Lateral,Provável,8.08,0.0,3.67,21,False,RBB,estavel,0.198,3.7,2.67,0.728,1.0,4.115,-0.756,armadilha_leve,0.509,72,0.25,-22.2,42.9,neutro,3.5,False,WATCH,0.909,0.344,1.126,0.705,-1.0
-Gabriel Rojas,CRU,Lateral,Provável,5.65,0.0,2.72,13,True,INT,estavel,0.428,2.7,2.26,0.831,1.0,3.051,-0.813,armadilha_leve,0.54,62,0.65,40.7,68.3,neutro,3.41,False,WATCH,1.11,0.592,1.057,1.359,7.0
+Guilherme Arana,FLU,Lateral,Provável,8.08,0.0,3.67,21,False,RBB,estavel,0.179,3.7,2.67,0.728,1.0,4.115,-0.756,armadilha_leve,0.509,72,0.25,-22.2,42.8,neutro,3.5,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Gabriel Rojas,CRU,Lateral,Provável,5.65,0.0,2.72,13,True,INT,estavel,0.429,2.7,2.26,0.831,1.0,3.051,-0.813,armadilha_leve,0.54,62,0.65,40.7,68.1,neutro,3.4,False,WATCH,1.11,0.592,1.057,1.359,7.0
 Alex Telles,BOT,Lateral,Provável,10.42,1.68,4.62,30,False,SAN,alta,0.236,14.4,2.55,0.552,1.0,4.76,-0.896,armadilha_leve,0.457,82,0.9,-18.5,53.9,neutro,3.9,False,WATCH,0.617,1.11,0.685,0.838,-1.0
 Fernando,CHA,Lateral,Provável,3.34,0.0,1.49,14,False,FLA,estavel,0.045,1.5,1.28,0.859,1.0,1.532,-0.973,armadilha_leve,0.459,81,0.025,-70.3,26.6,desfavoravel,2.17,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Reinaldo,MIR,Lateral,Provável,8.48,0.43,3.6,29,False,GRE,estavel,0.242,6.2,2.01,0.558,1.0,3.964,-1.143,armadilha_leve,0.467,78,0.375,-31.5,42.0,neutro,3.82,False,WATCH,0.881,0.604,1.083,0.888,1.0
+Reinaldo,MIR,Lateral,Provável,8.48,0.43,3.6,29,False,GRE,estavel,0.233,6.2,2.01,0.558,1.0,3.964,-1.143,armadilha_leve,0.467,78,0.375,-31.5,41.9,neutro,3.81,False,WATCH,0.881,0.604,1.083,0.888,1.0
 Paulo Henrique,VAS,Lateral,Provável,6.97,0.0,3.02,24,True,VIT,estavel,0.641,3.0,2.35,0.778,1.0,3.162,-1.452,armadilha_leve,0.454,83,0.65,38.9,68.9,neutro,3.46,False,WATCH,1.359,0.427,1.514,1.428,1.0
 Neymar,SAN,Meia,Provável,20.73,2.27,9.91,18,True,BOT,alta,0.527,21.9,6.3,0.636,1.0,8.131,2.363,valor_oculto,0.392,153,0.9,18.5,58.8,neutro,5.2,False,TITULAR,0.685,0.838,0.617,1.11,1.0
-Matheus Pereira,CRU,Meia,Provável,14.77,0.0,7.67,31,True,INT,estavel,0.428,7.7,4.77,0.622,1.0,6.944,1.974,valor_oculto,0.47,113,0.5,40.7,64.6,favoravel,4.29,True,TITULAR,1.11,0.592,1.057,1.359,7.0
+Matheus Pereira,CRU,Meia,Provável,14.77,0.0,7.67,31,True,INT,estavel,0.429,7.7,4.77,0.622,1.0,6.944,1.974,valor_oculto,0.47,113,0.5,40.7,64.8,favoravel,4.3,True,TITULAR,1.11,0.592,1.057,1.359,7.0
 Gustavo Henrique,SAN,Meia,Provável,4.73,-0.68,4.52,21,True,BOT,baixa,0.527,0.4,4.52,1.0,1.0,3.874,1.72,valor_oculto,0.819,1,0.9,18.5,58.8,neutro,3.79,False,TITULAR,0.685,0.838,0.617,1.11,1.0
 David,CHA,Meia,Provável,1.12,0.0,0.77,14,False,FLA,estavel,0.045,0.8,0.77,1.0,1.0,0.888,1.513,valor_oculto,0.793,2,0.1,-70.3,29.4,desfavoravel,1.43,False,BANCO,1.0,0.8,1.168,1.345,1.0
 Acevedo,BAH,Meia,Provável,6.23,0.0,4.32,32,True,CAM,estavel,0.492,4.3,4.01,0.928,1.0,4.282,1.35,valor_bom,0.687,8,0.15,26.0,42.6,neutro,3.12,False,TITULAR,0.996,1.102,0.164,0.86,1.0
-Lescano,VAS,Meia,Provável,11.23,1.31,6.81,11,True,VIT,alta,0.641,10.2,4.99,0.733,1.0,5.681,1.201,valor_bom,0.506,92,0.95,38.9,82.5,favoravel,4.54,False,TITULAR,1.359,0.427,1.514,1.428,1.0
+Lescano,VAS,Meia,Provável,11.23,1.31,6.81,11,True,VIT,alta,0.641,10.2,4.99,0.733,1.0,5.681,1.201,valor_bom,0.506,92,0.95,38.9,82.6,favoravel,4.54,False,TITULAR,1.359,0.427,1.514,1.428,1.0
 Baralhas,VIT,Meia,Provável,10.96,0.54,6.19,19,False,VAS,alta,0.151,14.2,4.61,0.745,1.0,5.58,1.148,valor_bom,0.509,89,0.95,-38.9,54.2,neutro,4.06,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-José Welison,REM,Meia,Provável,3.79,0.0,3.14,29,True,COR,estavel,0.186,3.1,2.97,0.946,1.0,2.932,1.101,valor_bom,0.774,4,0.4,11.1,43.1,neutro,2.89,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+José Welison,REM,Meia,Provável,3.79,0.0,3.14,29,True,COR,estavel,0.187,3.1,2.97,0.946,1.0,2.932,1.101,valor_bom,0.774,4,0.4,11.1,43.0,neutro,2.89,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
 Max,CHA,Meia,Provável,6.18,0.0,3.9,6,False,FLA,estavel,0.045,3.9,3.07,0.787,0.75,4.031,1.018,valor_bom,0.489,102,0.1,-70.3,29.4,desfavoravel,3.28,False,TITULAR,1.0,0.8,1.168,1.345,1.0
-João Cruz,CAP,Meia,Provável,6.18,-0.52,3.97,28,True,SAO,baixa,0.644,5.2,2.54,0.64,1.0,4.005,0.98,valor_bom,0.648,15,0.5,44.4,52.2,neutro,3.48,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+João Cruz,CAP,Meia,Provável,6.18,-0.52,3.97,28,True,SAO,baixa,0.626,5.2,2.54,0.64,1.0,4.005,0.98,valor_bom,0.648,15,0.5,44.4,51.5,neutro,3.47,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
 Gabriel Bontempo,SAN,Meia,Provável,6.11,0.92,3.92,29,True,BOT,alta,0.527,7.4,3.4,0.867,1.0,3.965,0.963,valor_bom,0.649,14,0.9,18.5,58.8,neutro,3.58,False,TITULAR,0.685,0.838,0.617,1.11,1.0
 Matheuzinho,VIT,Meia,Provável,6.23,-0.08,3.93,31,False,VAS,estavel,0.151,2.7,2.64,0.672,1.0,3.971,0.903,valor_bom,0.637,19,0.95,-38.9,54.2,neutro,3.56,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Nonato,FLU,Meia,Provável,5.78,0.0,3.66,22,False,RBB,estavel,0.198,3.7,2.75,0.751,1.0,3.785,0.899,valor_bom,0.655,13,0.3,-22.2,36.5,desfavoravel,3.03,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
-Zé Lucas,CRU,Meia,Provável,6.23,0.0,3.77,14,True,INT,estavel,0.428,3.8,3.06,0.812,1.0,3.901,0.802,valor_bom,0.626,23,0.5,40.7,64.6,favoravel,3.78,False,TITULAR,1.11,0.592,1.057,1.359,7.0
-Danilo,BOT,Meia,Provável,13.01,0.22,6.32,25,False,SAN,estavel,0.236,4.3,4.32,0.684,1.0,5.789,0.798,valor_bom,0.445,133,0.85,-18.5,42.5,neutro,3.6,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
+Nonato,FLU,Meia,Provável,5.78,0.0,3.66,22,False,RBB,estavel,0.179,3.7,2.75,0.751,1.0,3.785,0.899,valor_bom,0.655,13,0.3,-22.2,36.6,desfavoravel,3.03,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
+Zé Lucas,CRU,Meia,Provável,6.23,0.0,3.77,14,True,INT,estavel,0.429,3.8,3.06,0.812,1.0,3.901,0.802,valor_bom,0.626,23,0.5,40.7,64.8,favoravel,3.78,False,TITULAR,1.11,0.592,1.057,1.359,7.0
+Danilo,BOT,Meia,Provável,13.01,0.22,6.32,25,False,SAN,estavel,0.236,4.3,4.32,0.684,1.0,5.789,0.798,valor_bom,0.445,133,0.85,-18.5,42.6,neutro,3.6,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
 Rodrigo Nestor,BAH,Meia,Provável,7.78,1.71,4.54,29,True,CAM,alta,0.492,14.1,3.33,0.733,1.0,4.451,0.794,valor_bom,0.572,45,0.15,26.0,42.6,neutro,4.13,False,TITULAR,0.996,1.102,0.164,0.86,1.0
 Bernard,CAM,Meia,Provável,5.07,-0.13,3.75,27,False,BAH,estavel,0.269,0.6,2.27,0.605,1.0,3.391,0.787,valor_bom,0.669,11,0.525,-26.0,31.4,desfavoravel,3.39,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Alan Patrick,INT,Meia,Provável,7.88,0.68,4.56,29,False,CRU,alta,0.312,4.8,3.18,0.697,1.0,4.467,0.771,valor_bom,0.567,48,0.4,-40.7,34.9,desfavoravel,3.46,False,TITULAR,1.057,1.359,1.11,0.592,1.0
-André,COR,Meia,Provável,6.0,0.0,3.66,23,False,REM,estavel,0.546,3.7,2.36,0.645,1.0,3.781,0.762,valor_bom,0.63,22,0.75,-11.1,73.3,favoravel_visitante,3.74,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Luiz Gustavo,CAP,Meia,Provável,6.64,0.12,3.99,27,True,SAO,estavel,0.644,4.5,3.25,0.815,1.0,4.022,0.749,valor_bom,0.606,29,0.5,44.4,52.2,neutro,3.12,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
-Jadson,CAP,Meia,Provável,5.51,-0.24,3.37,28,True,SAO,estavel,0.644,4.2,3.19,0.947,1.0,3.539,0.712,valor_bom,0.642,17,0.5,44.4,52.2,neutro,3.14,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
-Villasanti,GRE,Meia,Provável,6.67,0.15,3.94,15,True,MIR,estavel,0.491,3.0,3.61,0.916,1.0,4.006,0.71,valor_bom,0.601,31,0.5,31.5,50.1,neutro,3.78,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
-Josué,CFC,Meia,Provável,8.1,1.84,4.58,32,False,PAL,alta,0.429,16.4,2.71,0.592,1.0,4.49,0.703,valor_bom,0.554,56,0.05,-38.9,35.5,desfavoravel,3.52,False,TITULAR,0.86,0.548,0.925,1.786,2.0
+Alan Patrick,INT,Meia,Provável,7.88,0.68,4.56,29,False,CRU,alta,0.313,4.8,3.18,0.697,1.0,4.467,0.771,valor_bom,0.567,48,0.4,-40.7,35.2,desfavoravel,3.47,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+André,COR,Meia,Provável,6.0,0.0,3.66,23,False,REM,estavel,0.544,3.7,2.36,0.645,1.0,3.781,0.762,valor_bom,0.63,22,0.75,-11.1,73.2,favoravel_visitante,3.74,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Luiz Gustavo,CAP,Meia,Provável,6.64,0.12,3.99,27,True,SAO,estavel,0.626,4.5,3.25,0.815,1.0,4.022,0.749,valor_bom,0.606,29,0.5,44.4,51.5,neutro,3.11,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Jadson,CAP,Meia,Provável,5.51,-0.24,3.37,28,True,SAO,estavel,0.626,4.2,3.19,0.947,1.0,3.539,0.712,valor_bom,0.642,17,0.5,44.4,51.5,neutro,3.12,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Villasanti,GRE,Meia,Provável,6.67,0.15,3.94,15,True,MIR,estavel,0.503,3.0,3.61,0.916,1.0,4.006,0.71,valor_bom,0.601,31,0.5,31.5,50.3,neutro,3.79,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Josué,CFC,Meia,Provável,8.1,1.84,4.58,32,False,PAL,alta,0.387,16.4,2.71,0.592,1.0,4.49,0.703,valor_bom,0.554,56,0.05,-38.9,35.0,desfavoravel,3.51,False,TITULAR,0.86,0.548,0.925,1.786,2.0
 Yago Felipe,CHA,Meia,Provável,7.66,0.0,4.45,11,False,FLA,estavel,0.045,4.5,4.0,0.899,1.0,4.315,0.655,valor_bom,0.563,51,0.1,-70.3,29.4,desfavoravel,2.88,False,TITULAR,1.0,0.8,1.168,1.345,1.0
-Gerson,CRU,Meia,Provável,8.13,0.0,4.53,30,True,INT,estavel,0.428,4.5,3.86,0.852,1.0,4.446,0.626,valor_bom,0.547,61,0.5,40.7,64.6,favoravel,3.52,False,TITULAR,1.11,0.592,1.057,1.359,7.0
-Djhordney,SAO,Meia,Provável,2.39,0.0,1.88,13,False,CAP,estavel,0.133,1.9,1.88,1.0,1.0,1.581,0.579,valor_bom,0.662,12,0.525,-44.4,47.4,neutro,2.32,False,BANCO,1.033,1.057,0.793,1.776,2.0
-Thiago Mendes,VAS,Meia,Provável,7.44,-0.06,4.19,32,True,VIT,estavel,0.641,4.0,3.1,0.74,1.0,4.178,0.564,valor_bom,0.562,52,0.95,38.9,82.5,favoravel,4.3,False,TITULAR,1.359,0.427,1.514,1.428,1.0
-Picco,REM,Meia,Provável,6.05,0.0,3.54,31,True,COR,estavel,0.186,3.5,3.06,0.864,1.0,3.661,0.56,valor_bom,0.605,30,0.4,11.1,43.1,neutro,3.32,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Gerson,CRU,Meia,Provável,8.13,0.0,4.53,30,True,INT,estavel,0.429,4.5,3.86,0.852,1.0,4.446,0.626,valor_bom,0.547,61,0.5,40.7,64.8,favoravel,3.53,False,TITULAR,1.11,0.592,1.057,1.359,7.0
+Djhordney,SAO,Meia,Provável,2.39,0.0,1.88,13,False,CAP,estavel,0.138,1.9,1.88,1.0,1.0,1.581,0.579,valor_bom,0.662,12,0.525,-44.4,46.9,neutro,2.31,False,BANCO,1.033,1.057,0.793,1.776,2.0
+Thiago Mendes,VAS,Meia,Provável,7.44,-0.06,4.19,32,True,VIT,estavel,0.641,4.0,3.1,0.74,1.0,4.178,0.564,valor_bom,0.562,52,0.95,38.9,82.6,favoravel,4.3,False,TITULAR,1.359,0.427,1.514,1.428,1.0
+Picco,REM,Meia,Provável,6.05,0.0,3.54,31,True,COR,estavel,0.187,3.5,3.06,0.864,1.0,3.661,0.56,valor_bom,0.605,30,0.4,11.1,43.0,neutro,3.32,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
 Emmanuel Martínez,VIT,Meia,Provável,6.17,0.0,3.52,26,False,VAS,estavel,0.151,3.5,3.33,0.946,1.0,3.663,0.493,neutro,0.594,35,0.95,-38.9,54.2,neutro,3.47,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Larson,PAL,Meia,Provável,1.77,0.0,0.74,9,True,CFC,estavel,0.316,0.7,0.74,1.0,1.0,0.907,0.44,neutro,0.512,87,0.8,38.9,53.2,neutro,2.06,False,BANCO,0.925,1.786,0.86,0.548,-1.0
-Zé Ricardo,REM,Meia,Provável,4.28,0.0,2.84,31,True,COR,estavel,0.186,2.8,2.52,0.887,1.0,2.704,0.372,neutro,0.632,21,0.4,11.1,43.1,neutro,2.62,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
-Luis Pacheco,PAL,Meia,Provável,1.72,0.0,0.3,6,True,CFC,estavel,0.316,0.3,0.3,1.0,0.75,0.754,0.294,neutro,0.329,166,0.8,38.9,53.2,neutro,2.01,False,BANCO,0.925,1.786,0.86,0.548,-1.0
-Garro,COR,Meia,Provável,9.51,-0.12,4.72,31,False,REM,estavel,0.546,0.9,3.27,0.693,1.0,4.599,0.267,neutro,0.484,104,0.75,-11.1,73.3,favoravel_visitante,3.95,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Medina,BOT,Meia,Provável,6.49,-0.06,3.43,26,False,SAN,estavel,0.236,2.3,3.05,0.889,1.0,3.595,0.216,neutro,0.554,56,0.85,-18.5,42.5,neutro,2.9,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
-Huguinho,BOT,Meia,Provável,4.29,-0.47,2.76,16,False,SAN,estavel,0.236,2.8,2.45,0.888,1.0,2.566,0.165,neutro,0.598,33,0.85,-18.5,42.5,neutro,2.49,False,WATCH,0.617,1.11,0.685,0.838,-1.0
-Neto Moura,MIR,Meia,Provável,3.97,-0.43,2.33,21,False,GRE,estavel,0.242,2.7,2.09,0.897,1.0,2.288,0.022,neutro,0.576,42,0.7,-31.5,43.8,neutro,2.96,False,TITULAR,0.881,0.604,1.083,0.888,1.0
-Santiago Sosa,VAS,Meia,Provável,7.14,-0.2,3.45,14,True,VIT,estavel,0.641,3.9,3.45,1.0,1.0,3.697,0.02,neutro,0.518,81,0.95,38.9,82.5,favoravel,3.69,False,TITULAR,1.359,0.427,1.514,1.428,1.0
+Larson,PAL,Meia,Provável,1.77,0.0,0.74,9,True,CFC,estavel,0.351,0.7,0.74,1.0,1.0,0.907,0.44,neutro,0.512,87,0.8,38.9,53.5,neutro,2.07,False,BANCO,0.925,1.786,0.86,0.548,-1.0
+Zé Ricardo,REM,Meia,Provável,4.28,0.0,2.84,31,True,COR,estavel,0.187,2.8,2.52,0.887,1.0,2.704,0.372,neutro,0.632,21,0.4,11.1,43.0,neutro,2.61,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Luis Pacheco,PAL,Meia,Provável,1.72,0.0,0.3,6,True,CFC,estavel,0.351,0.3,0.3,1.0,0.75,0.754,0.294,neutro,0.329,166,0.8,38.9,53.5,neutro,2.02,False,BANCO,0.925,1.786,0.86,0.548,-1.0
+Garro,COR,Meia,Provável,9.51,-0.12,4.72,31,False,REM,estavel,0.544,0.9,3.27,0.693,1.0,4.599,0.267,neutro,0.484,104,0.75,-11.1,73.2,favoravel_visitante,3.95,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Medina,BOT,Meia,Provável,6.49,-0.06,3.43,26,False,SAN,estavel,0.236,2.3,3.05,0.889,1.0,3.595,0.216,neutro,0.554,56,0.85,-18.5,42.6,neutro,2.9,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
+Huguinho,BOT,Meia,Provável,4.29,-0.47,2.76,16,False,SAN,estavel,0.236,2.8,2.45,0.888,1.0,2.566,0.165,neutro,0.598,33,0.85,-18.5,42.6,neutro,2.49,False,WATCH,0.617,1.11,0.685,0.838,-1.0
+Neto Moura,MIR,Meia,Provável,3.97,-0.43,2.33,21,False,GRE,estavel,0.233,2.7,2.09,0.897,1.0,2.288,0.022,neutro,0.576,42,0.7,-31.5,43.9,neutro,2.96,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Santiago Sosa,VAS,Meia,Provável,7.14,-0.2,3.45,14,True,VIT,estavel,0.641,3.9,3.45,1.0,1.0,3.697,0.02,neutro,0.518,81,0.95,38.9,82.6,favoravel,3.69,False,TITULAR,1.359,0.427,1.514,1.428,1.0
 Fred,CAM,Meia,Provável,7.85,1.19,3.63,6,False,BAH,alta,0.269,8.1,3.63,1.0,0.75,3.916,-0.009,neutro,0.374,157,0.525,-26.0,31.4,desfavoravel,3.09,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Eduardo,MIR,Meia,Provável,7.27,1.34,3.59,27,False,GRE,alta,0.242,11.0,2.29,0.638,1.0,3.713,-0.022,neutro,0.511,88,0.7,-31.5,43.8,neutro,2.94,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Eduardo,MIR,Meia,Provável,7.27,1.34,3.59,27,False,GRE,alta,0.233,11.0,2.29,0.638,1.0,3.713,-0.022,neutro,0.511,88,0.7,-31.5,43.9,neutro,2.94,False,TITULAR,0.881,0.604,1.083,0.888,1.0
 Willian Arão,SAN,Meia,Provável,6.45,1.54,3.09,24,True,BOT,alta,0.527,9.7,2.67,0.864,1.0,3.35,-0.115,neutro,0.519,79,0.9,18.5,58.8,neutro,3.27,False,TITULAR,0.685,0.838,0.617,1.11,1.0
-Fabinho,RBB,Meia,Provável,3.04,0.16,1.79,18,True,FLU,estavel,0.569,3.0,1.79,1.0,1.0,1.576,-0.151,neutro,0.518,81,0.25,22.2,42.8,neutro,2.3,False,WATCH,1.126,0.705,0.909,0.344,-1.0
-Eric Ramires,RBB,Meia,Provável,2.56,-0.24,1.19,25,True,FLU,estavel,0.569,1.5,0.99,0.832,1.0,1.167,-0.219,neutro,0.456,128,0.25,22.2,42.8,neutro,2.14,False,WATCH,1.126,0.705,0.909,0.344,-1.0
-Newton,SAO,Meia,Provável,4.17,0.0,2.26,17,False,CAP,estavel,0.133,2.3,2.26,1.0,1.0,2.233,-0.22,neutro,0.535,68,0.525,-44.4,47.4,neutro,2.31,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Fabinho,RBB,Meia,Provável,3.04,0.16,1.79,18,True,FLU,estavel,0.598,3.0,1.79,1.0,1.0,1.576,-0.151,neutro,0.518,81,0.25,22.2,43.3,neutro,2.32,False,WATCH,1.126,0.705,0.909,0.344,-1.0
+Eric Ramires,RBB,Meia,Provável,2.56,-0.24,1.19,25,True,FLU,estavel,0.598,1.5,0.99,0.832,1.0,1.167,-0.219,neutro,0.456,128,0.25,22.2,43.3,neutro,2.16,False,WATCH,1.126,0.705,0.909,0.344,-1.0
+Newton,SAO,Meia,Provável,4.17,0.0,2.26,17,False,CAP,estavel,0.138,2.3,2.26,1.0,1.0,2.233,-0.22,neutro,0.535,68,0.525,-44.4,46.9,neutro,2.29,False,WATCH,1.033,1.057,0.793,1.776,2.0
 Jorginho,FLA,Meia,Provável,8.79,0.18,4.03,29,True,CHA,estavel,0.87,4.9,2.65,0.658,1.0,4.052,-0.228,neutro,0.461,123,0.85,70.3,75.8,neutro,4.04,False,TITULAR,1.168,1.345,1.0,0.8,14.0
-Breno Bidon,COR,Meia,Provável,8.62,-0.07,3.97,33,False,REM,estavel,0.546,5.3,3.36,0.846,1.0,4.001,-0.23,neutro,0.464,119,0.75,-11.1,73.3,neutro,3.8,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Emiliano Martínez,PAL,Meia,Provável,3.52,0.0,1.57,17,True,CFC,estavel,0.316,1.6,1.57,1.0,1.0,1.764,-0.342,neutro,0.501,97,0.8,38.9,53.2,neutro,2.42,False,WATCH,0.925,1.786,0.86,0.548,-1.0
-Ronaldo,INT,Meia,Provável,3.25,-0.19,1.76,19,False,CRU,estavel,0.312,1.8,1.5,0.852,1.0,1.563,-0.378,neutro,0.481,107,0.4,-40.7,34.9,desfavoravel,1.86,False,WATCH,1.057,1.359,1.11,0.592,1.0
-Thiago Maia,INT,Meia,Provável,4.75,0.54,2.49,20,False,CRU,alta,0.312,5.5,1.99,0.799,1.0,2.401,-0.415,neutro,0.505,94,0.4,-40.7,34.9,desfavoravel,2.34,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Breno Bidon,COR,Meia,Provável,8.62,-0.07,3.97,33,False,REM,estavel,0.544,5.3,3.36,0.846,1.0,4.001,-0.23,neutro,0.464,119,0.75,-11.1,73.2,neutro,3.8,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Emiliano Martínez,PAL,Meia,Provável,3.52,0.0,1.57,17,True,CFC,estavel,0.351,1.6,1.57,1.0,1.0,1.764,-0.342,neutro,0.501,97,0.8,38.9,53.5,neutro,2.43,False,WATCH,0.925,1.786,0.86,0.548,-1.0
+Ronaldo,INT,Meia,Provável,3.25,-0.19,1.76,19,False,CRU,estavel,0.313,1.8,1.5,0.852,1.0,1.563,-0.378,neutro,0.481,107,0.4,-40.7,35.2,desfavoravel,1.87,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Thiago Maia,INT,Meia,Provável,4.75,0.54,2.49,20,False,CRU,alta,0.313,5.5,1.99,0.799,1.0,2.401,-0.415,neutro,0.505,94,0.4,-40.7,35.2,desfavoravel,2.35,False,WATCH,1.057,1.359,1.11,0.592,1.0
 Arthur Melo,SAN,Meia,Provável,7.76,0.22,3.33,16,True,BOT,estavel,0.527,3.5,3.33,1.0,1.0,3.597,-0.426,neutro,0.464,119,0.9,18.5,58.8,neutro,3.82,False,TITULAR,0.685,0.838,0.617,1.11,1.0
-Felipe Anderson,PAL,Meia,Provável,7.95,0.0,3.5,25,True,CFC,estavel,0.316,3.5,2.7,0.771,1.0,3.653,-0.434,neutro,0.459,125,0.8,38.9,53.2,neutro,3.21,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
+Felipe Anderson,PAL,Meia,Provável,7.95,0.0,3.5,25,True,CFC,estavel,0.351,3.5,2.7,0.771,1.0,3.653,-0.434,neutro,0.459,125,0.8,38.9,53.5,neutro,3.22,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
 Alan Franco,CAM,Meia,Provável,4.14,-0.76,1.96,24,False,BAH,baixa,0.269,2.0,1.75,0.893,1.0,2.014,-0.511,armadilha_leve,0.486,103,0.525,-26.0,31.4,desfavoravel,1.93,False,WATCH,0.164,0.86,0.996,1.102,-1.0
-David Braga,REM,Meia,Provável,4.91,0.0,2.33,18,True,COR,estavel,0.186,2.3,1.77,0.76,1.0,2.283,-0.698,armadilha_leve,0.465,116,0.4,11.1,43.1,neutro,2.46,False,WATCH,1.41,1.619,1.682,0.336,-2.0
-Martinelli,FLU,Meia,Provável,5.17,0.0,2.47,23,False,RBB,estavel,0.198,2.5,1.82,0.737,1.0,2.394,-0.716,armadilha_leve,0.463,121,0.3,-22.2,36.5,desfavoravel,2.3,False,WATCH,0.909,0.344,1.126,0.705,-1.0
-Matheus Henrique,CRU,Meia,Provável,4.42,0.0,1.97,32,True,INT,estavel,0.428,2.0,1.66,0.843,1.0,2.011,-0.734,armadilha_leve,0.455,129,0.5,40.7,64.6,neutro,2.69,False,WATCH,1.11,0.592,1.057,1.359,7.0
+David Braga,REM,Meia,Provável,4.91,0.0,2.33,18,True,COR,estavel,0.187,2.3,1.77,0.76,1.0,2.283,-0.698,armadilha_leve,0.465,116,0.4,11.1,43.0,neutro,2.46,False,WATCH,1.41,1.619,1.682,0.336,-2.0
+Martinelli,FLU,Meia,Provável,5.17,0.0,2.47,23,False,RBB,estavel,0.179,2.5,1.82,0.737,1.0,2.394,-0.716,armadilha_leve,0.463,121,0.3,-22.2,36.6,desfavoravel,2.31,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Matheus Henrique,CRU,Meia,Provável,4.42,0.0,1.97,32,True,INT,estavel,0.429,2.0,1.66,0.843,1.0,2.011,-0.734,armadilha_leve,0.455,129,0.5,40.7,64.8,neutro,2.7,False,WATCH,1.11,0.592,1.057,1.359,7.0
 Castaño,CAM,Meia,Provável,3.61,-0.42,1.05,11,False,BAH,estavel,0.269,1.1,1.05,1.0,1.0,1.525,-0.767,armadilha_leve,0.422,146,0.525,-26.0,31.4,desfavoravel,1.71,False,WATCH,0.164,0.86,0.996,1.102,-1.0
-Montoro,BOT,Meia,Provável,6.74,0.18,2.58,27,False,SAN,estavel,0.236,4.3,2.02,0.783,1.0,2.934,-0.871,armadilha_leve,0.435,139,0.85,-18.5,42.5,neutro,2.75,False,WATCH,0.617,1.11,0.685,0.838,-1.0
-Pablo Maia,SAO,Meia,Provável,4.57,0.0,1.93,25,False,CAP,estavel,0.133,1.9,1.73,0.896,1.0,1.99,-0.876,armadilha_leve,0.435,139,0.525,-44.4,47.4,neutro,2.52,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Dodi,GRE,Meia,Provável,3.1,0.23,1.09,14,True,MIR,estavel,0.491,3.7,1.09,1.0,1.0,1.092,-0.908,armadilha_leve,0.352,164,0.5,31.5,50.1,neutro,2.45,False,WATCH,1.083,0.888,0.881,0.604,-1.0
-Villagra,INT,Meia,Provável,5.14,-0.06,2.26,27,False,CRU,estavel,0.312,2.9,2.26,1.0,1.0,2.241,-0.916,armadilha_leve,0.436,138,0.4,-40.7,34.9,desfavoravel,2.88,False,WATCH,1.057,1.359,1.11,0.592,1.0
-Nicolás Fonseca,CFC,Meia,Provável,3.21,0.21,0.81,8,False,PAL,estavel,0.429,2.6,0.81,1.0,1.0,0.952,-1.219,armadilha_leve,0.297,172,0.05,-38.9,35.5,desfavoravel,1.65,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Montoro,BOT,Meia,Provável,6.74,0.18,2.58,27,False,SAN,estavel,0.236,4.3,2.02,0.783,1.0,2.934,-0.871,armadilha_leve,0.435,139,0.85,-18.5,42.6,neutro,2.75,False,WATCH,0.617,1.11,0.685,0.838,-1.0
+Pablo Maia,SAO,Meia,Provável,4.57,0.0,1.93,25,False,CAP,estavel,0.138,1.9,1.73,0.896,1.0,1.99,-0.876,armadilha_leve,0.435,139,0.525,-44.4,46.9,neutro,2.51,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Dodi,GRE,Meia,Provável,3.1,0.23,1.09,14,True,MIR,estavel,0.503,3.7,1.09,1.0,1.0,1.092,-0.908,armadilha_leve,0.352,164,0.5,31.5,50.3,neutro,2.46,False,WATCH,1.083,0.888,0.881,0.604,-1.0
+Villagra,INT,Meia,Provável,5.14,-0.06,2.26,27,False,CRU,estavel,0.313,2.9,2.26,1.0,1.0,2.241,-0.916,armadilha_leve,0.436,138,0.4,-40.7,35.2,desfavoravel,2.89,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Nicolás Fonseca,CFC,Meia,Provável,3.21,0.21,0.81,8,False,PAL,estavel,0.387,2.6,0.81,1.0,1.0,0.952,-1.219,armadilha_leve,0.297,172,0.05,-38.9,35.0,desfavoravel,1.63,False,WATCH,0.86,0.548,0.925,1.786,2.0
 Saúl,FLA,Meia,Provável,5.12,0.0,1.65,13,True,CHA,estavel,0.87,1.6,1.27,0.77,1.0,1.851,-1.464,armadilha_leve,0.362,161,0.85,70.3,75.8,neutro,3.18,False,WATCH,1.168,1.345,1.0,0.8,14.0
-Vagner Mancini,RBB,Técnico,Provável,8.23,-0.72,5.34,34,True,FLU,baixa,0.569,2.1,5.34,1.0,1.0,5.272,1.647,valor_oculto,0.641,1,0.25,22.2,43.1,neutro,3.89,False,BANCO,1.126,0.705,0.909,0.344,-1.0
-Eduardo Baptista,INT,Técnico,Provável,10.55,1.15,6.43,8,False,CRU,alta,0.312,10.3,6.43,1.0,1.0,6.664,1.603,valor_oculto,0.632,3,0.4,-40.7,35.1,desfavoravel,4.47,False,TITULAR,1.057,1.359,1.11,0.592,1.0
-Clarence Seedorf,COR,Técnico,Provável,11.41,-0.54,7.34,6,False,REM,baixa,0.546,6.3,7.34,1.0,0.75,7.088,1.52,valor_oculto,0.466,18,0.75,-11.1,73.7,favoravel_visitante,5.18,True,TITULAR,1.682,0.336,1.41,1.619,5.0
-Odair Hellmann,CAP,Técnico,Provável,8.82,-0.66,5.62,34,True,SAO,baixa,0.644,3.8,5.62,1.0,1.0,5.6,1.457,valor_bom,0.635,2,0.5,44.4,52.5,neutro,4.11,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
-Abel Ferreira,PAL,Técnico,Provável,11.95,0.0,7.07,36,True,CFC,estavel,0.316,7.1,7.07,1.0,1.0,7.039,0.53,valor_bom,0.589,5,0.8,38.9,53.5,neutro,4.87,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
+Vagner Mancini,RBB,Técnico,Provável,8.23,-0.72,5.34,34,True,FLU,baixa,0.598,2.1,5.34,1.0,1.0,5.272,1.647,valor_oculto,0.641,1,0.25,22.2,43.5,neutro,3.89,False,BANCO,1.126,0.705,0.909,0.344,-1.0
+Eduardo Baptista,INT,Técnico,Provável,10.55,1.15,6.43,8,False,CRU,alta,0.313,10.3,6.43,1.0,1.0,6.664,1.603,valor_oculto,0.632,3,0.4,-40.7,35.4,desfavoravel,4.48,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+Clarence Seedorf,COR,Técnico,Provável,11.41,-0.54,7.34,6,False,REM,baixa,0.544,6.3,7.34,1.0,0.75,7.088,1.52,valor_oculto,0.466,18,0.75,-11.1,73.6,favoravel_visitante,5.18,True,TITULAR,1.682,0.336,1.41,1.619,5.0
+Odair Hellmann,CAP,Técnico,Provável,8.82,-0.66,5.62,34,True,SAO,baixa,0.626,3.8,5.62,1.0,1.0,5.6,1.457,valor_bom,0.635,2,0.5,44.4,51.7,neutro,4.1,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Abel Ferreira,PAL,Técnico,Provável,11.95,0.0,7.07,36,True,CFC,estavel,0.351,7.1,7.07,1.0,1.0,7.039,0.53,valor_bom,0.589,5,0.8,38.9,53.8,neutro,4.87,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
 Rafael Lacerda,VIT,Técnico,Provável,8.6,-0.56,5.23,18,False,VAS,baixa,0.151,5.3,5.23,1.0,1.0,5.155,0.509,valor_bom,0.599,4,0.95,-38.9,54.5,neutro,3.88,False,BANCO,1.514,1.428,1.359,0.427,-1.0
-Thiago Carpini,REM,Técnico,Provável,8.8,0.0,5.34,8,True,COR,estavel,0.186,5.3,5.34,1.0,1.0,5.162,0.126,neutro,0.587,6,0.4,11.1,43.3,neutro,4.18,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
-Guilherme Bossle,CFC,Técnico,Provável,8.57,-0.2,5.07,4,False,PAL,estavel,0.429,5.8,5.07,1.0,0.5,5.013,0.126,neutro,0.292,19,0.05,-38.9,35.7,desfavoravel,3.68,False,BANCO,0.86,0.548,0.925,1.786,2.0
+Thiago Carpini,REM,Técnico,Provável,8.8,0.0,5.34,8,True,COR,estavel,0.187,5.3,5.34,1.0,1.0,5.162,0.126,neutro,0.587,6,0.4,11.1,43.2,neutro,4.18,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Guilherme Bossle,CFC,Técnico,Provável,8.57,-0.2,5.07,4,False,PAL,estavel,0.387,5.8,5.07,1.0,0.5,5.013,0.126,neutro,0.292,19,0.05,-38.9,35.2,desfavoravel,3.66,False,BANCO,0.86,0.548,0.925,1.786,2.0
 Pedro Emanuel,VAS,Técnico,Provável,11.09,0.97,6.27,17,True,VIT,alta,0.641,9.5,6.27,1.0,1.0,6.471,0.101,neutro,0.583,7,0.95,38.9,83.0,favoravel,4.85,True,TITULAR,1.359,0.427,1.514,1.428,1.0
-Rafael Guanaes,MIR,Técnico,Provável,8.03,0.89,4.55,32,False,GRE,alta,0.242,9.2,4.55,1.0,1.0,4.637,0.089,neutro,0.577,9,0.7,-31.5,44.1,neutro,3.63,False,BANCO,0.881,0.604,1.083,0.888,1.0
-Marcão,FLU,Técnico,Provável,12.19,0.0,7.05,14,False,RBB,estavel,0.198,7.0,7.05,1.0,1.0,6.995,0.032,neutro,0.574,10,0.3,-22.2,36.7,desfavoravel,4.4,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
-Renato Gaúcho,GRE,Técnico,Provável,9.69,-1.06,5.69,24,True,MIR,baixa,0.491,2.4,5.69,1.0,1.0,5.647,-0.062,neutro,0.583,7,0.5,31.5,50.3,neutro,4.09,False,WATCH,1.083,0.888,0.881,0.604,-1.0
-Artur Jorge,CRU,Técnico,Provável,11.88,0.0,6.79,27,True,INT,estavel,0.428,6.8,6.79,1.0,1.0,6.815,-0.065,neutro,0.574,10,0.5,40.7,64.9,neutro,4.39,False,TITULAR,1.11,0.592,1.057,1.359,7.0
+Rafael Guanaes,MIR,Técnico,Provável,8.03,0.89,4.55,32,False,GRE,alta,0.233,9.2,4.55,1.0,1.0,4.637,0.089,neutro,0.577,9,0.7,-31.5,44.1,neutro,3.63,False,BANCO,0.881,0.604,1.083,0.888,1.0
+Marcão,FLU,Técnico,Provável,12.19,0.0,7.05,14,False,RBB,estavel,0.179,7.0,7.05,1.0,1.0,6.995,0.032,neutro,0.574,10,0.3,-22.2,36.8,desfavoravel,4.41,False,TITULAR,0.909,0.344,1.126,0.705,-1.0
+Renato Gaúcho,GRE,Técnico,Provável,9.69,-1.06,5.69,24,True,MIR,baixa,0.503,2.4,5.69,1.0,1.0,5.647,-0.062,neutro,0.583,7,0.5,31.5,50.6,neutro,4.1,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Artur Jorge,CRU,Técnico,Provável,11.88,0.0,6.79,27,True,INT,estavel,0.429,6.8,6.79,1.0,1.0,6.815,-0.065,neutro,0.574,10,0.5,40.7,65.2,neutro,4.39,False,TITULAR,1.11,0.592,1.057,1.359,7.0
 Leonardo Jardim,FLA,Técnico,Provável,13.02,-0.07,7.34,33,True,CHA,estavel,0.87,5.5,7.34,1.0,1.0,7.254,-0.355,neutro,0.557,13,0.85,70.3,76.2,neutro,4.67,False,TITULAR,1.168,1.345,1.0,0.8,14.0
 Cuca,SAN,Técnico,Provável,10.38,0.57,5.98,27,True,BOT,alta,0.527,6.5,5.98,1.0,1.0,5.874,-0.58,armadilha_leve,0.566,12,0.9,18.5,59.1,neutro,4.6,False,WATCH,0.685,0.838,0.617,1.11,1.0
 Vinícius Bergantin,CHA,Técnico,Provável,8.65,0.0,3.74,2,False,FLA,estavel,0.045,3.7,3.74,1.0,0.25,4.736,-0.905,armadilha_leve,0.137,20,0.1,-70.3,29.6,desfavoravel,3.46,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Eduardo Domínguez,CAM,Técnico,Provável,9.9,0.03,5.33,30,False,BAH,estavel,0.269,3.3,5.33,1.0,1.0,5.369,-1.315,armadilha_leve,0.542,14,0.525,-26.0,31.5,desfavoravel,3.9,False,WATCH,0.164,0.86,0.996,1.102,-1.0
+Eduardo Domínguez,CAM,Técnico,Provável,9.9,0.03,5.33,30,False,BAH,estavel,0.269,3.3,5.33,1.0,1.0,5.369,-1.315,armadilha_leve,0.542,14,0.525,-26.0,31.6,desfavoravel,3.9,False,WATCH,0.164,0.86,0.996,1.102,-1.0
 Tite,BOT,Técnico,Provável,8.64,-0.09,4.38,16,False,SAN,estavel,0.236,3.6,4.38,1.0,1.0,4.582,-1.367,armadilha_leve,0.53,17,0.85,-18.5,42.8,neutro,3.36,False,WATCH,0.617,1.11,0.685,0.838,-1.0
-Dorival Júnior,SAO,Técnico,Provável,9.41,0.0,4.91,28,False,CAP,estavel,0.133,4.9,4.91,1.0,1.0,5.045,-1.426,armadilha_leve,0.536,15,0.525,-44.4,47.6,neutro,3.86,False,WATCH,1.033,1.057,0.793,1.776,2.0
-Benedetti,PAL,Zagueiro,Provável,6.05,0.0,4.56,5,True,CFC,estavel,0.316,4.6,2.76,0.605,0.625,4.347,1.571,valor_oculto,0.449,76,0.45,38.9,49.2,neutro,4.12,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
+Dorival Júnior,SAO,Técnico,Provável,9.41,0.0,4.91,28,False,CAP,estavel,0.138,4.9,4.91,1.0,1.0,5.045,-1.426,armadilha_leve,0.536,15,0.525,-44.4,47.2,neutro,3.85,False,WATCH,1.033,1.057,0.793,1.776,2.0
+Benedetti,PAL,Zagueiro,Provável,6.05,0.0,4.56,5,True,CFC,estavel,0.351,4.6,2.76,0.605,0.625,4.347,1.571,valor_oculto,0.449,76,0.45,38.9,49.3,neutro,4.12,False,TITULAR,0.925,1.786,0.86,0.548,-1.0
 Gabriel Pereira,VAS,Zagueiro,Provável,7.31,1.22,5.36,5,True,VIT,alta,0.641,8.2,3.56,0.664,0.625,4.655,1.246,valor_bom,0.398,79,0.65,38.9,68.0,favoravel,4.39,False,TITULAR,1.359,0.427,1.514,1.428,1.0
-Juninho,INT,Zagueiro,Provável,7.46,1.55,4.76,17,False,CRU,alta,0.312,10.0,3.0,0.63,1.0,4.585,1.006,valor_bom,0.615,25,0.125,-40.7,27.0,desfavoravel,3.78,False,TITULAR,1.057,1.359,1.11,0.592,1.0
+Juninho,INT,Zagueiro,Provável,7.46,1.55,4.76,17,False,CRU,alta,0.313,10.0,3.0,0.63,1.0,4.585,1.006,valor_bom,0.615,25,0.125,-40.7,26.9,desfavoravel,3.78,False,TITULAR,1.057,1.359,1.11,0.592,1.0
 Ferraresi,BOT,Zagueiro,Provável,6.28,0.0,4.04,29,False,SAN,estavel,0.236,4.0,3.32,0.822,1.0,4.078,0.855,valor_bom,0.649,12,0.9,-18.5,53.0,neutro,3.46,False,TITULAR,0.617,1.11,0.685,0.838,-1.0
 Kauan,CHA,Zagueiro,Provável,4.82,0.0,3.69,14,False,FLA,estavel,0.045,3.7,2.62,0.71,1.0,3.375,0.734,valor_bom,0.7,5,0.025,-70.3,25.8,desfavoravel,3.0,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Osorio,SAO,Zagueiro,Provável,2.7,0.0,2.44,10,False,CAP,estavel,0.133,2.4,1.64,0.672,1.0,2.059,0.7,valor_bom,0.763,2,0.125,-44.4,30.5,desfavoravel,2.46,False,BANCO,1.033,1.057,0.793,1.776,2.0
+Osorio,SAO,Zagueiro,Provável,2.7,0.0,2.44,10,False,CAP,estavel,0.138,2.4,1.64,0.672,1.0,2.059,0.7,valor_bom,0.763,2,0.125,-44.4,30.7,desfavoravel,2.46,False,BANCO,1.033,1.057,0.793,1.776,2.0
 Luan Peres,SAN,Zagueiro,Provável,5.0,-0.28,3.57,28,True,BOT,estavel,0.527,3.6,2.39,0.669,1.0,3.404,0.618,valor_bom,0.681,8,0.45,18.5,54.7,neutro,3.96,False,TITULAR,0.685,0.838,0.617,1.11,1.0
-Jacy,CFC,Zagueiro,Provável,5.61,-0.09,3.89,30,False,PAL,estavel,0.429,2.9,3.29,0.846,1.0,3.665,0.585,valor_bom,0.653,11,0.025,-38.9,31.5,desfavoravel,3.17,False,TITULAR,0.86,0.548,0.925,1.786,2.0
-Gustavo Martins,GRE,Zagueiro,Provável,6.13,-1.05,3.77,24,True,MIR,baixa,0.491,3.8,1.98,0.525,1.0,3.881,0.583,valor_bom,0.633,16,0.825,31.5,67.1,favoravel,4.01,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Jacy,CFC,Zagueiro,Provável,5.61,-0.09,3.89,30,False,PAL,estavel,0.387,2.9,3.29,0.846,1.0,3.665,0.585,valor_bom,0.653,11,0.025,-38.9,31.4,desfavoravel,3.17,False,TITULAR,0.86,0.548,0.925,1.786,2.0
+Gustavo Martins,GRE,Zagueiro,Provável,6.13,-1.05,3.77,24,True,MIR,baixa,0.503,3.8,1.98,0.525,1.0,3.881,0.583,valor_bom,0.633,16,0.825,31.5,67.1,favoravel,4.01,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
 Vitão,CAM,Zagueiro,Provável,4.57,-0.13,3.43,10,False,BAH,estavel,0.269,2.4,2.53,0.738,1.0,3.16,0.557,valor_bom,0.691,6,0.55,-26.0,40.6,neutro,3.42,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Gustavo Marques,RBB,Zagueiro,Provável,6.87,-0.94,4.01,29,True,FLU,baixa,0.569,2.2,2.87,0.716,1.0,4.054,0.365,neutro,0.59,29,0.2,22.2,50.4,neutro,3.76,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
-Gustavo Henrique,COR,Zagueiro,Provável,8.54,-0.51,4.67,30,False,REM,baixa,0.546,3.0,2.7,0.578,1.0,4.574,0.301,neutro,0.536,48,0.75,-11.1,62.4,neutro,3.91,False,TITULAR,1.682,0.336,1.41,1.619,5.0
-Noriega,GRE,Zagueiro,Provável,7.44,0.0,4.19,26,True,MIR,estavel,0.491,4.2,2.84,0.678,1.0,4.196,0.249,neutro,0.564,42,0.825,31.5,67.1,favoravel,4.18,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Gustavo Marques,RBB,Zagueiro,Provável,6.87,-0.94,4.01,29,True,FLU,baixa,0.598,2.2,2.87,0.716,1.0,4.054,0.365,neutro,0.59,29,0.2,22.2,50.5,neutro,3.76,False,TITULAR,1.126,0.705,0.909,0.344,-1.0
+Gustavo Henrique,COR,Zagueiro,Provável,8.54,-0.51,4.67,30,False,REM,baixa,0.544,3.0,2.7,0.578,1.0,4.574,0.301,neutro,0.536,48,0.75,-11.1,62.4,neutro,3.91,False,TITULAR,1.682,0.336,1.41,1.619,5.0
+Noriega,GRE,Zagueiro,Provável,7.44,0.0,4.19,26,True,MIR,estavel,0.503,4.2,2.84,0.678,1.0,4.196,0.249,neutro,0.564,42,0.825,31.5,67.1,favoravel,4.18,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
 Ruan,CAM,Zagueiro,Provável,5.42,-0.78,3.58,21,False,BAH,baixa,0.269,1.2,2.44,0.682,1.0,3.371,0.168,neutro,0.622,21,0.55,-26.0,40.6,neutro,3.97,False,TITULAR,0.164,0.86,0.996,1.102,-1.0
-Thiago Santos,CFC,Zagueiro,Provável,5.14,-0.39,3.36,26,False,PAL,estavel,0.429,6.4,2.67,0.795,1.0,3.234,0.15,neutro,0.629,17,0.025,-38.9,31.5,desfavoravel,2.25,False,WATCH,0.86,0.548,0.925,1.786,2.0
-Willian Machado,MIR,Zagueiro,Provável,4.92,0.0,3.18,26,False,GRE,estavel,0.242,3.2,2.53,0.796,1.0,3.096,0.084,neutro,0.629,17,0.375,-31.5,41.2,neutro,3.24,False,TITULAR,0.881,0.604,1.083,0.888,1.0
+Thiago Santos,CFC,Zagueiro,Provável,5.14,-0.39,3.36,26,False,PAL,estavel,0.387,6.4,2.67,0.795,1.0,3.234,0.15,neutro,0.629,17,0.025,-38.9,31.4,desfavoravel,2.25,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Willian Machado,MIR,Zagueiro,Provável,4.92,0.0,3.18,26,False,GRE,estavel,0.233,3.2,2.53,0.796,1.0,3.096,0.084,neutro,0.629,17,0.375,-31.5,41.2,neutro,3.24,False,TITULAR,0.881,0.604,1.083,0.888,1.0
 Léo Pereira,FLA,Zagueiro,Provável,8.51,0.0,4.52,28,True,CHA,estavel,0.87,4.5,2.63,0.582,1.0,4.452,0.078,neutro,0.523,55,0.95,70.3,75.5,favoravel,3.58,False,TITULAR,1.168,1.345,1.0,0.8,14.0
-Zé Ivaldo,REM,Zagueiro,Provável,5.85,0.0,3.13,15,True,COR,estavel,0.186,3.1,2.53,0.808,1.0,3.507,0.069,neutro,0.599,27,0.45,11.1,43.1,neutro,3.84,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Zé Ivaldo,REM,Zagueiro,Provável,5.85,0.0,3.13,15,True,COR,estavel,0.187,3.1,2.53,0.808,1.0,3.507,0.069,neutro,0.599,27,0.45,11.1,43.2,neutro,3.85,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
 Robert Renan,VAS,Zagueiro,Provável,4.67,0.0,2.96,32,True,VIT,estavel,0.641,3.0,2.4,0.811,1.0,2.933,0.006,neutro,0.628,19,0.65,38.9,68.0,favoravel,3.96,False,TITULAR,1.359,0.427,1.514,1.428,1.0
-Tiago Cóser,CFC,Zagueiro,Provável,3.5,-0.56,2.44,30,False,PAL,baixa,0.429,1.2,1.14,0.467,1.0,2.26,-0.014,neutro,0.646,13,0.025,-38.9,31.5,desfavoravel,2.1,False,WATCH,0.86,0.548,0.925,1.786,2.0
-Kannemann,GRE,Zagueiro,Provável,3.86,-0.87,2.19,10,True,MIR,baixa,0.491,2.2,1.29,0.589,1.0,2.471,-0.033,neutro,0.64,15,0.825,31.5,67.1,neutro,4.5,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
-Jemmes,FLU,Zagueiro,Provável,6.22,0.0,3.26,18,False,RBB,estavel,0.198,3.3,2.48,0.761,1.0,3.554,-0.136,neutro,0.571,40,0.25,-22.2,42.0,neutro,2.86,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+Tiago Cóser,CFC,Zagueiro,Provável,3.5,-0.56,2.44,30,False,PAL,baixa,0.387,1.2,1.14,0.467,1.0,2.26,-0.014,neutro,0.646,13,0.025,-38.9,31.4,desfavoravel,2.1,False,WATCH,0.86,0.548,0.925,1.786,2.0
+Kannemann,GRE,Zagueiro,Provável,3.86,-0.87,2.19,10,True,MIR,baixa,0.503,2.2,1.29,0.589,1.0,2.471,-0.033,neutro,0.64,15,0.825,31.5,67.1,neutro,4.5,False,TITULAR,1.083,0.888,0.881,0.604,-1.0
+Jemmes,FLU,Zagueiro,Provável,6.22,0.0,3.26,18,False,RBB,estavel,0.179,3.3,2.48,0.761,1.0,3.554,-0.136,neutro,0.571,40,0.25,-22.2,42.0,neutro,2.86,False,WATCH,0.909,0.344,1.126,0.705,-1.0
 David Duarte,BAH,Zagueiro,Provável,5.59,-0.05,3.37,29,True,CAM,estavel,0.492,0.5,2.23,0.662,1.0,3.252,-0.216,neutro,0.582,32,0.65,26.0,61.9,neutro,3.75,False,TITULAR,0.996,1.102,0.164,0.86,1.0
-Marllon,REM,Zagueiro,Provável,4.83,0.0,2.92,31,True,COR,estavel,0.186,2.9,2.08,0.712,1.0,2.9,-0.217,neutro,0.6,26,0.45,11.1,43.1,neutro,3.25,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
+Marllon,REM,Zagueiro,Provável,4.83,0.0,2.92,31,True,COR,estavel,0.187,2.9,2.08,0.712,1.0,2.9,-0.217,neutro,0.6,26,0.45,11.1,43.2,neutro,3.26,False,TITULAR,1.41,1.619,1.682,0.336,-2.0
 Brítez,VIT,Zagueiro,Provável,5.44,0.13,3.28,13,False,VAS,estavel,0.151,3.8,1.97,0.601,1.0,3.106,-0.375,neutro,0.571,40,0.375,-38.9,34.3,desfavoravel,3.03,False,TITULAR,1.514,1.428,1.359,0.427,-1.0
-Aguirre,CAP,Zagueiro,Provável,5.11,-0.4,2.95,29,True,SAO,estavel,0.644,0.5,2.23,0.756,1.0,2.923,-0.438,neutro,0.572,39,0.825,44.4,61.0,neutro,3.4,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
+Aguirre,CAP,Zagueiro,Provável,5.11,-0.4,2.95,29,True,SAO,estavel,0.626,0.5,2.23,0.756,1.0,2.923,-0.438,neutro,0.572,39,0.825,44.4,61.0,neutro,3.4,False,TITULAR,0.793,1.776,1.033,1.057,-1.0
 Lucas Veríssimo,SAN,Zagueiro,Provável,8.15,0.0,3.96,17,True,BOT,estavel,0.527,4.0,2.78,0.702,1.0,4.041,-0.518,armadilha_leve,0.496,63,0.45,18.5,54.7,neutro,3.98,False,WATCH,0.685,0.838,0.617,1.11,1.0
-Villalba,CRU,Zagueiro,Provável,7.35,0.0,3.57,18,True,INT,estavel,0.428,3.6,2.01,0.563,1.0,3.768,-0.539,armadilha_leve,0.513,56,0.65,40.7,67.4,neutro,3.84,False,WATCH,1.11,0.592,1.057,1.359,7.0
+Villalba,CRU,Zagueiro,Provável,7.35,0.0,3.57,18,True,INT,estavel,0.429,3.6,2.01,0.563,1.0,3.768,-0.539,armadilha_leve,0.513,56,0.65,40.7,67.2,neutro,3.83,False,WATCH,1.11,0.592,1.057,1.359,7.0
 Kanu,BAH,Zagueiro,Provável,2.42,-0.33,0.76,11,True,CAM,estavel,0.492,0.8,0.21,0.276,1.0,1.107,-0.739,armadilha_leve,0.457,74,0.65,26.0,61.9,neutro,3.19,False,WATCH,0.996,1.102,0.164,0.86,1.0
-Guzmán Rodríguez,RBB,Zagueiro,Provável,3.95,0.0,1.49,8,True,FLU,estavel,0.569,1.5,1.11,0.745,1.0,2.157,-0.76,armadilha_leve,0.546,47,0.2,22.2,50.4,neutro,3.18,False,WATCH,1.126,0.705,0.909,0.344,-1.0
+Guzmán Rodríguez,RBB,Zagueiro,Provável,3.95,0.0,1.49,8,True,FLU,estavel,0.598,1.5,1.11,0.745,1.0,2.157,-0.76,armadilha_leve,0.546,47,0.2,22.2,50.5,neutro,3.18,False,WATCH,1.126,0.705,0.909,0.344,-1.0
 Victor Caetano,CHA,Zagueiro,Provável,2.76,0.0,1.17,9,False,FLA,estavel,0.045,1.2,1.17,1.0,1.0,1.365,-0.767,armadilha_leve,0.495,64,0.025,-70.3,25.8,desfavoravel,1.33,False,WATCH,1.0,0.8,1.168,1.345,1.0
-Dantas,CAP,Zagueiro,Provável,4.44,0.01,1.89,8,True,SAO,estavel,0.644,1.5,1.26,0.667,1.0,2.357,-0.9,armadilha_leve,0.531,51,0.825,44.4,61.0,neutro,2.9,False,WATCH,0.793,1.776,1.033,1.057,-1.0
-Freytes,FLU,Zagueiro,Provável,5.09,0.0,2.62,19,False,RBB,estavel,0.198,2.6,1.83,0.698,1.0,2.68,-0.901,armadilha_leve,0.527,53,0.25,-22.2,42.0,neutro,2.86,False,WATCH,0.909,0.344,1.126,0.705,-1.0
-André Ramalho,COR,Zagueiro,Provável,5.66,-0.3,2.92,11,False,REM,estavel,0.546,4.5,1.83,0.627,1.0,2.879,-1.015,armadilha_leve,0.509,58,0.75,-11.1,62.4,neutro,3.14,False,WATCH,1.682,0.336,1.41,1.619,5.0
-João Victor,MIR,Zagueiro,Provável,5.42,0.98,2.73,30,False,GRE,alta,0.242,6.7,1.86,0.681,1.0,2.75,-1.062,armadilha_leve,0.507,59,0.375,-31.5,41.2,neutro,2.71,False,WATCH,0.881,0.604,1.083,0.888,1.0
+Dantas,CAP,Zagueiro,Provável,4.44,0.01,1.89,8,True,SAO,estavel,0.626,1.5,1.26,0.667,1.0,2.357,-0.9,armadilha_leve,0.531,51,0.825,44.4,61.0,neutro,2.9,False,WATCH,0.793,1.776,1.033,1.057,-1.0
+Freytes,FLU,Zagueiro,Provável,5.09,0.0,2.62,19,False,RBB,estavel,0.179,2.6,1.83,0.698,1.0,2.68,-0.901,armadilha_leve,0.527,53,0.25,-22.2,42.0,neutro,2.86,False,WATCH,0.909,0.344,1.126,0.705,-1.0
+André Ramalho,COR,Zagueiro,Provável,5.66,-0.3,2.92,11,False,REM,estavel,0.544,4.5,1.83,0.627,1.0,2.879,-1.015,armadilha_leve,0.509,58,0.75,-11.1,62.4,neutro,3.14,False,WATCH,1.682,0.336,1.41,1.619,5.0
+João Victor,MIR,Zagueiro,Provável,5.42,0.98,2.73,30,False,GRE,alta,0.233,6.7,1.86,0.681,1.0,2.75,-1.062,armadilha_leve,0.507,59,0.375,-31.5,41.2,neutro,2.71,False,WATCH,0.881,0.604,1.083,0.888,1.0
 Eduardo Doma,CHA,Zagueiro,Provável,3.66,0.0,1.87,31,False,FLA,estavel,0.045,1.9,1.48,0.791,1.0,1.811,-1.102,armadilha_leve,0.495,64,0.025,-70.3,25.8,desfavoravel,1.74,False,WATCH,1.0,0.8,1.168,1.345,1.0
 Danilo,FLA,Zagueiro,Provável,5.74,0.0,2.81,12,True,CHA,estavel,0.87,2.8,1.81,0.644,1.0,2.815,-1.21,armadilha_leve,0.49,67,0.95,70.3,75.5,neutro,3.56,False,WATCH,1.168,1.345,1.0,0.8,14.0
 Cacá,VIT,Zagueiro,Provável,4.69,-0.01,2.15,25,False,VAS,estavel,0.151,2.1,1.07,0.498,1.0,2.313,-1.242,armadilha_leve,0.493,66,0.375,-38.9,34.3,desfavoravel,2.78,False,WATCH,1.514,1.428,1.359,0.427,-1.0
-Maripán,INT,Zagueiro,Provável,4.96,1.62,2.12,12,False,CRU,alta,0.312,8.5,1.12,0.528,1.0,2.401,-1.332,armadilha_leve,0.484,70,0.125,-40.7,27.0,desfavoravel,2.46,False,WATCH,1.057,1.359,1.11,0.592,1.0
+Maripán,INT,Zagueiro,Provável,4.96,1.62,2.12,12,False,CRU,alta,0.313,8.5,1.12,0.528,1.0,2.401,-1.332,armadilha_leve,0.484,70,0.125,-40.7,26.9,desfavoravel,2.46,False,WATCH,1.057,1.359,1.11,0.592,1.0
