@@ -1,459 +1,724 @@
 {
   "atletas": {
-    "100596": {
+    "100084": {
       "scout": {
+        "FC": 2,
+        "FD": 1,
+        "FF": 1,
         "FS": 1
       },
+      "apelido": "Igor Gomes",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
+      "pontuacao": 1.9,
+      "posicao_id": 4,
+      "clube_id": 282,
+      "entrou_em_campo": true
+    },
+    "100596": {
+      "scout": {},
       "apelido": "Krovinovic",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 0,
       "posicao_id": 4,
       "clube_id": 284,
       "entrou_em_campo": true
     },
     "100652": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
+        "A": 1,
         "FF": 1,
-        "FS": 1,
         "G": 1
       },
       "apelido": "Yuri Alberto",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 10.5,
+      "pontuacao": 13.8,
       "posicao_id": 5,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "100695": {
       "scout": {
-        "FC": 2,
-        "FD": 1,
-        "FF": 1
+        "DS": 6,
+        "FF": 3,
+        "FS": 1
       },
       "apelido": "Fernando",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 1.4,
+      "pontuacao": 11.9,
       "posicao_id": 5,
       "clube_id": 280,
       "entrou_em_campo": true
     },
+    "100742": {
+      "scout": {
+        "A": 1,
+        "DS": 3,
+        "FC": 1,
+        "FS": 1
+      },
+      "apelido": "Matheus Henrique",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 9.7,
+      "posicao_id": 4,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
     "100842": {
       "scout": {
-        "DS": 1,
-        "FC": 1
+        "CA": 1,
+        "FC": 2,
+        "I": 1
       },
       "apelido": "Ruan",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": -1.7,
       "posicao_id": 3,
       "clube_id": 282,
       "entrou_em_campo": true
     },
+    "100848": {
+      "scout": {
+        "DS": 2,
+        "FD": 1
+      },
+      "apelido": "Luan Cândido",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
+      "pontuacao": 4.2,
+      "posicao_id": 2,
+      "clube_id": 287,
+      "entrou_em_campo": true
+    },
     "100898": {
       "scout": {
-        "DS": 2
+        "DS": 1,
+        "FC": 1,
+        "FD": 1,
+        "FF": 1
       },
       "apelido": "Vitinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 3.2,
       "posicao_id": 2,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "100958": {
-      "scout": null,
+      "scout": {},
       "apelido": "Vinícius Bergantin",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 6.76,
       "posicao_id": 6,
       "clube_id": 315,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
+    },
+    "100987": {
+      "scout": {
+        "DS": 2,
+        "FC": 1,
+        "FS": 2
+      },
+      "apelido": "Nonato",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 3.7,
+      "posicao_id": 4,
+      "clube_id": 266,
+      "entrou_em_campo": true
     },
     "101002": {
       "scout": {
-        "FC": 1,
-        "FS": 1
+        "FC": 2,
+        "FD": 1,
+        "FF": 1
       },
       "apelido": "Júnior Santos",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.2,
+      "pontuacao": 1.4,
       "posicao_id": 5,
       "clube_id": 263,
+      "entrou_em_campo": true
+    },
+    "101290": {
+      "scout": {
+        "CA": 1,
+        "DS": 1,
+        "FC": 1,
+        "FD": 1,
+        "FS": 6
+      },
+      "apelido": "Ferreira",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 4.4,
+      "posicao_id": 5,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "101393": {
+      "scout": {
+        "SG": 1
+      },
+      "apelido": "Eduardo Doma",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 5,
+      "posicao_id": 3,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
     "101574": {
       "scout": {
         "DE": 1,
-        "GS": 1
+        "SG": 1
       },
       "apelido": "Hugo Souza",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 0.3,
+      "pontuacao": 6.3,
       "posicao_id": 1,
       "clube_id": 264,
       "entrou_em_campo": true
     },
-    "101597": {
-      "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 2
-      },
-      "apelido": "Ramon",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": -0.1,
-      "posicao_id": 2,
-      "clube_id": 287,
-      "entrou_em_campo": true
-    },
     "101708": {
       "scout": {
-        "FC": 2,
-        "FF": 1
+        "FC": 1
       },
       "apelido": "Felipe Jonatan",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 0.2,
+      "pontuacao": -0.3,
       "posicao_id": 2,
       "clube_id": 294,
       "entrou_em_campo": true
     },
+    "101715": {
+      "scout": {
+        "FC": 1,
+        "FS": 1,
+        "G": 1,
+        "I": 1
+      },
+      "apelido": "Alerrandro",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
+      "pontuacao": 8.1,
+      "posicao_id": 5,
+      "clube_id": 285,
+      "entrou_em_campo": true
+    },
     "101727": {
       "scout": {
-        "DS": 5
+        "DS": 2,
+        "FC": 1,
+        "FS": 1,
+        "SG": 1
       },
       "apelido": "Matheuzinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 7.5,
+      "pontuacao": 8.2,
       "posicao_id": 2,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "101807": {
-      "scout": {},
+      "scout": {
+        "FS": 1
+      },
       "apelido": "Oliva",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 0.5,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
+    "101820": {
+      "scout": {},
+      "apelido": "Mayk",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 2,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
+    "101908": {
+      "scout": {},
+      "apelido": "Willian Machado",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 3,
+      "clube_id": 2305,
+      "entrou_em_campo": true
+    },
     "101960": {
       "scout": {
-        "DS": 4,
+        "CA": 1,
+        "DS": 2,
         "FC": 2,
-        "FD": 1,
-        "FF": 1,
         "FS": 1
       },
       "apelido": "Vitinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 7.9,
+      "pontuacao": 1.9,
       "posicao_id": 5,
       "clube_id": 285,
       "entrou_em_campo": true
     },
     "101995": {
       "scout": {
-        "DS": 2,
-        "FF": 1
+        "CA": 1,
+        "DS": 1,
+        "FC": 1,
+        "FF": 1,
+        "FS": 1
       },
       "apelido": "Brítez",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 3.8,
+      "pontuacao": 1.5,
       "posicao_id": 3,
       "clube_id": 287,
       "entrou_em_campo": true
     },
+    "102137": {
+      "scout": {
+        "DE": 10,
+        "GS": 2
+      },
+      "apelido": "Vitor Eudes",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 11,
+      "posicao_id": 1,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
     "102255": {
       "scout": {
-        "DS": 3,
-        "FC": 2
+        "CA": 1,
+        "DS": 2,
+        "FC": 2,
+        "G": 1
       },
       "apelido": "Santiago Sosa",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 3.9,
+      "pontuacao": 9.4,
       "posicao_id": 4,
       "clube_id": 267,
       "entrou_em_campo": true
     },
     "102256": {
       "scout": {
-        "FC": 2
+        "DS": 1,
+        "FS": 1,
+        "G": 1
       },
       "apelido": "Rollheiser",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": -0.6,
+      "pontuacao": 10,
       "posicao_id": 4,
       "clube_id": 277,
-      "entrou_em_campo": true
-    },
-    "102318": {
-      "scout": {
-        "FF": 1,
-        "FS": 1
-      },
-      "apelido": "Caio Paulista",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 1.3,
-      "posicao_id": 2,
-      "clube_id": 284,
       "entrou_em_campo": true
     },
     "102340": {
       "scout": {
-        "FS": 2,
-        "PC": 1
+        "FS": 1
       },
       "apelido": "Cacá",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 0.5,
       "posicao_id": 3,
       "clube_id": 287,
       "entrou_em_campo": true
     },
-    "102975": {
+    "102877": {
       "scout": {
-        "CA": 1,
-        "DS": 2,
-        "FC": 2
+        "FC": 1,
+        "FS": 1
       },
-      "apelido": "Escobar",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 1.4,
-      "posicao_id": 2,
-      "clube_id": 277,
+      "apelido": "Gabriel Poveda",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0.2,
+      "posicao_id": 5,
+      "clube_id": 364,
       "entrou_em_campo": true
     },
-    "103183": {
+    "102911": {
       "scout": {
-        "DE": 5,
-        "GS": 2
+        "CA": 1,
+        "FC": 5,
+        "FS": 3
       },
-      "apelido": "Andrew",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 4.5,
-      "posicao_id": 1,
-      "clube_id": 262,
+      "apelido": "Zé Ricardo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": -1,
+      "posicao_id": 4,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
+    "102928": {
+      "scout": {
+        "DS": 1,
+        "FC": 1,
+        "FF": 2,
+        "FS": 1
+      },
+      "apelido": "Canobbio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 3.3,
+      "posicao_id": 5,
+      "clube_id": 266,
       "entrou_em_campo": true
     },
     "103295": {
       "scout": {
-        "DS": 1
+        "DS": 4,
+        "FS": 1
       },
       "apelido": "Eric Ramires",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": 6.5,
       "posicao_id": 4,
       "clube_id": 280,
       "entrou_em_campo": true
     },
+    "103388": {
+      "scout": {
+        "DS": 1,
+        "FS": 2
+      },
+      "apelido": "Emmanuel Martínez",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
+      "pontuacao": 2.5,
+      "posicao_id": 4,
+      "clube_id": 287,
+      "entrou_em_campo": true
+    },
+    "103445": {
+      "scout": {
+        "FD": 2,
+        "FF": 2,
+        "FS": 4,
+        "G": 1,
+        "I": 1
+      },
+      "apelido": "Kaio Jorge",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 13.9,
+      "posicao_id": 5,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
+    "103523": {
+      "scout": {
+        "DS": 2
+      },
+      "apelido": "Ignácio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 3,
+      "posicao_id": 3,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
     "103967": {
       "scout": {
-        "FC": 1
+        "FF": 1,
+        "FS": 1,
+        "I": 1
       },
       "apelido": "Bruno Santos",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": -0.3,
+      "pontuacao": 1.2,
       "posicao_id": 5,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
     "104027": {
-      "scout": {
-        "V": 1
-      },
+      "scout": {},
       "apelido": "Rafael Guanaes",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 9.15,
+      "pontuacao": 1.75,
       "posicao_id": 6,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
+    "104085": {
+      "scout": {
+        "CA": 1,
+        "DS": 4,
+        "FC": 1,
+        "FF": 1
+      },
+      "apelido": "Bruno Fuchs",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 5.5,
+      "posicao_id": 3,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
     "104118": {
       "scout": {
-        "DE": 1,
+        "DE": 3,
         "GS": 3
       },
       "apelido": "Lucas Arcanjo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": -1.7,
+      "pontuacao": 0.9,
       "posicao_id": 1,
       "clube_id": 287,
       "entrou_em_campo": true
     },
     "104204": {
       "scout": {
-        "DS": 2,
-        "FC": 3,
-        "FD": 1,
-        "FS": 1,
-        "G": 1
+        "FF": 1
       },
       "apelido": "Edson Carioca",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 11.8,
+      "pontuacao": 0.8,
       "posicao_id": 5,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
+    "104257": {
+      "scout": {},
+      "apelido": "João Lucas",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 2,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "104387": {
       "scout": {
-        "DS": 2,
-        "FC": 1,
+        "DS": 1,
+        "FC": 4,
         "FS": 1,
         "SG": 1
       },
       "apelido": "Gabriel Pereira",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 8.2,
+      "pontuacao": 5.8,
       "posicao_id": 3,
       "clube_id": 267,
       "entrou_em_campo": true
     },
-    "104811": {
+    "104649": {
       "scout": {
-        "CA": 1,
-        "DS": 2,
-        "FC": 1,
-        "FS": 1,
-        "PC": 1
+        "DS": 1,
+        "FF": 1,
+        "SG": 1
       },
-      "apelido": "Sebastián Gómez",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 1.2,
+      "apelido": "Heitor",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 7.3,
+      "posicao_id": 2,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "104693": {
+      "scout": {
+        "FF": 1
+      },
+      "apelido": "Newton",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 0.8,
       "posicao_id": 4,
-      "clube_id": 294,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "105048": {
+      "scout": {
+        "FF": 1,
+        "FS": 2
+      },
+      "apelido": "Jajá",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 1.8,
+      "posicao_id": 5,
+      "clube_id": 364,
       "entrou_em_campo": true
     },
     "105157": {
       "scout": {
-        "DS": 2,
+        "DS": 1,
         "FC": 3,
         "FF": 1
       },
       "apelido": "Villagra",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 2.9,
+      "pontuacao": 1.4,
       "posicao_id": 4,
       "clube_id": 285,
       "entrou_em_campo": true
     },
+    "105175": {
+      "scout": {
+        "FC": 1,
+        "FF": 2
+      },
+      "apelido": "Khellven",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 1.3,
+      "posicao_id": 2,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "105213": {
+      "scout": {},
+      "apelido": "Sant'Anna",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 2,
+      "clube_id": 280,
+      "entrou_em_campo": true
+    },
+    "105300": {
+      "scout": {
+        "DS": 4,
+        "FC": 3,
+        "FF": 1,
+        "FS": 2
+      },
+      "apelido": "Ferraresi",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
+      "pontuacao": 6.9,
+      "posicao_id": 3,
+      "clube_id": 263,
+      "entrou_em_campo": true
+    },
     "105436": {
       "scout": {
-        "DS": 2,
-        "FF": 2,
-        "FS": 4
+        "FC": 1,
+        "FS": 1
       },
       "apelido": "Carrascal",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 6.6,
+      "pontuacao": 0.2,
       "posicao_id": 4,
       "clube_id": 262,
       "entrou_em_campo": true
     },
+    "105518": {
+      "scout": {
+        "FC": 2,
+        "FF": 1
+      },
+      "apelido": "Renan Peixoto",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
+      "pontuacao": 0.2,
+      "posicao_id": 5,
+      "clube_id": 293,
+      "entrou_em_campo": true
+    },
     "105531": {
       "scout": {
-        "DS": 1,
+        "FC": 3,
         "FD": 1,
-        "FS": 1,
-        "I": 1
+        "FF": 1,
+        "FS": 2,
+        "G": 1,
+        "I": 1,
+        "SG": 1
       },
       "apelido": "Matheus Bidu",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 3.1,
+      "pontuacao": 15,
       "posicao_id": 2,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "105563": {
       "scout": {
-        "FC": 1,
-        "FD": 1
+        "I": 1
       },
       "apelido": "Carlos Vinícius",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 0.9,
+      "pontuacao": -0.1,
       "posicao_id": 5,
       "clube_id": 284,
       "entrou_em_campo": true
     },
-    "105584": {
+    "105647": {
       "scout": {
         "DS": 1,
         "FC": 1,
-        "SG": 1
+        "FF": 1
       },
-      "apelido": "Lucas Piton",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 6.2,
-      "posicao_id": 2,
-      "clube_id": 267,
+      "apelido": "Maurício",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 2,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "105903": {
+      "scout": {
+        "FF": 1
+      },
+      "apelido": "Aldo Filho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
+      "pontuacao": 0.8,
+      "posicao_id": 4,
+      "clube_id": 2305,
+      "entrou_em_campo": true
+    },
+    "106104": {
+      "scout": {
+        "FS": 1
+      },
+      "apelido": "Enamorado",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 5,
+      "clube_id": 284,
       "entrou_em_campo": true
     },
     "106147": {
-      "scout": null,
+      "scout": {},
       "apelido": "Thiago Carpini",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 2.26,
       "posicao_id": 6,
       "clube_id": 364,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
     },
-    "106202": {
+    "106294": {
       "scout": {
-        "CA": 1,
-        "DS": 6,
-        "FC": 2,
-        "FS": 5
+        "I": 1
       },
-      "apelido": "Bruno Gomes",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 9.9,
+      "apelido": "Marcos Antônio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": -0.1,
       "posicao_id": 4,
-      "clube_id": 285,
+      "clube_id": 276,
       "entrou_em_campo": true
     },
     "106323": {
       "scout": {
-        "FC": 2
+        "CA": 1,
+        "DS": 2,
+        "FC": 2,
+        "FS": 1
       },
       "apelido": "Caio Alexandre",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": -0.6,
+      "pontuacao": 1.9,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
     },
-    "106708": {
+    "106593": {
       "scout": {
-        "A": 1,
-        "CA": 1,
-        "DS": 5,
-        "FC": 3,
-        "FD": 1,
-        "SG": 1
+        "DS": 1,
+        "FF": 1
       },
-      "apelido": "Igor Formiga",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 16.8,
-      "posicao_id": 2,
-      "clube_id": 2305,
+      "apelido": "Villalba",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 2.3,
+      "posicao_id": 3,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "106822": {
       "scout": {
-        "DS": 3,
-        "FD": 1,
-        "FS": 1,
-        "G": 1,
-        "I": 1
+        "DS": 1,
+        "FC": 1,
+        "FF": 2
       },
       "apelido": "Rodrigo Nestor",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 14.1,
+      "pontuacao": 2.8,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
@@ -462,84 +727,82 @@
       "scout": {},
       "apelido": "Rafael Lacerda",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 5.31,
+      "pontuacao": 3.87,
       "posicao_id": 6,
       "clube_id": 287,
+      "entrou_em_campo": true
+    },
+    "106950": {
+      "scout": {
+        "DS": 1,
+        "FS": 2,
+        "SG": 1
+      },
+      "apelido": "Fernando",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 7.5,
+      "posicao_id": 2,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
     "107093": {
       "scout": {
         "DS": 1,
-        "FF": 1
+        "FC": 2,
+        "FS": 1
       },
       "apelido": "Luciano Juba",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 2.3,
+      "pontuacao": 1.4,
       "posicao_id": 2,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "107173": {
       "scout": {
-        "DS": 1,
-        "G": 1
+        "DS": 4,
+        "FF": 1
       },
       "apelido": "Michel Araújo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 9.5,
+      "pontuacao": 6.8,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "107203": {
+      "scout": {
+        "I": 1
+      },
+      "apelido": "Max",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": -0.1,
+      "posicao_id": 4,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
     "107231": {
       "scout": {
-        "DS": 1,
+        "DS": 2,
+        "FC": 1,
         "FD": 1,
-        "FF": 2
+        "FS": 1,
+        "FT": 1
       },
       "apelido": "Danilo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 4.3,
+      "pontuacao": 7.4,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
     },
-    "107236": {
-      "scout": {
-        "CV": 1,
-        "DS": 4,
-        "FC": 1,
-        "FS": 1
-      },
-      "apelido": "Vanderlan",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 3.2,
-      "posicao_id": 2,
-      "clube_id": 280,
-      "entrou_em_campo": true
-    },
-    "107256": {
-      "scout": {
-        "CA": 1,
-        "FC": 4,
-        "FS": 2
-      },
-      "apelido": "Zé Vitor",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": -1.2,
-      "posicao_id": 4,
-      "clube_id": 287,
-      "entrou_em_campo": true
-    },
     "107554": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
-        "FS": 1
+        "DS": 2
       },
       "apelido": "Natanael",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 1.7,
+      "pontuacao": 3,
       "posicao_id": 2,
       "clube_id": 282,
       "entrou_em_campo": true
@@ -548,166 +811,209 @@
       "scout": {},
       "apelido": "Guilherme Bossle",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 5.83,
+      "pontuacao": 3.38,
       "posicao_id": 6,
       "clube_id": 294,
       "entrou_em_campo": true
     },
+    "107908": {
+      "scout": {
+        "DS": 2,
+        "FC": 2,
+        "FF": 1,
+        "FS": 1,
+        "SG": 1
+      },
+      "apelido": "Hugo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
+      "pontuacao": 8.7,
+      "posicao_id": 2,
+      "clube_id": 264,
+      "entrou_em_campo": true
+    },
     "107989": {
       "scout": {
-        "FC": 1,
-        "FS": 3
+        "FF": 1,
+        "FS": 1,
+        "G": 1
       },
       "apelido": "Carbonero",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": 9.3,
       "posicao_id": 5,
       "clube_id": 285,
       "entrou_em_campo": true
     },
     "108133": {
-      "scout": {
-        "FC": 2,
-        "FD": 1,
-        "FS": 1,
-        "I": 1
-      },
+      "scout": {},
       "apelido": "Isidro Pitta",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 1,
+      "pontuacao": 0,
       "posicao_id": 5,
       "clube_id": 280,
       "entrou_em_campo": true
     },
-    "108602": {
+    "108683": {
       "scout": {
-        "FC": 4,
+        "DS": 2,
+        "FC": 1,
+        "FF": 1
+      },
+      "apelido": "Emiliano Martínez",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 3.5,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "108946": {
+      "scout": {
+        "CA": 1,
+        "FC": 1,
         "FS": 1
       },
-      "apelido": "Valencia",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": -0.7,
+      "apelido": "Victor Sá",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": -0.8,
       "posicao_id": 5,
-      "clube_id": 262,
+      "clube_id": 276,
       "entrou_em_campo": true
     },
     "109127": {
-      "scout": {
-        "DS": 1,
-        "FC": 1
-      },
+      "scout": {},
       "apelido": "Tiago Cóser",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": 0,
       "posicao_id": 3,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "109401": {
-      "scout": {
-        "DS": 3,
-        "FC": 1,
-        "FS": 2,
-        "I": 1
-      },
+      "scout": {},
       "apelido": "Erick Pulga",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5.1,
+      "pontuacao": 0,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "109573": {
+      "scout": {
+        "DS": 2,
+        "FC": 1
+      },
+      "apelido": "Martinelli",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 2.7,
+      "posicao_id": 4,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
     "109987": {
       "scout": {
-        "DS": 1,
-        "FF": 1
+        "DS": 4,
+        "FC": 1,
+        "FS": 3
       },
       "apelido": "Medina",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 2.3,
+      "pontuacao": 7.2,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "110506": {
-      "scout": null,
+      "scout": {},
       "apelido": "Abel Ferreira",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 3.89,
       "posicao_id": 6,
       "clube_id": 275,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
     },
     "110510": {
       "scout": {
-        "DS": 7,
+        "DS": 1,
         "FC": 1,
-        "FF": 1,
-        "SG": 1
+        "FD": 1,
+        "FF": 2,
+        "FS": 2
       },
       "apelido": "Aguirre",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 16,
+      "pontuacao": 5,
       "posicao_id": 2,
       "clube_id": 285,
       "entrou_em_campo": true
     },
+    "110598": {
+      "scout": {
+        "FS": 1
+      },
+      "apelido": "Marino Hinestroza",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 5,
+      "clube_id": 267,
+      "entrou_em_campo": true
+    },
     "110668": {
       "scout": {
-        "DS": 1,
-        "FD": 1,
-        "FS": 5
+        "DS": 3,
+        "FC": 2,
+        "FS": 6
       },
       "apelido": "Esquivel",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 5.2,
+      "pontuacao": 6.9,
       "posicao_id": 2,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "110698": {
       "scout": {
-        "DE": 3,
-        "GS": 3
+        "DE": 2,
+        "GS": 1
       },
       "apelido": "Mycael",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 0.9,
+      "pontuacao": 1.6,
       "posicao_id": 1,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "110750": {
       "scout": {
+        "CA": 1,
         "DS": 1,
-        "FC": 1,
-        "FS": 2
+        "FC": 3
       },
       "apelido": "Gustavo Marques",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 2.2,
+      "pontuacao": -0.4,
       "posicao_id": 3,
       "clube_id": 280,
       "entrou_em_campo": true
     },
-    "111246": {
+    "111279": {
       "scout": {
-        "CA": 1,
-        "DS": 4,
-        "FC": 3
+        "SG": 1
       },
-      "apelido": "Alix Vinicius",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 4.1,
-      "posicao_id": 3,
-      "clube_id": 280,
+      "apelido": "Mancha",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 5,
+      "posicao_id": 2,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
     "111309": {
-      "scout": {},
+      "scout": {
+        "G": 1,
+        "SG": 1
+      },
       "apelido": "Gustavo Martins",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 13,
       "posicao_id": 3,
       "clube_id": 284,
       "entrou_em_campo": true
@@ -715,164 +1021,199 @@
     "111412": {
       "scout": {
         "CA": 1,
-        "DS": 1,
-        "FC": 3,
-        "FS": 1
+        "DS": 3,
+        "FC": 2
       },
       "apelido": "Arthur Chaves",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.1,
+      "pontuacao": 2.9,
       "posicao_id": 3,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "111760": {
       "scout": {
-        "DS": 2
+        "DS": 7,
+        "FC": 2,
+        "FF": 1
       },
       "apelido": "Fabinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 10.7,
       "posicao_id": 4,
       "clube_id": 280,
       "entrou_em_campo": true
     },
     "111831": {
-      "scout": {
-        "FC": 1,
-        "FD": 3
-      },
+      "scout": {},
       "apelido": "Matheus Martins",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 3.3,
+      "pontuacao": 0,
       "posicao_id": 5,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "111879": {
       "scout": {
-        "FC": 1,
-        "FS": 1
+        "DS": 1,
+        "FS": 2
       },
       "apelido": "Mateus Silva",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 0.2,
+      "pontuacao": 2.5,
       "posicao_id": 2,
       "clube_id": 287,
       "entrou_em_campo": true
     },
-    "112017": {
-      "scout": {
-        "DS": 1
-      },
-      "apelido": "Felipinho",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 1.5,
-      "posicao_id": 4,
-      "clube_id": 293,
-      "entrou_em_campo": true
-    },
     "112576": {
       "scout": {
-        "DS": 1,
-        "FS": 1
+        "DS": 2,
+        "FC": 1
       },
       "apelido": "Vini Paulista",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 2.7,
       "posicao_id": 4,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "112886": {
       "scout": {
-        "CA": 1,
-        "FC": 6,
+        "DS": 1,
+        "FC": 1,
         "FD": 1,
-        "FS": 1
+        "FT": 1,
+        "G": 1
       },
       "apelido": "Lucas Barbosa",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": -1.1,
+      "pontuacao": 13.4,
       "posicao_id": 5,
       "clube_id": 280,
+      "entrou_em_campo": true
+    },
+    "113034": {
+      "scout": {
+        "DS": 1
+      },
+      "apelido": "Freytes",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 1.5,
+      "posicao_id": 3,
+      "clube_id": 266,
       "entrou_em_campo": true
     },
     "113113": {
       "scout": {
         "DS": 3,
-        "FS": 1
+        "FC": 1,
+        "FS": 1,
+        "GC": 1,
+        "I": 1
       },
       "apelido": "Benavídez",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 1.6,
       "posicao_id": 2,
       "clube_id": 293,
       "entrou_em_campo": true
     },
-    "113397": {
+    "113125": {
       "scout": {
-        "DS": 1,
-        "FC": 2,
+        "CA": 1,
+        "DS": 3,
+        "FC": 1,
         "FD": 1,
         "FS": 1
       },
+      "apelido": "Picco",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 4.9,
+      "posicao_id": 4,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
+    "113359": {
+      "scout": {
+        "DS": 1,
+        "FC": 1
+      },
+      "apelido": "Pablo Maia",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 4,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "113397": {
+      "scout": {
+        "DS": 2,
+        "FS": 3
+      },
       "apelido": "Cristian Olivera",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 2.6,
+      "pontuacao": 4.5,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "113690": {
       "scout": {
-        "DE": 4,
-        "GS": 2
+        "DE": 5,
+        "SG": 1
       },
       "apelido": "Diógenes",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 3.2,
+      "pontuacao": 11.5,
       "posicao_id": 1,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "114208": {
       "scout": {
-        "A": 1,
-        "FF": 1,
-        "FS": 1,
-        "I": 1
+        "FS": 2,
+        "FT": 1
       },
       "apelido": "Alejo Véliz",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 6.2,
+      "pontuacao": 4,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
-    "115141": {
+    "114802": {
       "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 2,
-        "I": 1,
-        "SG": 1
+        "FC": 1,
+        "FD": 1,
+        "FF": 4,
+        "FS": 4,
+        "I": 1
       },
-      "apelido": "Lucas Freitas",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 4.8,
-      "posicao_id": 3,
-      "clube_id": 267,
+      "apelido": "Vitor Roque",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 6,
+      "posicao_id": 5,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "115914": {
+      "scout": {
+        "FD": 1
+      },
+      "apelido": "Evertton Araújo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 4,
+      "clube_id": 262,
       "entrou_em_campo": true
     },
     "115986": {
       "scout": {
-        "DS": 3,
-        "FC": 3
+        "DS": 2
       },
       "apelido": "Denilson",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 3.6,
+      "pontuacao": 3,
       "posicao_id": 4,
       "clube_id": 2305,
       "entrou_em_campo": true
@@ -880,232 +1221,374 @@
     "116034": {
       "scout": {
         "DS": 1,
+        "FC": 1,
         "FS": 1
       },
       "apelido": "Victor Hugo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 1.7,
       "posicao_id": 4,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "116065": {
       "scout": {
-        "DS": 3,
-        "FC": 2,
-        "FS": 2,
+        "DS": 1,
+        "FC": 5,
+        "FF": 1,
         "SG": 1
       },
       "apelido": "Cuiabano",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 9.9,
+      "pontuacao": 5.8,
       "posicao_id": 2,
       "clube_id": 267,
+      "entrou_em_campo": true
+    },
+    "116066": {
+      "scout": {
+        "DS": 1
+      },
+      "apelido": "Rubens",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 1.5,
+      "posicao_id": 5,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "116447": {
+      "scout": {
+        "FC": 1,
+        "G": 1
+      },
+      "apelido": "Hércules",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 7.7,
+      "posicao_id": 4,
+      "clube_id": 266,
       "entrou_em_campo": true
     },
     "116461": {
       "scout": {
         "DS": 4,
-        "FC": 1,
-        "FF": 1
+        "FD": 1
       },
       "apelido": "Jamerson",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 6.5,
+      "pontuacao": 7.2,
       "posicao_id": 2,
       "clube_id": 287,
       "entrou_em_campo": true
     },
-    "116706": {
+    "117314": {
       "scout": {
-        "DS": 3,
-        "FC": 3,
-        "FF": 1,
-        "FS": 2
+        "DS": 4,
+        "FC": 1,
+        "FF": 2,
+        "FS": 2,
+        "I": 2
       },
-      "apelido": "Andrés Gómez",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 5.4,
+      "apelido": "Thiago Borbas",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
+      "pontuacao": 8.1,
       "posicao_id": 5,
+      "clube_id": 282,
+      "entrou_em_campo": true
+    },
+    "117330": {
+      "scout": {
+        "FC": 1,
+        "SG": 1
+      },
+      "apelido": "Robert Renan",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 4.7,
+      "posicao_id": 3,
       "clube_id": 267,
       "entrou_em_campo": true
     },
     "117632": {
       "scout": {
+        "A": 1,
         "DS": 1,
-        "FC": 2
+        "FS": 1
       },
       "apelido": "Garro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 0.9,
+      "pontuacao": 7,
       "posicao_id": 4,
       "clube_id": 264,
       "entrou_em_campo": true
     },
+    "117909": {
+      "scout": {
+        "FC": 1,
+        "FS": 1,
+        "G": 1
+      },
+      "apelido": "Wesley",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 8.2,
+      "posicao_id": 5,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
     "117910": {
       "scout": {
-        "DS": 2,
+        "DS": 4,
         "FC": 3,
         "FD": 1,
+        "FF": 1,
         "FS": 4
       },
       "apelido": "Breno Bidon",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 5.3,
+      "pontuacao": 9.1,
       "posicao_id": 4,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "117926": {
       "scout": {
+        "CA": 1,
         "DS": 1,
-        "FC": 3,
-        "FD": 1,
-        "FF": 1
+        "FC": 3
       },
       "apelido": "Nicolás Fonseca",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 2.6,
+      "pontuacao": -0.4,
       "posicao_id": 4,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "117930": {
       "scout": {
-        "DS": 1,
-        "FD": 1,
-        "FS": 1,
-        "I": 1
+        "FC": 1
       },
       "apelido": "Lavega",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 3.1,
+      "pontuacao": -0.3,
       "posicao_id": 5,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "118563": {
-      "scout": {},
+      "scout": {
+        "FD": 1
+      },
       "apelido": "Rodriguinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 1.2,
       "posicao_id": 4,
       "clube_id": 280,
       "entrou_em_campo": true
     },
+    "118655": {
+      "scout": {
+        "FC": 1,
+        "SG": 1
+      },
+      "apelido": "Saldivia",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 4.7,
+      "posicao_id": 3,
+      "clube_id": 267,
+      "entrou_em_campo": true
+    },
+    "118752": {
+      "scout": {
+        "CA": 1,
+        "DS": 1
+      },
+      "apelido": "Mateus Carvalho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 4,
+      "clube_id": 267,
+      "entrou_em_campo": true
+    },
     "118774": {
       "scout": {
-        "DS": 3,
-        "FC": 1,
+        "DS": 1,
         "FS": 1
       },
       "apelido": "Alexsander",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 4.7,
+      "pontuacao": 2,
       "posicao_id": 4,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "118844": {
       "scout": {
-        "CA": 1,
         "DS": 1,
         "FC": 1,
-        "FF": 1,
-        "FS": 3,
-        "G": 1
+        "FD": 1,
+        "FF": 2,
+        "FS": 2,
+        "G": 1,
+        "I": 1
       },
       "apelido": "Kaio César",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 10.5,
+      "pontuacao": 12.9,
       "posicao_id": 5,
       "clube_id": 264,
       "entrou_em_campo": true
     },
-    "122394": {
+    "122121": {
       "scout": {
-        "CA": 1,
-        "DS": 3,
-        "FC": 4,
-        "FS": 2
+        "FC": 2,
+        "FD": 1,
+        "FF": 2,
+        "FS": 1
       },
-      "apelido": "Gustavinho",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 3.3,
-      "posicao_id": 4,
-      "clube_id": 280,
+      "apelido": "Túlio Eduardo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 2.7,
+      "posicao_id": 5,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
-    "122660": {
+    "122318": {
+      "scout": {
+        "SG": 1
+      },
+      "apelido": "Dyogo Alves",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 5,
+      "posicao_id": 1,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "122390": {
       "scout": {},
-      "apelido": "Japa",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
+      "apelido": "Rodrigo Gelado",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
       "pontuacao": 0,
-      "posicao_id": 4,
-      "clube_id": 2305,
+      "posicao_id": 2,
+      "clube_id": 294,
+      "entrou_em_campo": true
+    },
+    "122573": {
+      "scout": {
+        "A": 1,
+        "FC": 2,
+        "FD": 4,
+        "FF": 1,
+        "FS": 5,
+        "FT": 1
+      },
+      "apelido": "Wallace Yan",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
+      "pontuacao": 15.5,
+      "posicao_id": 5,
+      "clube_id": 280,
       "entrou_em_campo": true
     },
     "122670": {
       "scout": {
-        "FS": 1
+        "DS": 1,
+        "FC": 1,
+        "SG": 1
       },
       "apelido": "Diego Caito",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 6.2,
       "posicao_id": 2,
       "clube_id": 284,
       "entrou_em_campo": true
     },
+    "122897": {
+      "scout": {
+        "DS": 2,
+        "FC": 2
+      },
+      "apelido": "Guzmán Rodríguez",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
+      "pontuacao": 2.4,
+      "posicao_id": 3,
+      "clube_id": 280,
+      "entrou_em_campo": true
+    },
+    "123016": {
+      "scout": {
+        "FC": 1,
+        "FS": 6
+      },
+      "apelido": "David Braga",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 2.7,
+      "posicao_id": 4,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "123101": {
-      "scout": {},
+      "scout": {
+        "A": 1,
+        "FD": 2,
+        "FS": 1
+      },
       "apelido": "Leozinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 7.9,
       "posicao_id": 5,
       "clube_id": 293,
       "entrou_em_campo": true
     },
+    "123433": {
+      "scout": {},
+      "apelido": "Rosivan",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
     "123445": {
       "scout": {
-        "DS": 1
+        "DS": 2,
+        "FC": 5,
+        "FF": 1
       },
       "apelido": "Dantas",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": 2.3,
       "posicao_id": 3,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "123738": {
       "scout": {
-        "FS": 1
+        "FC": 1
       },
       "apelido": "Herrera",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": -0.3,
       "posicao_id": 5,
       "clube_id": 280,
       "entrou_em_campo": true
     },
     "123869": {
       "scout": {
-        "FS": 1
+        "DS": 1,
+        "FF": 1
       },
       "apelido": "Aguirre",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 2.3,
       "posicao_id": 3,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "124239": {
       "scout": {
-        "FS": 1,
-        "I": 1
+        "FC": 1,
+        "FS": 1
       },
       "apelido": "Henry Mosquera",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 0.4,
+      "pontuacao": 0.2,
       "posicao_id": 5,
       "clube_id": 280,
       "entrou_em_campo": true
@@ -1113,100 +1596,137 @@
     "124264": {
       "scout": {
         "DE": 2,
-        "SG": 1
+        "GS": 3
       },
       "apelido": "Kauan Jesus",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 7.6,
+      "pontuacao": -0.4,
       "posicao_id": 1,
       "clube_id": 285,
       "entrou_em_campo": true
     },
     "124552": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
-        "FS": 2,
+        "DS": 2,
+        "FC": 2,
+        "FF": 1,
+        "FS": 1,
         "G": 1
       },
       "apelido": "Lescano",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 10.2,
+      "pontuacao": 11.7,
       "posicao_id": 4,
       "clube_id": 267,
       "entrou_em_campo": true
     },
-    "124961": {
-      "scout": {},
-      "apelido": "Castaño",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 0,
-      "posicao_id": 4,
-      "clube_id": 282,
-      "entrou_em_campo": true
-    },
     "125746": {
       "scout": {
-        "DS": 2
+        "FF": 1
       },
       "apelido": "Dudu",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 0.8,
       "posicao_id": 4,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "125803": {
       "scout": {
-        "DE": 6,
-        "FS": 1,
-        "GS": 2
+        "DE": 2,
+        "GS": 1
       },
       "apelido": "Pedro Morisco",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 6.3,
+      "pontuacao": 1.6,
       "posicao_id": 1,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "125926": {
-      "scout": {
-        "DS": 1
-      },
+      "scout": {},
       "apelido": "Zapelli",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": 0,
       "posicao_id": 4,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "126182": {
-      "scout": {},
+      "scout": {
+        "FS": 2
+      },
       "apelido": "Paulinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 1,
       "posicao_id": 4,
       "clube_id": 285,
       "entrou_em_campo": true
     },
+    "126189": {
+      "scout": {
+        "FC": 1,
+        "FS": 1,
+        "I": 1
+      },
+      "apelido": "Tomás Pérez",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
+      "pontuacao": 0.1,
+      "posicao_id": 4,
+      "clube_id": 282,
+      "entrou_em_campo": true
+    },
+    "126471": {
+      "scout": {
+        "A": 1,
+        "FC": 1
+      },
+      "apelido": "Barreal",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
+      "pontuacao": 4.7,
+      "posicao_id": 4,
+      "clube_id": 277,
+      "entrou_em_campo": true
+    },
     "127273": {
-      "scout": null,
+      "scout": {
+        "V": 1
+      },
       "apelido": "Artur Jorge",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 6.38,
       "posicao_id": 6,
       "clube_id": 283,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
     },
     "127871": {
       "scout": {
-        "FS": 4
+        "FC": 1,
+        "FS": 4,
+        "FT": 1,
+        "G": 1,
+        "I": 1
       },
       "apelido": "Vargas",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 12.6,
       "posicao_id": 5,
       "clube_id": 293,
+      "entrou_em_campo": true
+    },
+    "127932": {
+      "scout": {
+        "DS": 5,
+        "FC": 3,
+        "FD": 2,
+        "FF": 1,
+        "FS": 1
+      },
+      "apelido": "Júlio Fidelis",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 10.3,
+      "posicao_id": 2,
+      "clube_id": 266,
       "entrou_em_campo": true
     },
     "128177": {
@@ -1215,143 +1735,273 @@
       },
       "apelido": "Pedro Emanuel",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 9.53,
+      "pontuacao": 9.21,
       "posicao_id": 6,
       "clube_id": 267,
       "entrou_em_campo": true
     },
     "128431": {
       "scout": {
-        "DS": 3,
+        "DS": 2,
         "FC": 2,
-        "FF": 1,
-        "FS": 1
+        "FT": 1
       },
       "apelido": "João Cruz",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 5.2,
+      "pontuacao": 5.4,
       "posicao_id": 4,
       "clube_id": 293,
       "entrou_em_campo": true
     },
-    "129663": {
+    "130048": {
       "scout": {
-        "I": 1
-      },
-      "apelido": "Ruan Pablo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": -0.1,
-      "posicao_id": 5,
-      "clube_id": 265,
-      "entrou_em_campo": true
-    },
-    "130209": {
-      "scout": {
-        "A": 1,
-        "DS": 1,
+        "CA": 1,
         "FC": 1,
-        "FD": 2,
-        "FF": 1,
-        "G": 1,
-        "I": 1
+        "FF": 2,
+        "SG": 1
       },
-      "apelido": "Renê",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 17.3,
-      "posicao_id": 5,
-      "clube_id": 287,
-      "entrou_em_campo": true
-    },
-    "130307": {
-      "scout": {
-        "CV": 1,
-        "DS": 1,
-        "FC": 1
-      },
-      "apelido": "Wallace",
+      "apelido": "Noriega",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": -1.8,
+      "pontuacao": 5.3,
       "posicao_id": 3,
       "clube_id": 284,
       "entrou_em_campo": true
     },
-    "132412": {
+    "130209": {
       "scout": {
-        "DS": 3,
+        "FD": 2,
+        "FF": 1,
+        "FS": 4
+      },
+      "apelido": "Renê",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
+      "pontuacao": 5.2,
+      "posicao_id": 5,
+      "clube_id": 287,
+      "entrou_em_campo": true
+    },
+    "130399": {
+      "scout": {
+        "DS": 1,
+        "FC": 1
+      },
+      "apelido": "Igor Felisberto",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 2,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "130444": {
+      "scout": {},
+      "apelido": "Rodrigo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 5,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "130525": {
+      "scout": {
         "FC": 1,
         "FF": 1
       },
+      "apelido": "Pedro Lima",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 2,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "130806": {
+      "scout": {
+        "DS": 2,
+        "SG": 1
+      },
+      "apelido": "Kauan",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 8,
+      "posicao_id": 3,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "132071": {
+      "scout": {
+        "FD": 1,
+        "FF": 1,
+        "FS": 1
+      },
+      "apelido": "Serna",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 2.5,
+      "posicao_id": 5,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
+    "132412": {
+      "scout": {
+        "DS": 1,
+        "FS": 2
+      },
       "apelido": "Román Gómez",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 2.5,
       "posicao_id": 2,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "132733": {
+      "scout": {
+        "PS": 1
+      },
+      "apelido": "Fabiano",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 1,
+      "posicao_id": 5,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
     "133543": {
       "scout": {
-        "CA": 1
+        "I": 1
       },
       "apelido": "Gui Negão",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": -1,
+      "pontuacao": -0.1,
       "posicao_id": 5,
       "clube_id": 264,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
+    },
+    "133679": {
+      "scout": {
+        "FC": 2,
+        "FF": 1
+      },
+      "apelido": "Benedetti",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 0.2,
+      "posicao_id": 3,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "136156": {
+      "scout": {
+        "DS": 1,
+        "FC": 1,
+        "FS": 3
+      },
+      "apelido": "Larson",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 2.7,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
     },
     "136955": {
       "scout": {
-        "FF": 1
+        "DS": 2,
+        "FF": 1,
+        "FS": 1,
+        "G": 1
       },
       "apelido": "Sanabria",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 0.8,
+      "pontuacao": 12.3,
       "posicao_id": 5,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "137542": {
+      "scout": {
+        "CA": 1
+      },
+      "apelido": "Kaique Kenji",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": -1,
+      "posicao_id": 5,
+      "clube_id": 283,
+      "entrou_em_campo": false
+    },
     "138941": {
       "scout": {
-        "DS": 1,
-        "FF": 1,
-        "FS": 2,
-        "G": 1
+        "FC": 1,
+        "FF": 1
       },
       "apelido": "Bruno Duarte",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 11.3,
+      "pontuacao": 0.5,
       "posicao_id": 5,
       "clube_id": 267,
       "entrou_em_campo": true
     },
-    "140492": {
-      "scout": {},
-      "apelido": "João Victor",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 0,
-      "posicao_id": 3,
-      "clube_id": 262,
+    "140438": {
+      "scout": {
+        "FS": 1
+      },
+      "apelido": "David",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 4,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "140542": {
+      "scout": {
+        "DS": 2,
+        "FC": 1,
+        "FD": 1,
+        "FS": 2,
+        "I": 1
+      },
+      "apelido": "Ryan Francisco",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 4.8,
+      "posicao_id": 5,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "140726": {
+      "scout": {
+        "DS": 1
+      },
+      "apelido": "David Martins",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
+      "pontuacao": 1.5,
+      "posicao_id": 4,
+      "clube_id": 265,
       "entrou_em_campo": true
     },
     "141131": {
       "scout": {
-        "DS": 2,
-        "FC": 2
+        "DS": 1,
+        "FC": 1
       },
       "apelido": "Vitão",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 2.4,
+      "pontuacao": 1.2,
       "posicao_id": 3,
       "clube_id": 282,
       "entrou_em_campo": true
     },
+    "141160": {
+      "scout": {
+        "FS": 2,
+        "I": 1
+      },
+      "apelido": "Zé Lucas",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 0.9,
+      "posicao_id": 4,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
     "141339": {
       "scout": {
-        "DS": 1
+        "FC": 1
       },
       "apelido": "Paulo Roberto",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": -0.3,
       "posicao_id": 5,
       "clube_id": 294,
       "entrou_em_campo": true
@@ -1365,90 +2015,141 @@
       "clube_id": 294,
       "entrou_em_campo": true
     },
+    "141382": {
+      "scout": {
+        "FC": 1,
+        "FS": 1
+      },
+      "apelido": "Gustavo Santana",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 0.2,
+      "posicao_id": 5,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
     "141400": {
       "scout": {
-        "FC": 2
+        "FC": 1,
+        "FF": 2
       },
       "apelido": "Huguinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": -0.6,
+      "pontuacao": 1.3,
       "posicao_id": 4,
       "clube_id": 263,
       "entrou_em_campo": true
     },
-    "141493": {
+    "141406": {
       "scout": {
-        "A": 1,
         "DS": 1,
-        "FC": 1
+        "FC": 2,
+        "FD": 2
       },
-      "apelido": "Loide Augusto",
+      "apelido": "Andrey Fernandes",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 6.2,
+      "pontuacao": 3.3,
       "posicao_id": 5,
       "clube_id": 267,
       "entrou_em_campo": true
     },
-    "141754": {
+    "141493": {
+      "scout": {
+        "DS": 1,
+        "FC": 1,
+        "FD": 1,
+        "FF": 1
+      },
+      "apelido": "Loide Augusto",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 3.2,
+      "posicao_id": 5,
+      "clube_id": 267,
+      "entrou_em_campo": true
+    },
+    "141609": {
       "scout": {
         "CA": 1,
-        "DS": 5,
+        "DS": 2,
+        "FC": 3,
+        "FF": 1,
+        "FS": 1,
+        "I": 1
+      },
+      "apelido": "Lucca",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 2.3,
+      "posicao_id": 5,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "141615": {
+      "scout": {
+        "DS": 1,
+        "FC": 1
+      },
+      "apelido": "Pedro Ferreira",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 4,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "141754": {
+      "scout": {
+        "DS": 3,
         "FC": 2,
-        "FS": 3
+        "FS": 4,
+        "I": 1
       },
       "apelido": "Gabriel Bontempo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 7.4,
+      "pontuacao": 5.8,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "141776": {
       "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 2,
+        "DS": 6,
+        "FC": 3,
         "FS": 1
       },
       "apelido": "Gustavo Henrique",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 0.4,
+      "pontuacao": 8.6,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "142004": {
       "scout": {
-        "FS": 3,
-        "G": 1
+        "FD": 1,
+        "FF": 1,
+        "FS": 1
       },
       "apelido": "Amuzu",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 9.5,
+      "pontuacao": 2.5,
       "posicao_id": 5,
       "clube_id": 284,
       "entrou_em_campo": true
     },
-    "142086": {
+    "142638": {
       "scout": {
-        "FC": 2,
-        "FD": 1,
-        "FF": 1,
-        "FS": 2,
-        "PS": 1
+        "FC": 1
       },
-      "apelido": "Kauan Toledo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 3.4,
+      "apelido": "João Victor",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
+      "pontuacao": -0.3,
       "posicao_id": 5,
-      "clube_id": 263,
+      "clube_id": 285,
       "entrou_em_campo": true
     },
     "142890": {
       "scout": {
-        "DS": 1,
-        "FD": 1,
-        "FF": 2
+        "DS": 2,
+        "FF": 1,
+        "FS": 1
       },
       "apelido": "Montoro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
@@ -1459,154 +2160,332 @@
     },
     "143153": {
       "scout": {
-        "DS": 1,
+        "DS": 2,
         "FC": 1,
         "FS": 2
       },
       "apelido": "Tarzia",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 2.2,
+      "pontuacao": 3.7,
       "posicao_id": 5,
       "clube_id": 287,
       "entrou_em_campo": true
     },
-    "144255": {
+    "143252": {
       "scout": {},
-      "apelido": "João Alencar",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
+      "apelido": "Gean",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
       "pontuacao": 0,
+      "posicao_id": 2,
+      "clube_id": 287,
+      "entrou_em_campo": true
+    },
+    "143463": {
+      "scout": {
+        "FS": 2
+      },
+      "apelido": "Wesley Natã",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 1,
+      "posicao_id": 5,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
+    "143600": {
+      "scout": {
+        "FC": 2
+      },
+      "apelido": "Kauã Moraes",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": -0.6,
+      "posicao_id": 2,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
+    "144889": {
+      "scout": {},
+      "apelido": "Victor Gabriel",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "145387": {
+      "scout": {
+        "FS": 1
+      },
+      "apelido": "Rúben Ismael",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 4,
+      "clube_id": 287,
+      "entrou_em_campo": true
+    },
+    "145413": {
+      "scout": {},
+      "apelido": "Rafael Coutinho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "145436": {
+      "scout": {
+        "DS": 2,
+        "FC": 1,
+        "FF": 3,
+        "FS": 2
+      },
+      "apelido": "Belé",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 6.1,
+      "posicao_id": 5,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "145563": {
+      "scout": {
+        "DS": 1,
+        "SG": 1
+      },
+      "apelido": "João Ananias",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
+      "pontuacao": 6.5,
       "posicao_id": 3,
       "clube_id": 277,
       "entrou_em_campo": true
     },
-    "146430": {
+    "145744": {
+      "scout": {
+        "DS": 1,
+        "FS": 1
+      },
+      "apelido": "André",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
+      "pontuacao": 2,
+      "posicao_id": 4,
+      "clube_id": 264,
+      "entrou_em_campo": true
+    },
+    "146624": {
       "scout": {},
-      "apelido": "Justino",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
+      "apelido": "Heittor",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
       "pontuacao": 0,
-      "posicao_id": 3,
-      "clube_id": 263,
+      "posicao_id": 5,
+      "clube_id": 275,
       "entrou_em_campo": true
     },
     "147089": {
-      "scout": {
-        "FD": 1,
-        "FF": 1
-      },
+      "scout": {},
       "apelido": "Cauã Soares",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 0,
       "posicao_id": 5,
+      "clube_id": 282,
+      "entrou_em_campo": true
+    },
+    "147090": {
+      "scout": {
+        "DS": 1,
+        "FC": 2
+      },
+      "apelido": "Kauã Pascini",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
+      "pontuacao": 0.9,
+      "posicao_id": 2,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "147202": {
       "scout": {
         "FC": 1,
-        "FF": 1,
-        "FS": 2,
-        "I": 1
+        "FF": 1
       },
       "apelido": "João Bezerra",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 1.4,
+      "pontuacao": 0.5,
       "posicao_id": 5,
       "clube_id": 285,
       "entrou_em_campo": true
     },
     "148125": {
       "scout": {
-        "FC": 2
+        "DS": 2,
+        "FD": 3
       },
       "apelido": "Ryan Augusto",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": -0.6,
+      "pontuacao": 6.6,
       "posicao_id": 2,
       "clube_id": 280,
       "entrou_em_campo": true
     },
-    "149994": {
+    "148215": {
+      "scout": {
+        "CA": 1,
+        "DS": 1,
+        "FC": 3,
+        "FS": 2
+      },
+      "apelido": "Djhordney",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 0.6,
+      "posicao_id": 4,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "148717": {
+      "scout": {
+        "FC": 1
+      },
+      "apelido": "Tetê",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": -0.3,
+      "posicao_id": 5,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
+    "150197": {
       "scout": {
         "DS": 1
       },
-      "apelido": "Jhuan Nunes",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
+      "apelido": "Osorio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
       "pontuacao": 1.5,
-      "posicao_id": 5,
-      "clube_id": 280,
+      "posicao_id": 3,
+      "clube_id": 276,
       "entrou_em_campo": true
     },
     "150251": {
       "scout": {
-        "DS": 1,
-        "FF": 1
+        "DS": 1
       },
       "apelido": "Joaquín Freitas",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 2.3,
+      "pontuacao": 1.5,
       "posicao_id": 5,
       "clube_id": 262,
       "entrou_em_campo": true
     },
+    "150959": {
+      "scout": {
+        "DS": 2,
+        "FS": 1,
+        "SG": 1
+      },
+      "apelido": "Davizinho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
+      "pontuacao": 8.5,
+      "posicao_id": 2,
+      "clube_id": 277,
+      "entrou_em_campo": true
+    },
     "151120": {
       "scout": {
-        "FC": 2,
-        "FD": 2,
+        "FF": 2,
         "FS": 1
       },
       "apelido": "Jorge Rivaldo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 2.3,
+      "pontuacao": 2.1,
       "posicao_id": 5,
       "clube_id": 293,
+      "entrou_em_campo": true
+    },
+    "151292": {
+      "scout": {
+        "CA": 1,
+        "FC": 1,
+        "FS": 3
+      },
+      "apelido": "Felipe Morais",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 0.2,
+      "posicao_id": 4,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
+    "151436": {
+      "scout": {
+        "FC": 1
+      },
+      "apelido": "Miguel Bilong",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": -0.3,
+      "posicao_id": 5,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "151600": {
+      "scout": {
+        "DS": 1
+      },
+      "apelido": "Miguel Carvalho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 1.5,
+      "posicao_id": 4,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
     "39656": {
       "scout": {
         "CA": 1,
-        "FC": 1
+        "DS": 1,
+        "FC": 3,
+        "FD": 1
       },
       "apelido": "Alan Franco",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": -1.3,
+      "pontuacao": 0.8,
       "posicao_id": 4,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "39850": {
-      "scout": {},
+      "scout": {
+        "V": 1
+      },
       "apelido": "Vagner Mancini",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 2.15,
+      "pontuacao": 9.09,
       "posicao_id": 6,
       "clube_id": 280,
       "entrou_em_campo": true
     },
     "40990": {
-      "scout": null,
+      "scout": {},
       "apelido": "Dorival Júnior",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 2.24,
       "posicao_id": 6,
       "clube_id": 276,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
     },
     "41929": {
-      "scout": {},
+      "scout": {
+        "V": 1
+      },
       "apelido": "Renato Gaúcho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 2.4,
+      "pontuacao": 7.68,
       "posicao_id": 6,
       "clube_id": 284,
       "entrou_em_campo": true
     },
-    "42222": {
-      "scout": {},
-      "apelido": "Osvaldo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 0,
-      "posicao_id": 5,
-      "clube_id": 287,
+    "42234": {
+      "scout": {
+        "DE": 2,
+        "FS": 1,
+        "GS": 2
+      },
+      "apelido": "Cássio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 1.1,
+      "posicao_id": 1,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "42411": {
@@ -1615,348 +2494,438 @@
       },
       "apelido": "Cuca",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 6.46,
+      "pontuacao": 12.36,
       "posicao_id": 6,
       "clube_id": 277,
+      "entrou_em_campo": true
+    },
+    "42500": {
+      "scout": {
+        "DS": 2,
+        "FC": 1
+      },
+      "apelido": "Fagner",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 2.7,
+      "posicao_id": 2,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "45125": {
       "scout": {},
       "apelido": "Tite",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 3.65,
+      "pontuacao": 4.26,
       "posicao_id": 6,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "51413": {
       "scout": {
-        "DE": 5,
-        "SG": 1
+        "DE": 3,
+        "GS": 1
       },
       "apelido": "Walter",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 11.5,
+      "pontuacao": 2.9,
       "posicao_id": 1,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
     "51772": {
       "scout": {
-        "CA": 1,
-        "FC": 1,
-        "FS": 2
+        "A": 1,
+        "DS": 1,
+        "FS": 3
       },
       "apelido": "Everton Ribeiro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": -0.3,
+      "pontuacao": 8,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "61987": {
+      "scout": {
+        "DS": 1,
+        "FD": 1,
+        "SG": 1
+      },
+      "apelido": "Alex Sandro",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 7.7,
+      "posicao_id": 2,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "62977": {
+      "scout": {
+        "DS": 1
+      },
+      "apelido": "Ganso",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 1.5,
+      "posicao_id": 4,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
     "63007": {
       "scout": {
-        "A": 1,
-        "FC": 2,
-        "FS": 3,
-        "G": 2
+        "FD": 2,
+        "FS": 5,
+        "I": 1
       },
       "apelido": "Neymar",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 21.9,
+      "pontuacao": 4.8,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
-    "63289": {
-      "scout": {
-        "FS": 1
-      },
-      "apelido": "Edenílson",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.5,
-      "posicao_id": 4,
-      "clube_id": 263,
-      "entrou_em_campo": true
-    },
     "68685": {
       "scout": {
-        "DS": 2,
-        "FF": 1,
-        "FS": 2
+        "A": 1,
+        "FC": 1,
+        "FS": 1
       },
       "apelido": "Alan Patrick",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 4.8,
+      "pontuacao": 5.2,
       "posicao_id": 4,
       "clube_id": 285,
       "entrou_em_campo": true
     },
     "68708": {
       "scout": {
-        "FT": 1,
-        "G": 1
+        "CA": 1,
+        "DS": 1,
+        "FC": 1,
+        "FF": 1,
+        "FS": 2
       },
       "apelido": "Eduardo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 11,
+      "pontuacao": 2,
       "posicao_id": 4,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
+    "68872": {
+      "scout": {
+        "DE": 1,
+        "GS": 1
+      },
+      "apelido": "Marcelo Lomba",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 0.3,
+      "posicao_id": 1,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
     "68899": {
       "scout": {
-        "FC": 1,
-        "PS": 1
+        "FS": 1
       },
       "apelido": "Philippe Coutinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 0.7,
+      "pontuacao": 0.5,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
-    "68952": {
+    "68928": {
       "scout": {
-        "FF": 1,
-        "FS": 4
+        "DE": 4,
+        "GS": 1
       },
-      "apelido": "Marinho",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 2.8,
-      "posicao_id": 5,
-      "clube_id": 287,
+      "apelido": "Rafael",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 4.2,
+      "posicao_id": 1,
+      "clube_id": 276,
       "entrou_em_campo": true
     },
-    "70944": {
+    "69783": {
       "scout": {
-        "DS": 1,
-        "FS": 1,
-        "FT": 1
+        "SG": 1
       },
-      "apelido": "Bruno Henrique",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
+      "apelido": "Danilo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
       "pontuacao": 5,
+      "posicao_id": 3,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "70360": {
+      "scout": {
+        "FD": 1
+      },
+      "apelido": "Eduardo Sasha",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 5,
+      "clube_id": 280,
+      "entrou_em_campo": true
+    },
+    "70592": {
+      "scout": {
+        "DS": 2,
+        "FD": 1,
+        "FF": 2,
+        "FS": 1
+      },
+      "apelido": "Felipe Anderson",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 6.3,
       "posicao_id": 4,
-      "clube_id": 285,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "70666": {
+      "scout": {},
+      "apelido": "Marllon",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 3,
+      "clube_id": 364,
       "entrou_em_campo": true
     },
     "71123": {
       "scout": {
-        "DS": 2,
-        "FS": 2
+        "DS": 1,
+        "FF": 1,
+        "G": 1
       },
       "apelido": "Thiago Mendes",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 4,
+      "pontuacao": 10.3,
       "posicao_id": 4,
       "clube_id": 267,
       "entrou_em_campo": true
     },
+    "71227": {
+      "scout": {},
+      "apelido": "Maicon",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 3,
+      "clube_id": 294,
+      "entrou_em_campo": true
+    },
     "71536": {
       "scout": {
-        "DS": 1,
-        "FD": 1,
-        "FF": 1,
-        "FS": 2,
-        "FT": 1,
-        "GC": 1
+        "DS": 2,
+        "FC": 2,
+        "FS": 2
       },
       "apelido": "Luiz Gustavo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 4.5,
+      "pontuacao": 3.4,
       "posicao_id": 4,
       "clube_id": 293,
       "entrou_em_campo": true
     },
     "71631": {
       "scout": {
-        "DE": 2,
-        "GS": 3
+        "SG": 1
       },
       "apelido": "Weverton",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": -0.4,
+      "pontuacao": 5,
       "posicao_id": 1,
       "clube_id": 284,
       "entrou_em_campo": true
     },
     "72018": {
       "scout": {
-        "DE": 2,
-        "FS": 1,
+        "DE": 6,
         "GS": 1
       },
       "apelido": "Tiago Volpi",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 2.1,
+      "pontuacao": 6.8,
       "posicao_id": 1,
       "clube_id": 280,
       "entrou_em_campo": true
     },
     "72294": {
       "scout": {
-        "DE": 2,
         "GS": 2
       },
       "apelido": "Everson",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 0.6,
+      "pontuacao": -2,
       "posicao_id": 1,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "72460": {
       "scout": {
-        "FC": 2,
-        "FF": 1,
-        "FS": 1,
-        "I": 1
+        "FC": 1,
+        "FF": 2
       },
       "apelido": "Bernard",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 0.6,
+      "pontuacao": 1.3,
       "posicao_id": 4,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "72493": {
       "scout": {
-        "DS": 4,
-        "FS": 1,
-        "G": 1,
-        "I": 1
+        "DS": 1,
+        "FC": 1,
+        "FD": 1
       },
       "apelido": "Alex Telles",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 14.4,
+      "pontuacao": 2.4,
       "posicao_id": 2,
       "clube_id": 263,
       "entrou_em_campo": true
     },
-    "72951": {
+    "73318": {
       "scout": {
-        "CA": 1,
+        "DS": 2,
         "FC": 1,
-        "SG": 1
+        "FF": 1
       },
-      "apelido": "Mercado",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 3.7,
-      "posicao_id": 3,
-      "clube_id": 285,
+      "apelido": "Daniel Borges",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
+      "pontuacao": 3.5,
+      "posicao_id": 2,
+      "clube_id": 2305,
       "entrou_em_campo": true
     },
     "73476": {
-      "scout": null,
+      "scout": {},
       "apelido": "Marcão",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 5.08,
       "posicao_id": 6,
       "clube_id": 266,
-      "entrou_em_campo": false
+      "entrou_em_campo": true
     },
     "73992": {
       "scout": {
-        "DS": 3,
-        "FC": 1
+        "DS": 2,
+        "FD": 1,
+        "SG": 1
       },
       "apelido": "Rodinei",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 4.2,
+      "pontuacao": 9.2,
       "posicao_id": 2,
       "clube_id": 277,
       "entrou_em_campo": true
     },
-    "77485": {
-      "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 3
-      },
-      "apelido": "Carrillo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": -0.4,
-      "posicao_id": 4,
-      "clube_id": 264,
-      "entrou_em_campo": true
-    },
     "77510": {
       "scout": {
+        "CA": 1,
         "DS": 4,
-        "FC": 3,
-        "FD": 1,
+        "FC": 1,
         "FF": 1,
-        "FS": 2
+        "FS": 1
       },
       "apelido": "Fred",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 8.1,
+      "pontuacao": 6,
       "posicao_id": 4,
       "clube_id": 282,
       "entrou_em_campo": true
     },
     "78248": {
       "scout": {
-        "DS": 2
+        "DS": 2,
+        "FC": 1,
+        "SG": 1
       },
       "apelido": "Gustavo Henrique",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 7.7,
       "posicao_id": 3,
+      "clube_id": 264,
+      "entrou_em_campo": true
+    },
+    "78435": {
+      "scout": {
+        "A": 1,
+        "DS": 1,
+        "I": 1
+      },
+      "apelido": "Vitinho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
+      "pontuacao": 6.4,
+      "posicao_id": 5,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "78478": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
-        "FS": 1,
-        "G": 1
+        "DS": 2,
+        "FC": 1
       },
       "apelido": "Willian Arão",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 9.7,
+      "pontuacao": 2.7,
       "posicao_id": 4,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "78850": {
-      "scout": {
-        "FD": 1,
-        "SG": 1
-      },
+      "scout": {},
       "apelido": "Reinaldo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 6.2,
+      "pontuacao": 0,
       "posicao_id": 2,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
     "78855": {
       "scout": {
-        "CA": 1,
-        "DS": 5,
+        "DS": 1,
         "FC": 2,
-        "FS": 1
+        "FS": 2
       },
       "apelido": "Thiago Santos",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 6.4,
+      "pontuacao": 1.9,
       "posicao_id": 3,
       "clube_id": 294,
       "entrou_em_campo": true
     },
+    "79631": {
+      "scout": {
+        "FD": 3,
+        "FF": 2,
+        "FS": 2
+      },
+      "apelido": "Cano",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 6.2,
+      "posicao_id": 5,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
+    "79701": {
+      "scout": {
+        "FS": 1
+      },
+      "apelido": "Lucas Silva",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 0.5,
+      "posicao_id": 4,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
     "80076": {
       "scout": {
-        "A": 1,
-        "CA": 1,
-        "FC": 2,
+        "FC": 1,
         "FS": 1
       },
       "apelido": "Zé Roberto",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 3.9,
+      "pontuacao": 0.2,
       "posicao_id": 5,
       "clube_id": 2305,
       "entrou_em_campo": true
@@ -1964,200 +2933,188 @@
     "80129": {
       "scout": {
         "CA": 1,
-        "DS": 3,
-        "FC": 2,
-        "FF": 1,
+        "DS": 1,
+        "FC": 1,
         "FS": 1
       },
       "apelido": "Jadson",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 4.2,
+      "pontuacao": 0.7,
       "posicao_id": 4,
       "clube_id": 293,
+      "entrou_em_campo": true
+    },
+    "80196": {
+      "scout": {},
+      "apelido": "Yago Pikachu",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 364,
       "entrou_em_campo": true
     },
     "80313": {
       "scout": {
-        "DS": 1
+        "CA": 1
       },
       "apelido": "Gilberto",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 1.5,
+      "pontuacao": -1,
       "posicao_id": 2,
       "clube_id": 293,
       "entrou_em_campo": true
     },
-    "81091": {
-      "scout": {
-        "FC": 1
-      },
-      "apelido": "Jair",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": -0.3,
-      "posicao_id": 4,
-      "clube_id": 267,
-      "entrou_em_campo": true
-    },
     "82407": {
       "scout": {
-        "FS": 1
+        "DS": 1,
+        "FC": 2,
+        "FF": 1,
+        "FS": 4
       },
       "apelido": "Chico Kim",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 3.7,
       "posicao_id": 4,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
-    "82627": {
+    "82463": {
       "scout": {
-        "FD": 1
+        "FF": 1
       },
-      "apelido": "Luiz Araújo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 1.2,
-      "posicao_id": 5,
-      "clube_id": 262,
+      "apelido": "Otávio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 0.8,
+      "posicao_id": 4,
+      "clube_id": 266,
       "entrou_em_campo": true
     },
     "82628": {
       "scout": {
-        "FC": 1,
-        "G": 1
+        "DS": 3,
+        "FD": 1,
+        "PC": 1
       },
       "apelido": "Tinga",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 7.7,
+      "pontuacao": 4.7,
       "posicao_id": 2,
       "clube_id": 294,
       "entrou_em_campo": true
     },
+    "82730": {
+      "scout": {
+        "DE": 4,
+        "GS": 3
+      },
+      "apelido": "Marcelo Rangel",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 2.2,
+      "posicao_id": 1,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "83257": {
       "scout": {
-        "FD": 1,
+        "A": 1,
+        "DS": 2,
+        "FD": 2,
         "FF": 2,
-        "FS": 1,
-        "I": 1
+        "FS": 2,
+        "I": 5
       },
       "apelido": "Gabriel",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 3.2,
+      "pontuacao": 12.5,
       "posicao_id": 5,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "84042": {
       "scout": {
-        "FC": 3,
-        "FD": 1,
-        "FF": 2,
-        "FS": 1
+        "CA": 1,
+        "FC": 1,
+        "FD": 1
       },
       "apelido": "Tiquinho Soares",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 2.4,
+      "pontuacao": -0.1,
       "posicao_id": 5,
       "clube_id": 263,
-      "entrou_em_campo": true
-    },
-    "84339": {
-      "scout": {
-        "A": 1,
-        "CA": 1,
-        "DS": 2,
-        "FC": 2,
-        "FF": 1
-      },
-      "apelido": "Bruno Melo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 7.2,
-      "posicao_id": 2,
-      "clube_id": 294,
       "entrou_em_campo": true
     },
     "84626": {
       "scout": {
         "A": 1,
-        "FD": 2,
-        "FS": 2,
-        "G": 1
+        "DS": 1,
+        "FF": 4,
+        "FS": 5
       },
       "apelido": "Josué",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 16.4,
+      "pontuacao": 12.2,
       "posicao_id": 4,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "84735": {
       "scout": {
-        "A": 1,
-        "CA": 1,
         "DS": 1,
-        "FC": 2
+        "FC": 1,
+        "FD": 1
       },
       "apelido": "Jorginho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 4.9,
+      "pontuacao": 2.4,
       "posicao_id": 4,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "84816": {
+      "scout": {
+        "FC": 1,
+        "SG": 1
+      },
+      "apelido": "Varela",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 4.7,
+      "posicao_id": 2,
       "clube_id": 262,
       "entrou_em_campo": true
     },
     "84847": {
       "scout": {
-        "FC": 1
+        "DS": 2,
+        "FS": 1,
+        "SG": 1
       },
       "apelido": "Luan Peres",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": -0.3,
+      "pontuacao": 8.5,
       "posicao_id": 3,
       "clube_id": 277,
       "entrou_em_campo": true
     },
-    "85048": {
-      "scout": {
-        "CA": 1,
-        "FC": 2,
-        "FF": 1
-      },
-      "apelido": "Memphis Depay",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": -0.8,
-      "posicao_id": 5,
-      "clube_id": 264,
-      "entrou_em_campo": true
-    },
-    "86410": {
-      "scout": {
-        "SG": 1
-      },
-      "apelido": "Victor Luis",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 5,
-      "posicao_id": 2,
-      "clube_id": 2305,
-      "entrou_em_campo": true
-    },
     "86757": {
       "scout": {
-        "DS": 3,
-        "FC": 3,
+        "DS": 1,
+        "FC": 1,
+        "FD": 1,
         "FF": 1,
-        "FS": 2
+        "G": 3
       },
       "apelido": "Everton",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 5.4,
+      "pontuacao": 27.2,
       "posicao_id": 5,
       "clube_id": 277,
       "entrou_em_campo": true
     },
     "86777": {
       "scout": {
-        "CA": 1,
-        "DS": 2,
-        "FC": 1,
-        "FS": 3
+        "DS": 1,
+        "FD": 1,
+        "FS": 1
       },
       "apelido": "Danilo Barbosa",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
@@ -2172,173 +3129,272 @@
       },
       "apelido": "Clarence Seedorf",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 6.26,
+      "pontuacao": 10.85,
       "posicao_id": 6,
       "clube_id": 264,
       "entrou_em_campo": true
     },
+    "86859": {
+      "scout": {
+        "DS": 3
+      },
+      "apelido": "José Welison",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 4.5,
+      "posicao_id": 4,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
+    "86864": {
+      "scout": {
+        "CA": 1,
+        "DS": 5,
+        "FC": 3
+      },
+      "apelido": "Marlon",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 5.6,
+      "posicao_id": 2,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "87008": {
       "scout": {
-        "DE": 6,
+        "DE": 3,
         "SG": 1
       },
       "apelido": "Léo Jardim",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 12.8,
+      "pontuacao": 8.9,
       "posicao_id": 1,
       "clube_id": 267,
       "entrou_em_campo": true
     },
     "87211": {
-      "scout": {
-        "V": 1
-      },
+      "scout": {},
       "apelido": "Eduardo Baptista",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 10.35,
+      "pontuacao": 5.54,
       "posicao_id": 6,
       "clube_id": 285,
       "entrou_em_campo": true
     },
-    "87342": {
+    "87228": {
+      "scout": {
+        "CA": 1,
+        "DS": 1,
+        "FC": 1,
+        "FS": 1
+      },
+      "apelido": "Guilherme Arana",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 0.7,
+      "posicao_id": 2,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
+    "87258": {
       "scout": {},
+      "apelido": "Soteldo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 5,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
+    "87342": {
+      "scout": {
+        "DS": 3,
+        "FC": 2,
+        "FS": 2,
+        "SG": 1
+      },
       "apelido": "Kannemann",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 9.9,
       "posicao_id": 3,
       "clube_id": 284,
       "entrou_em_campo": true
     },
+    "87552": {
+      "scout": {},
+      "apelido": "Vitor Bueno",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "87742": {
-      "scout": {
-        "DS": 2,
-        "FC": 1
-      },
+      "scout": {},
       "apelido": "Neto Moura",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 2.7,
+      "pontuacao": 0,
       "posicao_id": 4,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
+    "87747": {
+      "scout": {
+        "CA": 1,
+        "DS": 5,
+        "FC": 2,
+        "FS": 2
+      },
+      "apelido": "Yago Felipe",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 6.9,
+      "posicao_id": 4,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
     "87863": {
       "scout": {
-        "FS": 1
+        "DS": 1,
+        "FF": 2
       },
       "apelido": "Arrascaeta",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 3.1,
       "posicao_id": 4,
       "clube_id": 262,
       "entrou_em_campo": true
     },
     "87887": {
       "scout": {
-        "GC": 1
+        "DS": 2,
+        "FC": 1,
+        "SG": 1
       },
       "apelido": "Balbuena",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": -3,
+      "pontuacao": 7.7,
       "posicao_id": 3,
       "clube_id": 284,
-      "entrou_em_campo": true
-    },
-    "87999": {
-      "scout": {
-        "FD": 2,
-        "FF": 1,
-        "FS": 1
-      },
-      "apelido": "Gustavo Scarpa",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 3.7,
-      "posicao_id": 4,
-      "clube_id": 282,
-      "entrou_em_campo": true
-    },
-    "88393": {
-      "scout": {
-        "FF": 1,
-        "FS": 1
-      },
-      "apelido": "Ayrton Lucas",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 1.3,
-      "posicao_id": 2,
-      "clube_id": 262,
       "entrou_em_campo": true
     },
     "88963": {
       "scout": {},
       "apelido": "Leonardo Jardim",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 5.51,
+      "pontuacao": 5.76,
       "posicao_id": 6,
       "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "89256": {
+      "scout": {
+        "FC": 2,
+        "FF": 1,
+        "FS": 1,
+        "I": 1
+      },
+      "apelido": "Gerson",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 0.6,
+      "posicao_id": 4,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "89273": {
       "scout": {
         "DS": 1,
-        "FC": 1
+        "FC": 1,
+        "SG": 1
       },
       "apelido": "João Pedro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": 6.2,
       "posicao_id": 2,
       "clube_id": 284,
       "entrou_em_campo": true
     },
+    "89274": {
+      "scout": {
+        "FC": 1,
+        "FS": 1,
+        "G": 1
+      },
+      "apelido": "Andreas Pereira",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/PAL/FORMATO.png",
+      "pontuacao": 8.2,
+      "posicao_id": 4,
+      "clube_id": 275,
+      "entrou_em_campo": true
+    },
+    "89368": {
+      "scout": {},
+      "apelido": "Braithwaite",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 5,
+      "clube_id": 284,
+      "entrou_em_campo": true
+    },
+    "89493": {
+      "scout": {},
+      "apelido": "Igor Rabello",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLU/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 3,
+      "clube_id": 266,
+      "entrou_em_campo": true
+    },
     "89637": {
       "scout": {
-        "DS": 3,
-        "FC": 1,
-        "FF": 1,
+        "DS": 2,
         "FS": 1
       },
       "apelido": "Thiago Maia",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 5.5,
+      "pontuacao": 3.5,
       "posicao_id": 4,
       "clube_id": 285,
       "entrou_em_campo": true
     },
-    "89883": {
-      "scout": {
-        "DS": 2,
-        "FC": 1,
-        "FS": 2
-      },
-      "apelido": "Dodi",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 3.7,
-      "posicao_id": 4,
-      "clube_id": 284,
-      "entrou_em_campo": true
-    },
     "90031": {
       "scout": {
-        "DS": 2
+        "DS": 1,
+        "FD": 1,
+        "FF": 1
       },
       "apelido": "Mendoza",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 3.5,
       "posicao_id": 5,
       "clube_id": 293,
       "entrou_em_campo": true
     },
-    "90302": {
+    "90285": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
-        "FF": 1,
+        "DS": 4,
+        "FC": 3,
+        "FF": 2,
         "FS": 1
       },
+      "apelido": "Bruno Henrique",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 7.2,
+      "posicao_id": 5,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
+    "90302": {
+      "scout": {},
       "apelido": "Pedro Rocha",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 2.5,
+      "pontuacao": 0,
       "posicao_id": 5,
       "clube_id": 294,
+      "entrou_em_campo": true
+    },
+    "90370": {
+      "scout": {},
+      "apelido": "Matheus Pereira",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 264,
       "entrou_em_campo": true
     },
     "90532": {
@@ -2355,8 +3411,7 @@
     },
     "90588": {
       "scout": {
-        "DS": 1,
-        "FS": 3
+        "DS": 2
       },
       "apelido": "Caíque",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
@@ -2367,117 +3422,143 @@
     },
     "90703": {
       "scout": {
-        "DS": 1,
-        "FD": 1
+        "DS": 2
       },
       "apelido": "Matheuzinho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 2.7,
+      "pontuacao": 3,
       "posicao_id": 4,
       "clube_id": 287,
       "entrou_em_campo": true
     },
-    "90917": {
+    "90768": {
       "scout": {
-        "FC": 1
+        "DS": 1,
+        "FC": 1,
+        "FS": 1
       },
-      "apelido": "Carlos Eduardo",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": -0.3,
-      "posicao_id": 5,
-      "clube_id": 2305,
+      "apelido": "Fabrício Bruno",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 1.7,
+      "posicao_id": 3,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "91101": {
       "scout": {
-        "DE": 6,
-        "FS": 1,
+        "DE": 3,
         "GS": 1
       },
       "apelido": "Ronaldo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 7.3,
+      "pontuacao": 2.9,
       "posicao_id": 1,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "91158": {
       "scout": {
-        "DS": 1,
+        "DS": 2,
+        "FC": 1,
         "FS": 1
       },
       "apelido": "Kaio",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 3.2,
       "posicao_id": 3,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "91473": {
       "scout": {
-        "DS": 2,
         "FC": 1
       },
       "apelido": "Erick Pulgar",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 2.7,
+      "pontuacao": -0.3,
       "posicao_id": 4,
       "clube_id": 262,
       "entrou_em_campo": true
     },
+    "91626": {
+      "scout": {
+        "FC": 2
+      },
+      "apelido": "Paulinho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
+      "pontuacao": -0.6,
+      "posicao_id": 2,
+      "clube_id": 263,
+      "entrou_em_campo": true
+    },
     "91706": {
       "scout": {
-        "DS": 4,
-        "FC": 3
+        "A": 1,
+        "FS": 1,
+        "SG": 1
       },
       "apelido": "Marlon",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 5.1,
+      "pontuacao": 10.5,
       "posicao_id": 2,
       "clube_id": 284,
       "entrou_em_campo": true
     },
     "91772": {
       "scout": {
-        "FS": 1
+        "DS": 3,
+        "FC": 1
       },
       "apelido": "David Duarte",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 4.2,
       "posicao_id": 3,
       "clube_id": 265,
       "entrou_em_campo": true
     },
+    "91866": {
+      "scout": {},
+      "apelido": "Zé Ivaldo",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 3,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "91908": {
       "scout": {
-        "DS": 2,
-        "FC": 1
+        "DS": 1,
+        "FC": 1,
+        "FD": 1
       },
       "apelido": "Pavón",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 2.7,
+      "pontuacao": 2.4,
       "posicao_id": 5,
       "clube_id": 284,
       "entrou_em_campo": true
     },
     "92171": {
-      "scout": {},
+      "scout": {
+        "CA": 1,
+        "DS": 2,
+        "FC": 3,
+        "FF": 1
+      },
       "apelido": "Arthur Cabral",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 1.9,
       "posicao_id": 5,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "92182": {
       "scout": {
-        "DS": 3,
-        "FS": 1,
-        "SG": 1
+        "DS": 2
       },
       "apelido": "Juninho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 10,
+      "pontuacao": 3,
       "posicao_id": 3,
       "clube_id": 285,
       "entrou_em_campo": true
@@ -2486,7 +3567,7 @@
       "scout": {},
       "apelido": "Odair Hellmann",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAP/FORMATO.png",
-      "pontuacao": 3.8,
+      "pontuacao": 4.57,
       "posicao_id": 6,
       "clube_id": 293,
       "entrou_em_campo": true
@@ -2494,27 +3575,26 @@
     "92440": {
       "scout": {
         "DS": 1,
-        "FT": 1
+        "FC": 2,
+        "FD": 1,
+        "SG": 1
       },
       "apelido": "André Ramalho",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 4.5,
+      "pontuacao": 7.1,
       "posicao_id": 3,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "92696": {
       "scout": {
-        "A": 1,
-        "CA": 1,
+        "DS": 1,
         "FC": 1,
-        "FF": 2,
-        "FT": 1,
-        "I": 1
+        "FS": 3
       },
       "apelido": "Renato Kayzer",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 8.2,
+      "pontuacao": 2.7,
       "posicao_id": 5,
       "clube_id": 287,
       "entrou_em_campo": true
@@ -2528,158 +3608,183 @@
       "clube_id": 282,
       "entrou_em_campo": true
     },
+    "92811": {
+      "scout": {
+        "A": 1,
+        "DS": 1
+      },
+      "apelido": "Bruno Rodrigues",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 6.5,
+      "posicao_id": 5,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
     "92981": {
-      "scout": {},
+      "scout": {
+        "A": 1,
+        "DS": 6,
+        "FC": 5,
+        "FF": 1
+      },
       "apelido": "Ronaldo",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 0,
+      "pontuacao": 13.3,
       "posicao_id": 4,
       "clube_id": 285,
+      "entrou_em_campo": true
+    },
+    "93637": {
+      "scout": {
+        "DS": 2,
+        "SG": 1
+      },
+      "apelido": "Bruno Tubarão",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 8,
+      "posicao_id": 2,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "93716": {
+      "scout": {
+        "DS": 1,
+        "SG": 1
+      },
+      "apelido": "Paulo Henrique",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
+      "pontuacao": 6.5,
+      "posicao_id": 2,
+      "clube_id": 267,
       "entrou_em_campo": true
     },
     "93988": {
       "scout": {
         "DS": 1,
         "FC": 1,
-        "FF": 1,
         "FS": 2,
-        "I": 1
+        "G": 1
       },
       "apelido": "Breno Lopes",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 2.9,
+      "pontuacao": 10.2,
       "posicao_id": 5,
       "clube_id": 294,
       "entrou_em_campo": true
     },
-    "94514": {
-      "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 2,
-        "FS": 1,
-        "SG": 1
-      },
-      "apelido": "Lucas Oliveira",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 5.4,
-      "posicao_id": 3,
-      "clube_id": 2305,
-      "entrou_em_campo": true
-    },
     "94583": {
       "scout": {
-        "FD": 3,
-        "FF": 1,
-        "G": 1,
-        "I": 1
+        "FC": 1,
+        "FD": 2,
+        "FF": 2,
+        "FS": 1
       },
       "apelido": "Pedro",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 12.3,
+      "pontuacao": 4.2,
       "posicao_id": 5,
-      "clube_id": 262,
-      "entrou_em_campo": true
-    },
-    "94930": {
-      "scout": {
-        "DS": 5,
-        "FC": 2,
-        "FF": 1,
-        "FS": 1
-      },
-      "apelido": "Lucas Paquetá",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 8.2,
-      "posicao_id": 4,
       "clube_id": 262,
       "entrou_em_campo": true
     },
     "94968": {
       "scout": {
-        "FC": 2,
+        "DS": 3,
         "FF": 1,
-        "FS": 2
+        "G": 1
       },
       "apelido": "Juninho Capixaba",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/RBB/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": 13.3,
       "posicao_id": 2,
       "clube_id": 280,
       "entrou_em_campo": true
     },
-    "95466": {
-      "scout": {},
-      "apelido": "Igor Vinícius",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAN/FORMATO.png",
-      "pontuacao": 0,
-      "posicao_id": 2,
-      "clube_id": 277,
+    "95131": {
+      "scout": {
+        "DS": 1,
+        "FF": 1
+      },
+      "apelido": "Gabriel Taliari",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 2.3,
+      "posicao_id": 5,
+      "clube_id": 364,
       "entrou_em_campo": true
     },
     "95556": {
       "scout": {
         "DS": 3,
-        "FC": 1,
-        "FF": 1
+        "FC": 1
       },
       "apelido": "Raniele",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 5,
+      "pontuacao": 4.2,
       "posicao_id": 4,
       "clube_id": 264,
       "entrou_em_campo": true
     },
     "96591": {
       "scout": {
-        "CA": 1,
-        "DS": 2,
-        "FC": 2,
-        "FD": 2,
-        "FS": 3
+        "DS": 1,
+        "FC": 1,
+        "FD": 1,
+        "FF": 1,
+        "FS": 1,
+        "G": 1
       },
       "apelido": "Renan Lodi",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 5.3,
+      "pontuacao": 11.7,
       "posicao_id": 2,
       "clube_id": 282,
       "entrou_em_campo": true
     },
-    "96870": {
+    "96610": {
       "scout": {
-        "DS": 3,
-        "FC": 2,
-        "FS": 3
+        "DS": 1,
+        "FF": 2
       },
-      "apelido": "Emerson Royal",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 5.4,
+      "apelido": "Matheus Pereira",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 3.1,
+      "posicao_id": 4,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
+    "97101": {
+      "scout": {
+        "FC": 1,
+        "FS": 1,
+        "G": 1
+      },
+      "apelido": "Gabriel Rojas",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 8.2,
       "posicao_id": 2,
-      "clube_id": 262,
+      "clube_id": 283,
       "entrou_em_campo": true
     },
     "97145": {
       "scout": {
-        "CA": 1,
-        "DS": 2,
-        "FS": 2
+        "DS": 1,
+        "FC": 1
       },
       "apelido": "Villasanti",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/GRE/FORMATO.png",
-      "pontuacao": 3,
+      "pontuacao": 1.2,
       "posicao_id": 4,
       "clube_id": 284,
       "entrou_em_campo": true
     },
     "97321": {
       "scout": {
-        "DS": 2,
-        "FF": 2,
-        "FS": 1
+        "DS": 1,
+        "FC": 1,
+        "I": 1
       },
       "apelido": "Alesson",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 5.1,
+      "pontuacao": 1.1,
       "posicao_id": 5,
       "clube_id": 2305,
       "entrou_em_campo": true
@@ -2690,227 +3795,293 @@
       },
       "apelido": "Rogério Ceni",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 5.96,
+      "pontuacao": 7.26,
       "posicao_id": 6,
       "clube_id": 265,
       "entrou_em_campo": true
     },
-    "97460": {
+    "97432": {
       "scout": {
         "DS": 1,
-        "FC": 1,
-        "FS": 1,
         "SG": 1
       },
+      "apelido": "Victor Caetano",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 6.5,
+      "posicao_id": 3,
+      "clube_id": 315,
+      "entrou_em_campo": true
+    },
+    "97460": {
+      "scout": {},
       "apelido": "João Victor",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/MIR/FORMATO.png",
-      "pontuacao": 6.7,
+      "pontuacao": 0,
       "posicao_id": 3,
       "clube_id": 2305,
       "entrou_em_campo": true
     },
+    "97795": {
+      "scout": {
+        "DS": 1,
+        "FC": 1,
+        "FS": 1
+      },
+      "apelido": "Marcelinho",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/REM/FORMATO.png",
+      "pontuacao": 1.7,
+      "posicao_id": 2,
+      "clube_id": 364,
+      "entrou_em_campo": true
+    },
     "97810": {
       "scout": {
-        "FS": 1
+        "DS": 2,
+        "FS": 2
       },
       "apelido": "Erick",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 4,
       "posicao_id": 5,
       "clube_id": 287,
       "entrou_em_campo": true
     },
     "97867": {
       "scout": {
-        "FS": 1
+        "DS": 2,
+        "FF": 2,
+        "FS": 1,
+        "SG": 1
       },
       "apelido": "Léo Ortiz",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 10.1,
       "posicao_id": 3,
       "clube_id": 262,
       "entrou_em_campo": true
     },
+    "97868": {
+      "scout": {
+        "DS": 2,
+        "FC": 2,
+        "FS": 1
+      },
+      "apelido": "Iago",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/SAO/FORMATO.png",
+      "pontuacao": 2.9,
+      "posicao_id": 2,
+      "clube_id": 276,
+      "entrou_em_campo": true
+    },
     "97878": {
       "scout": {
-        "DS": 1,
+        "DS": 3,
         "FC": 1,
-        "FD": 1,
-        "FS": 1
+        "FS": 2
       },
       "apelido": "Jacy",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CFC/FORMATO.png",
-      "pontuacao": 2.9,
+      "pontuacao": 5.2,
       "posicao_id": 3,
       "clube_id": 294,
       "entrou_em_campo": true
     },
     "97899": {
       "scout": {
-        "DS": 2,
-        "FS": 5,
-        "G": 1,
-        "SG": 1
+        "DS": 4,
+        "FD": 1,
+        "FS": 1
       },
       "apelido": "Matheus Bahia",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 18.5,
+      "pontuacao": 7.7,
       "posicao_id": 2,
       "clube_id": 285,
       "entrou_em_campo": true
     },
-    "97900": {
+    "97905": {
       "scout": {
-        "FD": 1
+        "DE": 7,
+        "SG": 1
       },
-      "apelido": "Vitão",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 1.2,
-      "posicao_id": 3,
-      "clube_id": 262,
+      "apelido": "Matheus Aurélio",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CHA/FORMATO.png",
+      "pontuacao": 14.1,
+      "posicao_id": 1,
+      "clube_id": 315,
       "entrou_em_campo": true
     },
     "98022": {
       "scout": {
-        "FC": 1,
+        "DS": 1,
+        "FC": 2,
         "FF": 1
       },
       "apelido": "Erick",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 0.5,
+      "pontuacao": 1.7,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "98333": {
       "scout": {
-        "DE": 2,
-        "GS": 2
+        "DE": 5,
+        "GS": 4
       },
       "apelido": "Gabriel Batista",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
-      "pontuacao": 0.6,
+      "pontuacao": 2.5,
       "posicao_id": 1,
       "clube_id": 263,
       "entrou_em_campo": true
     },
     "98484": {
       "scout": {
-        "FC": 1,
-        "FS": 2,
-        "PC": 1
+        "DS": 1,
+        "FF": 1,
+        "FS": 1,
+        "G": 1
       },
       "apelido": "Kanu",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": -0.3,
+      "pontuacao": 10.8,
       "posicao_id": 3,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "98517": {
       "scout": {
-        "DS": 1,
-        "FS": 1
+        "DS": 2,
+        "FC": 3,
+        "FS": 3
       },
       "apelido": "Jean Lucas",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BAH/FORMATO.png",
-      "pontuacao": 2,
+      "pontuacao": 3.6,
       "posicao_id": 4,
       "clube_id": 265,
       "entrou_em_campo": true
     },
     "98617": {
       "scout": {
-        "DS": 2,
-        "FS": 1,
-        "SG": 1
+        "DS": 1,
+        "FC": 1,
+        "FS": 1
       },
       "apelido": "Maripán",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/INT/FORMATO.png",
-      "pontuacao": 8.5,
+      "pontuacao": 1.7,
       "posicao_id": 3,
       "clube_id": 285,
       "entrou_em_campo": true
     },
-    "98720": {
-      "scout": {
-        "A": 1,
-        "DS": 3
-      },
-      "apelido": "Angileri",
-      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/COR/FORMATO.png",
-      "pontuacao": 9.5,
-      "posicao_id": 2,
-      "clube_id": 264,
-      "entrou_em_campo": true
-    },
     "98873": {
       "scout": {
-        "FD": 1,
-        "FS": 1,
-        "G": 1
+        "DS": 1,
+        "FC": 1,
+        "FD": 2,
+        "FF": 2,
+        "I": 1
       },
       "apelido": "Samuel Lino",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
-      "pontuacao": 9.7,
+      "pontuacao": 5.1,
       "posicao_id": 5,
       "clube_id": 262,
       "entrou_em_campo": true
     },
     "98909": {
       "scout": {
-        "DS": 1,
-        "FC": 1,
-        "FF": 2,
-        "FS": 5,
-        "I": 1
+        "FC": 2,
+        "FF": 1,
+        "FS": 2
       },
       "apelido": "Cuello",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CAM/FORMATO.png",
-      "pontuacao": 5.2,
+      "pontuacao": 1.2,
       "posicao_id": 5,
       "clube_id": 282,
       "entrou_em_campo": true
     },
-    "99213": {
+    "98974": {
       "scout": {
         "DS": 1,
-        "FS": 1,
-        "FT": 1,
+        "FC": 1
+      },
+      "apelido": "Viña",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/CRU/FORMATO.png",
+      "pontuacao": 1.2,
+      "posicao_id": 2,
+      "clube_id": 283,
+      "entrou_em_campo": true
+    },
+    "99213": {
+      "scout": {
+        "A": 1,
+        "DS": 2,
         "SG": 1
       },
       "apelido": "Puma Rodríguez",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 10,
+      "pontuacao": 13,
       "posicao_id": 2,
       "clube_id": 267,
       "entrou_em_campo": true
     },
+    "99228": {
+      "scout": {},
+      "apelido": "De la Cruz",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 0,
+      "posicao_id": 4,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
     "99440": {
       "scout": {
-        "DS": 4,
-        "FC": 5,
-        "FD": 1,
-        "FS": 1,
-        "G": 1
+        "DS": 1,
+        "FC": 1
       },
       "apelido": "Baralhas",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VIT/FORMATO.png",
-      "pontuacao": 14.2,
+      "pontuacao": 1.2,
       "posicao_id": 4,
       "clube_id": 287,
       "entrou_em_campo": true
     },
+    "99520": {
+      "scout": {
+        "DS": 1,
+        "FC": 3,
+        "FF": 3
+      },
+      "apelido": "Ziyech",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/BOT/FORMATO.png",
+      "pontuacao": 3,
+      "posicao_id": 4,
+      "clube_id": 263,
+      "entrou_em_campo": true
+    },
+    "99552": {
+      "scout": {
+        "DE": 1,
+        "SG": 1
+      },
+      "apelido": "Rossi",
+      "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/FLA/FORMATO.png",
+      "pontuacao": 6.3,
+      "posicao_id": 1,
+      "clube_id": 262,
+      "entrou_em_campo": true
+    },
     "99789": {
       "scout": {
-        "CA": 1,
-        "DS": 1,
-        "FC": 1,
-        "FS": 2
+        "DS": 1
       },
       "apelido": "Brenner",
       "foto": "https://s3.glbimg.com/v1/AUTH_58d78b787ec34892b5aaa0c7a146155f/clubes_2026/silhuetas/VAS/FORMATO.png",
-      "pontuacao": 1.2,
+      "pontuacao": 1.5,
       "posicao_id": 5,
       "clube_id": 267,
       "entrou_em_campo": true
@@ -3230,6 +4401,6 @@
       "abreviacao": "tec"
     }
   },
-  "rodada": 37,
-  "total_atletas": 238
+  "rodada": 38,
+  "total_atletas": 337
 }
